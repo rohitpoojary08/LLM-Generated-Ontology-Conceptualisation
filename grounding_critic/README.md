@@ -4,7 +4,7 @@ This pipeline fine-tunes `microsoft/deberta-v3-small` as a grounding head. It pr
 
 ## Run
 
-From `critic/`, with Python 3.10+:
+From `grounding_critic/`, with Python 3.10+:
 
 ```powershell
 .venv\Scripts\python train.py --output-dir artifacts_grounding
