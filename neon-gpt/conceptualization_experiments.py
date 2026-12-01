@@ -1,5 +1,14 @@
+import json
+from pathlib import Path
+import sys
+
 from api_utils import send_prompt
 from neon_gpt_ontology_generation import ONTOLOGY_CONFIGS
+
+# Allow this script to import the sibling critic when launched from neon-gpt/.
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
 
 def generate_requirements(domain_description, domain_name, persona, keywords, ontology_metrics, model=None):
     prompt = f"""You are a {persona}.
@@ -233,10 +242,21 @@ def run_experiment(
     requirements=None,
     cqs=None,
     config=None,
-    model=None
+    model=None,
+    grounding=True,
+    grounding_artifacts_dir=None,
+    grounding_threshold=0.5,
+    grounding_output_path=None,
 ):
     if config is None:
         raise ValueError("Ontology configuration must be provided.")
+
+    critic = None
+    if grounding:
+        from grounding_critic.inference import GroundingCritic, save_grounded_model
+
+        # Check/load the local checkpoint before making paid generation calls.
+        critic = GroundingCritic(grounding_artifacts_dir, threshold=grounding_threshold)
 
     persona = config["persona"]
     domain_name = config["domain_name"]
@@ -323,16 +343,29 @@ def run_experiment(
         model=model
     )
 
+    grounded_conceptual_model = None
+    grounded_path = None
+    if critic is not None:
+        print("\n=== Scoring CQ/triple grounding ===")
+        grounded_conceptual_model = critic.annotate(conceptual_model)
+        grounded_path = save_grounded_model(
+            grounded_conceptual_model,
+            grounding_output_path or Path("outputs") / "experiment_conceptual_model_grounded.json",
+        )
+        print(f"Saved grounded conceptual model to {grounded_path}")
+
     return {
         "requirements": requirements,
         "cqs": cqs,
         "elements": elements,
-        "conceptual_model": conceptual_model
+        "conceptual_model": conceptual_model,
+        "grounded_conceptual_model": grounded_conceptual_model,
+        "grounded_conceptual_model_path": str(grounded_path) if grounded_path is not None else None,
     }
 
 if __name__ == "__main__":
 
-    config = ONTOLOGY_CONFIGS["Wine"]
+    config = ONTOLOGY_CONFIGS["GeothermalEnergy"]
 
     # Case A
     '''result = run_experiment(
@@ -342,15 +375,15 @@ if __name__ == "__main__":
     )'''
 
     # Load requirements generated during Case A
-    with open("outputs/Case_A/DeepSeek_Wine_requirements_A.txt","r",encoding="utf-8") as f:
+    with open("outputs/Case_A/DeepSeek_GeoThermal_requirements_A.txt","r",encoding="utf-8") as f:
         generated_requirements = f.read()
     
-    with open("outputs/Case_A/DeepSeek_Wine_requirements_reuse_A.txt","r",encoding="utf-8") as f:
+    with open("outputs/Case_A/DeepSeek_GeoThermal_requirements_reuse_A.txt","r",encoding="utf-8") as f:
         reused_requirements = f.read()
 
     supplied_requirements = (generated_requirements+ "\n\n"+ reused_requirements)
 
-    with open("outputs/Case_A/DeepSeek_Wine_cqs_A.txt","r",encoding="utf-8") as f:
+    with open("outputs/Case_A/DeepSeek_GeoThermal_cqs_A.txt","r",encoding="utf-8") as f:
         supplied_cqs = f.read()
 
     # Case B
@@ -371,4 +404,7 @@ if __name__ == "__main__":
     )
 
     print("\n\n========== FINAL CONCEPTUAL MODEL ==========\n")
-    print(result["conceptual_model"])
+    if result["grounded_conceptual_model"] is not None:
+        print(json.dumps(result["grounded_conceptual_model"], indent=2, ensure_ascii=False))
+    else:
+        print(result["conceptual_model"])
