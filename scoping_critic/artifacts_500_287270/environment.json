@@ -1,0 +1,19 @@
+{
+  "python": "3.12.13",
+  "platform": "Linux-6.8.0-142-generic-x86_64-with-glibc2.39",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 2080 Ti",
+  "packages": {
+    "torch": "2.6.0+cu118",
+    "transformers": "4.57.6",
+    "numpy": "2.5.4",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "sentencepiece": "0.2.2"
+  },
+  "resolved_model_revision": "fa2804872c3b4bd748f38c0185cc85775361e735",
+  "parameter_count": 141897219,
+  "trainable_parameter_count": 43514883,
+  "freeze_embeddings": true,
+  "determinism": "Fixed seeds, deterministic kernels where available; warn_only=True for unsupported deterministic operations. Exact cross-device/version equality is not guaranteed."
+}

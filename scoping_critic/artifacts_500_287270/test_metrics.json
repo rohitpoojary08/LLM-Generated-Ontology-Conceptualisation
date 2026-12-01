@@ -1,0 +1,63 @@
+{
+  "count": 76,
+  "accuracy": 0.9342105263157895,
+  "precision_macro": 0.9418604651162791,
+  "recall_macro": 0.9342105263157895,
+  "f1_macro": 0.9339245348635019,
+  "classification_report": {
+    "unsupported": {
+      "precision": 0.8837209302325582,
+      "recall": 1.0,
+      "f1-score": 0.9382716049382716,
+      "support": 38.0
+    },
+    "supported": {
+      "precision": 1.0,
+      "recall": 0.868421052631579,
+      "f1-score": 0.9295774647887324,
+      "support": 38.0
+    },
+    "accuracy": 0.9342105263157895,
+    "macro avg": {
+      "precision": 0.9418604651162791,
+      "recall": 0.9342105263157895,
+      "f1-score": 0.9339245348635019,
+      "support": 76.0
+    },
+    "weighted avg": {
+      "precision": 0.9418604651162792,
+      "recall": 0.9342105263157895,
+      "f1-score": 0.9339245348635018,
+      "support": 76.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      38,
+      0
+    ],
+    [
+      5,
+      33
+    ]
+  ],
+  "confusion_matrix_labels": [
+    0,
+    1
+  ],
+  "decision_threshold": 0.5,
+  "split": "test",
+  "device": "cuda",
+  "selected_epoch": 1,
+  "dataset_sha256": "db0c81e3f6aecb482e7db364a2a425df8ae320c1a47f5bfe29f96bd9ece2ee31",
+  "preprocessing": {
+    "records": 76,
+    "windows": 82,
+    "max_windows_per_record": 2,
+    "records_with_multiple_windows": 6,
+    "window_count_distribution": {
+      "1": 70,
+      "2": 6
+    }
+  }
+}

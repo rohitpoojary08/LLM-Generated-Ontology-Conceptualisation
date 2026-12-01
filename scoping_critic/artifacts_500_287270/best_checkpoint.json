@@ -1,0 +1,7 @@
+{
+  "epoch": 1,
+  "validation_f1_macro": 1.0,
+  "model_dir": "model",
+  "selection_metric": "validation_f1_macro",
+  "dataset_sha256": "db0c81e3f6aecb482e7db364a2a425df8ae320c1a47f5bfe29f96bd9ece2ee31"
+}

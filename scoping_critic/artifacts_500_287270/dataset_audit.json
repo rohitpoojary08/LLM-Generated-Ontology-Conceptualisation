@@ -1,0 +1,68 @@
+{
+  "status": "valid_for_pilot_with_caveats",
+  "dataset": "/misc/usrhomes/g122/projects/LLM-Generated-Ontology-Conceptualisation/Datasets/WDV-CQ-HA_scoping_training_500.csv",
+  "dataset_sha256": "db0c81e3f6aecb482e7db364a2a425df8ae320c1a47f5bfe29f96bd9ece2ee31",
+  "records": 500,
+  "columns": [
+    "source_original_triple",
+    "CQ",
+    "original_triple",
+    "subject",
+    "relation",
+    "object",
+    "Label",
+    "Theme",
+    "wdv_original_verbalisation",
+    "instance_source_text",
+    "conceptual_source_text"
+  ],
+  "selected_columns": {
+    "triple": [
+      "subject",
+      "relation",
+      "object"
+    ],
+    "evidence": "instance_source_text",
+    "target": "Label"
+  },
+  "label_counts": {
+    "0": 250,
+    "1": 250
+  },
+  "required_invalid_row_ids": [],
+  "contradictory_input_groups": [],
+  "unique_normalized_inputs": 370,
+  "duplicate_input_rows": 130,
+  "original_triple_mismatch_row_ids": [],
+  "optional_empty_values": {
+    "source_original_triple": 0,
+    "CQ": 0,
+    "original_triple": 0,
+    "Theme": 0,
+    "wdv_original_verbalisation": 0,
+    "conceptual_source_text": 4
+  },
+  "evidence_length_by_label": {
+    "0": {
+      "min_words": 23,
+      "median_words": 33.0,
+      "mean_words": 33.388,
+      "max_words": 47
+    },
+    "1": {
+      "min_words": 22,
+      "median_words": 130.0,
+      "mean_words": 173.24,
+      "max_words": 1447
+    }
+  },
+  "conceptual_input_groups_with_opposite_labels": 117,
+  "paired_claim_groups": 250,
+  "warnings": [
+    "130 repeated normalized model inputs are retained with their original row weights, within indivisible split groups.",
+    "Evidence length differs strongly by label. Length/style shortcuts can inflate pilot scores; evaluate a length-only baseline and externally collected negatives before thesis-level generalization claims.",
+    "conceptual_source_text has empty values but is excluded from all model inputs and required-field checks.",
+    "Triples use conceptual types rather than named instance arguments. This pilot learns scope support for the supplied triple, not verification of a specific named-entity assertion. Automated checks do not establish semantic correctness of every label."
+  ],
+  "errors": []
+}

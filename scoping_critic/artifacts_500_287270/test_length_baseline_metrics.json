@@ -1,0 +1,53 @@
+{
+  "count": 76,
+  "accuracy": 0.8289473684210527,
+  "precision_macro": 0.8347427766032417,
+  "recall_macro": 0.8289473684210527,
+  "f1_macro": 0.8282037906451052,
+  "classification_report": {
+    "unsupported": {
+      "precision": 0.7906976744186046,
+      "recall": 0.8947368421052632,
+      "f1-score": 0.8395061728395061,
+      "support": 38.0
+    },
+    "supported": {
+      "precision": 0.8787878787878788,
+      "recall": 0.7631578947368421,
+      "f1-score": 0.8169014084507042,
+      "support": 38.0
+    },
+    "accuracy": 0.8289473684210527,
+    "macro avg": {
+      "precision": 0.8347427766032417,
+      "recall": 0.8289473684210527,
+      "f1-score": 0.8282037906451052,
+      "support": 76.0
+    },
+    "weighted avg": {
+      "precision": 0.8347427766032417,
+      "recall": 0.8289473684210527,
+      "f1-score": 0.8282037906451052,
+      "support": 76.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      34,
+      4
+    ],
+    [
+      9,
+      29
+    ]
+  ],
+  "confusion_matrix_labels": [
+    0,
+    1
+  ],
+  "decision_threshold": 0.5,
+  "model": "training_only_word_count_decision_stump",
+  "word_count_threshold": 40.5,
+  "fit_split": "train",
+  "interpretation": "Diagnostic for evidence-length confounding; no validation/test fitting or threshold selection."
+}

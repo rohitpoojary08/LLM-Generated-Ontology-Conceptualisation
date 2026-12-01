@@ -1,0 +1,88 @@
+{
+  "dataset_sha256": "db0c81e3f6aecb482e7db364a2a425df8ae320c1a47f5bfe29f96bd9ece2ee31",
+  "seed": 42,
+  "manifest_sha256": "a870551f2161dfec743bf168bd372855245e2c27c2d376c835181340e8269c96",
+  "strategy": "Seeded search over indivisible connected groups; minimize squared relative class-count deviations from 70/15/15 targets. Never optimize against model/test scores.",
+  "fractions_requested": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "group_count": 91,
+  "largest_group_rows": 16,
+  "near_duplicate_pairs": [],
+  "leakage_check": {
+    "passed": true,
+    "cross_split_violations": {},
+    "checked": [
+      "normalized_triple",
+      "normalized_instance_source_text",
+      "original_fact",
+      "CQ",
+      "transitive_group",
+      "near_duplicate_evidence"
+    ]
+  },
+  "splits": {
+    "train": {
+      "total": 348,
+      "fraction": 0.696,
+      "class_0": 174,
+      "class_1": 174,
+      "groups": 71,
+      "themes": {
+        "Airport": 24,
+        "Artist": 20,
+        "Astronaut": 46,
+        "Athlete": 12,
+        "Building": 24,
+        "Chemical": 8,
+        "City": 30,
+        "Comic": 38,
+        "Food": 20,
+        "MeanOfTransportation": 8,
+        "Monument": 4,
+        "Mountain": 6,
+        "Painting": 4,
+        "Politician": 4,
+        "Sports": 32,
+        "Taxon": 6,
+        "University": 42,
+        "Written": 20
+      }
+    },
+    "validation": {
+      "total": 76,
+      "fraction": 0.152,
+      "class_0": 38,
+      "class_1": 38,
+      "groups": 10,
+      "themes": {
+        "Airport": 4,
+        "Artist": 12,
+        "Astronaut": 24,
+        "Building": 8,
+        "Comic": 8,
+        "MeanOfTransportation": 8,
+        "Politician": 12
+      }
+    },
+    "test": {
+      "total": 76,
+      "fraction": 0.152,
+      "class_0": 38,
+      "class_1": 38,
+      "groups": 10,
+      "themes": {
+        "Artist": 14,
+        "Astronaut": 32,
+        "Building": 8,
+        "Comic": 4,
+        "Politician": 4,
+        "Sports": 4,
+        "Taxon": 6,
+        "University": 4
+      }
+    }
+  }
+}
