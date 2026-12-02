@@ -1,0 +1,681 @@
+[
+  {
+    "cq": "CQ1: What is geothermal energy?",
+    "triples": [
+      {
+        "subject": "GeothermalEnergy",
+        "predicate": "isSubclassOf",
+        "object": "ThermalEnergy",
+        "grounding_label": 1,
+        "grounding_score": 0.9992938041687012
+      },
+      {
+        "subject": "GeothermalEnergy",
+        "predicate": "isExtractedFrom",
+        "object": "EarthCrust",
+        "grounding_label": 1,
+        "grounding_score": 0.9604025483131409
+      },
+      {
+        "subject": "EarthCrust",
+        "predicate": "isSubclassOf",
+        "object": "GeologicalLayer",
+        "grounding_label": 0,
+        "grounding_score": 0.0002163983299396932
+      }
+    ]
+  },
+  {
+    "cq": "CQ2: What is a geothermal resource?",
+    "triples": [
+      {
+        "subject": "GeothermalResource",
+        "predicate": "isSubclassOf",
+        "object": "GeologicalFeature",
+        "grounding_label": 1,
+        "grounding_score": 0.9980637431144714
+      },
+      {
+        "subject": "GeothermalResource",
+        "predicate": "contains",
+        "object": "Heat",
+        "grounding_label": 1,
+        "grounding_score": 0.9963461756706238
+      },
+      {
+        "subject": "GeothermalResource",
+        "predicate": "isExploitedFor",
+        "object": "GeothermalEnergy",
+        "grounding_label": 1,
+        "grounding_score": 0.9784546494483948
+      }
+    ]
+  },
+  {
+    "cq": "CQ3: What is the source of heat for a geothermal resource?",
+    "triples": [
+      {
+        "subject": "GeothermalResource",
+        "predicate": "contains",
+        "object": "Heat",
+        "grounding_label": 1,
+        "grounding_score": 0.9994138479232788
+      },
+      {
+        "subject": "Heat",
+        "predicate": "isSubclassOf",
+        "object": "Energy",
+        "grounding_label": 1,
+        "grounding_score": 0.998354434967041
+      },
+      {
+        "subject": "Heat",
+        "predicate": "containedWithin",
+        "object": "Earth",
+        "grounding_label": 1,
+        "grounding_score": 0.997747004032135
+      }
+    ]
+  },
+  {
+    "cq": "CQ4: What is the primary physical location from which geothermal energy is extracted?",
+    "triples": [
+      {
+        "subject": "GeothermalEnergy",
+        "predicate": "isExtractedFrom",
+        "object": "EarthCrust",
+        "grounding_label": 1,
+        "grounding_score": 0.9975837469100952
+      },
+      {
+        "subject": "EarthCrust",
+        "predicate": "isSubclassOf",
+        "object": "GeologicalLayer",
+        "grounding_label": 0,
+        "grounding_score": 0.00010742575250333175
+      }
+    ]
+  },
+  {
+    "cq": "CQ5: What is the difference between geothermal heating and geothermal power?",
+    "triples": [
+      {
+        "subject": "GeothermalHeating",
+        "predicate": "isSubclassOf",
+        "object": "GeothermalApplication",
+        "grounding_label": 1,
+        "grounding_score": 0.9883832335472107
+      },
+      {
+        "subject": "GeothermalPower",
+        "predicate": "isSubclassOf",
+        "object": "GeothermalApplication",
+        "grounding_label": 1,
+        "grounding_score": 0.9980515241622925
+      },
+      {
+        "subject": "GeothermalHeating",
+        "predicate": "isApplicationOf",
+        "object": "GeothermalEnergy",
+        "grounding_label": 1,
+        "grounding_score": 0.9975975155830383
+      },
+      {
+        "subject": "GeothermalPower",
+        "predicate": "isApplicationOf",
+        "object": "GeothermalEnergy",
+        "grounding_label": 1,
+        "grounding_score": 0.9980120658874512
+      }
+    ]
+  },
+  {
+    "cq": "CQ6: In what type of geological formation is a geothermal resource typically located?",
+    "triples": [
+      {
+        "subject": "GeothermalResource",
+        "predicate": "isLocatedIn",
+        "object": "GeologicalFormation",
+        "grounding_label": 1,
+        "grounding_score": 0.9991080164909363
+      }
+    ]
+  },
+  {
+    "cq": "CQ7: What tectonic feature are many high-temperature geothermal resources associated with?",
+    "triples": [
+      {
+        "subject": "HighTemperatureGeothermalResource",
+        "predicate": "isSubclassOf",
+        "object": "GeothermalResource",
+        "grounding_label": 1,
+        "grounding_score": 0.9991015195846558
+      },
+      {
+        "subject": "GeothermalResource",
+        "predicate": "isAssociatedWith",
+        "object": "TectonicPlateBoundary",
+        "grounding_label": 1,
+        "grounding_score": 0.9989784955978394
+      }
+    ]
+  },
+  {
+    "cq": "CQ8: What natural surface feature can be an indicator of a subsurface geothermal resource?",
+    "triples": [
+      {
+        "subject": "HotSpring",
+        "predicate": "isSubclassOf",
+        "object": "NaturalSurfaceFeature",
+        "grounding_label": 0,
+        "grounding_score": 0.015413230285048485
+      },
+      {
+        "subject": "HotSpring",
+        "predicate": "isIndicatorOf",
+        "object": "GeothermalResource",
+        "grounding_label": 1,
+        "grounding_score": 0.9989200830459595
+      }
+    ]
+  },
+  {
+    "cq": "CQ9: Is a geothermal resource a type of energy or a type of geological feature?",
+    "triples": [
+      {
+        "subject": "GeothermalResource",
+        "predicate": "isSubclassOf",
+        "object": "GeologicalFeature",
+        "grounding_label": 1,
+        "grounding_score": 0.9992600083351135
+      },
+      {
+        "subject": "GeothermalResource",
+        "predicate": "isExploitedFor",
+        "object": "Energy",
+        "grounding_label": 1,
+        "grounding_score": 0.9974874258041382
+      }
+    ]
+  },
+  {
+    "cq": "CQ10: What is a geothermal well?",
+    "triples": [
+      {
+        "subject": "GeothermalWell",
+        "predicate": "isSubclassOf",
+        "object": "Borehole",
+        "grounding_label": 1,
+        "grounding_score": 0.998659610748291
+      }
+    ]
+  },
+  {
+    "cq": "CQ11: What is the function of a geothermal well?",
+    "triples": [
+      {
+        "subject": "GeothermalWell",
+        "predicate": "accesses",
+        "object": "GeothermalResource",
+        "grounding_label": 0,
+        "grounding_score": 0.13736958801746368
+      }
+    ]
+  },
+  {
+    "cq": "CQ12: What is extracted or accessed through a geothermal well?",
+    "triples": [
+      {
+        "subject": "GeothermalWell",
+        "predicate": "accesses",
+        "object": "GeothermalResource",
+        "grounding_label": 1,
+        "grounding_score": 0.9993540644645691
+      },
+      {
+        "subject": "GeothermalWell",
+        "predicate": "extracts",
+        "object": "GeothermalFluid",
+        "grounding_label": 1,
+        "grounding_score": 0.9987998008728027
+      },
+      {
+        "subject": "GeothermalWell",
+        "predicate": "extracts",
+        "object": "Heat",
+        "grounding_label": 1,
+        "grounding_score": 0.9992082715034485
+      }
+    ]
+  },
+  {
+    "cq": "CQ13: What is a geothermal fluid?",
+    "triples": [
+      {
+        "subject": "GeothermalFluid",
+        "predicate": "isSubclassOf",
+        "object": "Fluid",
+        "grounding_label": 1,
+        "grounding_score": 0.9993758797645569
+      },
+      {
+        "subject": "GeothermalFluid",
+        "predicate": "transports",
+        "object": "Heat",
+        "grounding_label": 1,
+        "grounding_score": 0.998784601688385
+      }
+    ]
+  },
+  {
+    "cq": "CQ14: What is the role of a geothermal fluid in the energy extraction process?",
+    "triples": [
+      {
+        "subject": "GeothermalFluid",
+        "predicate": "transports",
+        "object": "Heat",
+        "grounding_label": 1,
+        "grounding_score": 0.9984865188598633
+      },
+      {
+        "subject": "GeothermalFluid",
+        "predicate": "usedIn",
+        "object": "HeatExtractionProcess",
+        "grounding_label": 1,
+        "grounding_score": 0.9993448853492737
+      }
+    ]
+  },
+  {
+    "cq": "CQ15: What is a geothermal power plant?",
+    "triples": [
+      {
+        "subject": "GeothermalPowerPlant",
+        "predicate": "isSubclassOf",
+        "object": "PowerPlant",
+        "grounding_label": 1,
+        "grounding_score": 0.9991545677185059
+      },
+      {
+        "subject": "GeothermalPowerPlant",
+        "predicate": "usesInput",
+        "object": "GeothermalResource",
+        "grounding_label": 0,
+        "grounding_score": 0.08925271779298782
+      }
+    ]
+  },
+  {
+    "cq": "CQ16: What does a geothermal power plant use as its primary energy input?",
+    "triples": [
+      {
+        "subject": "GeothermalPowerPlant",
+        "predicate": "usesInput",
+        "object": "GeothermalResource",
+        "grounding_label": 1,
+        "grounding_score": 0.9992833733558655
+      },
+      {
+        "subject": "GeothermalResource",
+        "predicate": "isExploitedFor",
+        "object": "GeothermalEnergy",
+        "grounding_label": 0,
+        "grounding_score": 0.01621159166097641
+      }
+    ]
+  },
+  {
+    "cq": "CQ17: What is the primary output of a geothermal power plant?",
+    "triples": [
+      {
+        "subject": "GeothermalPowerPlant",
+        "predicate": "generates",
+        "object": "Electricity",
+        "grounding_label": 1,
+        "grounding_score": 0.9867810606956482
+      }
+    ]
+  },
+  {
+    "cq": "CQ18: What is a ground-source heat pump (GSHP)?",
+    "triples": [
+      {
+        "subject": "GroundSourceHeatPump",
+        "predicate": "isSubclassOf",
+        "object": "HeatPump",
+        "grounding_label": 1,
+        "grounding_score": 0.9992062449455261
+      },
+      {
+        "subject": "GroundSourceHeatPump",
+        "predicate": "extractsHeatFrom",
+        "object": "Ground",
+        "grounding_label": 1,
+        "grounding_score": 0.999004065990448
+      }
+    ]
+  },
+  {
+    "cq": "CQ19: How does a ground-source heat pump differ in principle from a geothermal power plant?",
+    "triples": [
+      {
+        "subject": "GroundSourceHeatPump",
+        "predicate": "extractsHeatFrom",
+        "object": "Ground",
+        "grounding_label": 1,
+        "grounding_score": 0.9635722041130066
+      },
+      {
+        "subject": "GeothermalPowerPlant",
+        "predicate": "usesInput",
+        "object": "GeothermalResource",
+        "grounding_label": 0,
+        "grounding_score": 0.007485698442906141
+      }
+    ]
+  },
+  {
+    "cq": "CQ20: What does a ground-source heat pump extract heat from?",
+    "triples": [
+      {
+        "subject": "GroundSourceHeatPump",
+        "predicate": "extractsHeatFrom",
+        "object": "Ground",
+        "grounding_label": 1,
+        "grounding_score": 0.9994480013847351
+      },
+      {
+        "subject": "Ground",
+        "predicate": "contains",
+        "object": "Heat",
+        "grounding_label": 1,
+        "grounding_score": 0.9991512298583984
+      }
+    ]
+  },
+  {
+    "cq": "CQ21: What are the two main categories of geothermal energy applications?",
+    "triples": [
+      {
+        "subject": "GeothermalHeating",
+        "predicate": "isSubclassOf",
+        "object": "GeothermalApplication",
+        "grounding_label": 1,
+        "grounding_score": 0.9992383718490601
+      },
+      {
+        "subject": "GeothermalPower",
+        "predicate": "isSubclassOf",
+        "object": "GeothermalApplication",
+        "grounding_label": 1,
+        "grounding_score": 0.9992548823356628
+      }
+    ]
+  },
+  {
+    "cq": "CQ22: What is geothermal heating?",
+    "triples": [
+      {
+        "subject": "GeothermalHeating",
+        "predicate": "isSubclassOf",
+        "object": "Heating",
+        "grounding_label": 1,
+        "grounding_score": 0.9994439482688904
+      },
+      {
+        "subject": "GeothermalHeating",
+        "predicate": "isApplicationOf",
+        "object": "GeothermalEnergy",
+        "grounding_label": 1,
+        "grounding_score": 0.9976884126663208
+      }
+    ]
+  },
+  {
+    "cq": "CQ23: What are examples of entities that can be heated using geothermal energy?",
+    "triples": [
+      {
+        "subject": "GeothermalHeating",
+        "predicate": "heats",
+        "object": "Building",
+        "grounding_label": 1,
+        "grounding_score": 0.9987987279891968
+      },
+      {
+        "subject": "GeothermalHeating",
+        "predicate": "heats",
+        "object": "Water",
+        "grounding_label": 1,
+        "grounding_score": 0.9992592930793762
+      }
+    ]
+  },
+  {
+    "cq": "CQ24: What is district heating and how is it related to geothermal heating?",
+    "triples": [
+      {
+        "subject": "DistrictHeating",
+        "predicate": "isSubclassOf",
+        "object": "HeatingSystem",
+        "grounding_label": 1,
+        "grounding_score": 0.9983080625534058
+      },
+      {
+        "subject": "DistrictHeating",
+        "predicate": "isTypeOf",
+        "object": "GeothermalHeating",
+        "grounding_label": 1,
+        "grounding_score": 0.9992490410804749
+      }
+    ]
+  },
+  {
+    "cq": "CQ25: What is geothermal power?",
+    "triples": [
+      {
+        "subject": "GeothermalPower",
+        "predicate": "isSubclassOf",
+        "object": "ElectricityGeneration",
+        "grounding_label": 1,
+        "grounding_score": 0.9987585544586182
+      },
+      {
+        "subject": "GeothermalPower",
+        "predicate": "isApplicationOf",
+        "object": "GeothermalEnergy",
+        "grounding_label": 1,
+        "grounding_score": 0.998244047164917
+      }
+    ]
+  },
+  {
+    "cq": "CQ26: What form of energy is produced through geothermal power generation?",
+    "triples": [
+      {
+        "subject": "GeothermalPower",
+        "predicate": "produces",
+        "object": "Electricity",
+        "grounding_label": 1,
+        "grounding_score": 0.9992396831512451
+      }
+    ]
+  },
+  {
+    "cq": "CQ27: What activity is conducted to locate and assess a potential geothermal resource?",
+    "triples": [
+      {
+        "subject": "Exploration",
+        "predicate": "isSubclassOf",
+        "object": "Activity",
+        "grounding_label": 1,
+        "grounding_score": 0.9985916018486023
+      },
+      {
+        "subject": "Exploration",
+        "predicate": "locates",
+        "object": "GeothermalResource",
+        "grounding_label": 1,
+        "grounding_score": 0.9992425441741943
+      },
+      {
+        "subject": "Exploration",
+        "predicate": "assesses",
+        "object": "GeothermalResource",
+        "grounding_label": 1,
+        "grounding_score": 0.9995216131210327
+      }
+    ]
+  },
+  {
+    "cq": "CQ28: What overarching activity prepares a resource for exploitation, following exploration?",
+    "triples": [
+      {
+        "subject": "Development",
+        "predicate": "isSubclassOf",
+        "object": "Activity",
+        "grounding_label": 0,
+        "grounding_score": 0.0032296173740178347
+      },
+      {
+        "subject": "Development",
+        "predicate": "preparesForExploitation",
+        "object": "GeothermalResource",
+        "grounding_label": 1,
+        "grounding_score": 0.9992061257362366
+      }
+    ]
+  },
+  {
+    "cq": "CQ29: What specific process within resource development creates the boreholes needed for access?",
+    "triples": [
+      {
+        "subject": "Drilling",
+        "predicate": "isSubclassOf",
+        "object": "Process",
+        "grounding_label": 1,
+        "grounding_score": 0.9989557266235352
+      },
+      {
+        "subject": "Drilling",
+        "predicate": "creates",
+        "object": "Borehole",
+        "grounding_label": 1,
+        "grounding_score": 0.9994778037071228
+      }
+    ]
+  },
+  {
+    "cq": "CQ30: What is the process called that removes thermal energy from the underground resource?",
+    "triples": [
+      {
+        "subject": "HeatExtraction",
+        "predicate": "isSubclassOf",
+        "object": "Process",
+        "grounding_label": 1,
+        "grounding_score": 0.9991908669471741
+      },
+      {
+        "subject": "HeatExtraction",
+        "predicate": "removes",
+        "object": "ThermalEnergy",
+        "grounding_label": 1,
+        "grounding_score": 0.9993746876716614
+      },
+      {
+        "subject": "HeatExtraction",
+        "predicate": "actsUpon",
+        "object": "GeothermalResource",
+        "grounding_label": 1,
+        "grounding_score": 0.9989738464355469
+      }
+    ]
+  },
+  {
+    "cq": "CQ31: What is the process that converts thermal energy into electrical energy?",
+    "triples": [
+      {
+        "subject": "PowerGeneration",
+        "predicate": "isSubclassOf",
+        "object": "Process",
+        "grounding_label": 1,
+        "grounding_score": 0.9987345337867737
+      },
+      {
+        "subject": "PowerGeneration",
+        "predicate": "convertsTo",
+        "object": "ElectricalEnergy",
+        "grounding_label": 1,
+        "grounding_score": 0.999423623085022
+      },
+      {
+        "subject": "PowerGeneration",
+        "predicate": "actsUpon",
+        "object": "ThermalEnergy",
+        "grounding_label": 1,
+        "grounding_score": 0.9990284442901611
+      }
+    ]
+  },
+  {
+    "cq": "CQ32: What can a geothermal system (e.g., a power plant) experience during its operation?",
+    "triples": [
+      {
+        "subject": "GeothermalSystem",
+        "predicate": "experiences",
+        "object": "OperationalIssue",
+        "grounding_label": 1,
+        "grounding_score": 0.9993053674697876
+      }
+    ]
+  },
+  {
+    "cq": "CQ33: What activity is required to develop a geothermal resource?",
+    "triples": [
+      {
+        "subject": "Development",
+        "predicate": "isRequiredFor",
+        "object": "GeothermalResource",
+        "grounding_label": 1,
+        "grounding_score": 0.9995500445365906
+      }
+    ]
+  },
+  {
+    "cq": "CQ34: What does a heat extraction process typically have as a material output?",
+    "triples": [
+      {
+        "subject": "HeatExtraction",
+        "predicate": "hasOutput",
+        "object": "GeothermalFluid",
+        "grounding_label": 1,
+        "grounding_score": 0.9994481205940247
+      }
+    ]
+  },
+  {
+    "cq": "CQ35: What does a geothermal power generation process act upon to produce electricity?",
+    "triples": [
+      {
+        "subject": "GeothermalPowerGeneration",
+        "predicate": "isSubclassOf",
+        "object": "Process",
+        "grounding_label": 1,
+        "grounding_score": 0.9990894794464111
+      },
+      {
+        "subject": "GeothermalPowerGeneration",
+        "predicate": "actsUpon",
+        "object": "GeothermalResource",
+        "grounding_label": 1,
+        "grounding_score": 0.9988327622413635
+      },
+      {
+        "subject": "GeothermalPowerGeneration",
+        "predicate": "produces",
+        "object": "Electricity",
+        "grounding_label": 1,
+        "grounding_score": 0.9995077848434448
+      }
+    ]
+  }
+]
