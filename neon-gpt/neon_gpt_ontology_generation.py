@@ -67,7 +67,7 @@ SewerNet facilitates data integration, analysis, and management of sewer network
 
 , "keywords" : "SewerNetwork, Wastewater, Stormwater, Pipe, Manhole, Inlet, Outlet, PumpingStation, Inspection, Maintenance, Blockage, Overflow, Repair, HydraulicProperty, StructuralCondition, GeospatialData, RAEPA, INSPIRE, DOLCE-lite, TimeOntology"
 
-, "ontology_metrics" : "Classes: 150, Object Properties: 40, Data Properties: 20, Individuals: 10"
+, "ontology_metrics" : "Classes: 150, Object Properties: 40, Data Properties: 20"
 
 , "reuse_example_desc" : "SewerNet ontology's classes and properties related to sewer network components, operational events, geospatial information, and compliance with established standards."
 
@@ -179,7 +179,7 @@ The Chemical Information Ontology (CHEMINF) provides a structured framework for 
 CHEMINF facilitates the integration, annotation, and retrieval of chemical information across databases and software applications, supporting advanced queries and semantic reasoning in chemical research.
 """ ,
         "keywords": "ChemicalDescriptor, ChemicalGraph, Algorithm, SoftwareImplementation, DataFormat, Provenance, MolecularStructure, SMILES, InChI, logP, MolecularWeight, ChemicalEntity, ChemicalDescriptor, DescriptorValue, MolecularStructure, SMILES, InChI, MolecularWeight, logP, TopologicalPolarSurfaceArea, TanimotoCoefficient, SubstructureFingerprint, SimilarityScore, DescriptorCalculation, SoftwareTool, Algorithm, RDFGraph, Provenance, DataFormat, DescriptorOntology, SDF, QSAR, ToxicityPrediction, StructureRepresentation, InferenceEngine, ConfidenceScore, OntologyAlignment, ChemicalDataset",
-        "ontology_metrics": "855 classes, 111 object properties, 7 data properties, 20 individuals",
+        "ontology_metrics": "855 classes, 111 object properties, 7 data properties",
         "reuse_example_desc": "CHEMINF ontology's classes and properties related to chemical descriptors, molecular representations, computational algorithms, and data formats.",
         "few_shot_reuse":"""
 (ChemicalDescriptor - isDescriptorOf - ChemicalEntity)
@@ -295,7 +295,7 @@ Wine Pairings: Guidelines for matching wines with various foods, considering fac
 
 Regulatory Aspects: Inclusion of labeling requirements, classification systems, and legal standards governing wine production and marketing.""" ,
         "keywords": "Wine, GrapeVariety, WineType, WineColor, WineRegion, Winery, Vintage, TastingNote, FoodPairing",
-        "ontology_metrics": "77 classes, 657 logical axioms, 13 object properties, 1 data property, 161 individuals",
+        "ontology_metrics": "77 classes, 657 logical axioms, 13 object properties, 1 data property",
         "reuse_example_desc": "FoodOn ontology's classes and properties related to beverages, ingredients, and food pairings",
         "few_shot_reuse":  """ (Wine - hasIngredient - GrapeVariety)
 (GrapeVariety - isA - agrovoc:Grape)
@@ -421,7 +421,7 @@ Ecosystem Interactions: Capturing trophic relationships, symbioses, and perturba
 
 This ontology supports cross-study integration of microbial ecological data and environmental measurements across sites and experiments in projects like the Collaborative Research Centre AquaDiva.""",
         "keywords": "MicrobialTaxon, SamplingSite, Habitat, BiogeochemicalProcess, EnvironmentalParameter, SequencingTechnique, MicrobialFunction, Abundance, TimePoint, SubsurfaceZone",
-        "ontology_metrics": "802 classes, 11,270 axioms, 108 properties, 240 individuals" ,
+        "ontology_metrics": "802 classes, 11,270 axioms, 108 properties" ,
         "reuse_example_desc": "ENVO terms for environmental conditions and MIxS descriptors for microbial sampling metadata",
         "few_shot_reuse": """ (MicrobialTaxon - inhabits - envo:Aquifer)
 (SamplingSite - locatedIn - envo:KarstSystem)
@@ -570,7 +570,7 @@ ResourceDevelopment, Drilling, SubsurfaceHeat
 """,
 
     "ontology_metrics": """
-Classes: 100, Object Properties: 35, Data Properties: 20, Individuals: 10
+Classes: 100, Object Properties: 35, Data Properties: 20
 """,
 
     "reuse_example_desc": """
