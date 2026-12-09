@@ -1276,7 +1276,6 @@
 "(CellLine, isFoundInTaxonOf, MammalSpecies)",CellLine,isFoundInTaxonOf,MammalSpecies,What is the relation between two cell lines?,0,Taxon,WDV-CQ-HA
 "(CellLine, isDerivedFrom, Mammal)",CellLine,isDerivedFrom,Mammal,What cell line is a cell line autologous?,0,Taxon,WDV-CQ-HA
 "(CellLine, isParentOf, CellLine)",CellLine,isParentOf,CellLine,What is a cell line?,0,Taxon,WDV-CQ-HA
-"(CellLine, isA, AutologousCellLine)",CellLine,isA,AutologousCellLine,What is the relationship between a cell line and a cell line?,0,Taxon,WDV-CQ-HA
 "(Reptile, hasOriginalCombination, Reptile)",Reptile,hasOriginalCombination,Reptile,What is the relationship between a cell line and a cell line?,0,Taxon,WDV-CQ-HA
 "(Family, isTaxonomicTypeOf, Genus)",Family,isTaxonomicTypeOf,Genus,What family of bacteria is a taxonomical type of a group of bacteria?,1,Taxon,WDV-CQ-HA
 "(Family, isTaxonomicTypeOf, Genus)",Family,isTaxonomicTypeOf,Genus,What is the relation between a family of bacteria and a genus of bacteria?,1,Taxon,WDV-CQ-HA
@@ -1565,11 +1564,8 @@
 "(Reactor, isOfficiallyClosedIn, Time)",Reactor,isOfficiallyClosedIn,Time,What is the relation between a sport center and a sport?,0,Building,WDV-CQ-HA
 "(SportCenter, hasSport, Sport)",SportCenter,hasSport,Sport,What sport does a sport center have?,1,Building,WDV-CQ-HA
 "(SportCenter, hasOccupation, Sport)",SportCenter,hasOccupation,Sport,What sport does a sport center have?,0,Building,WDV-CQ-HA
-"(SportsCentre, isA, IndividualSport)",SportsCentre,isA,IndividualSport,Which is an individual sport,0,Building,WDV-CQ-HA
 "(Building, isMetresAboveSeaLevel, Quantity)",Building,isMetresAboveSeaLevel,Quantity,Which is an individual sport,0,Building,WDV-CQ-HA
-"(SportsCentre, isA, IndividualSport)",SportsCentre,isA,IndividualSport,"What is the relation between The sports centre in Barcelona, Spain and an individual sport",0,Building,WDV-CQ-HA
 "(Rebuilding, isA, SignificantEvent)",Rebuilding,isA,SignificantEvent,"What is the relation between The sports centre in Barcelona, Spain and an individual sport",0,Building,WDV-CQ-HA
-"(SportsCentre, isA, IndividualSport)",SportsCentre,isA,IndividualSport,"What type of sport is The sports centre in Barcelona, Spain",0,Building,WDV-CQ-HA
 "(Station, hasStationCode, Code)",Station,hasStationCode,Code,"What type of sport is The sports centre in Barcelona, Spain",0,Building,WDV-CQ-HA
 "(Statue, isLocatedIn, State)",Statue,isLocatedIn,State,What is in the state of conservation and has been destroyed,1,Building,WDV-CQ-HA
 "(Statue, isLocatedIn, State)",Statue,isLocatedIn,State,What is the relation between The statue and the state of conservation,1,Building,WDV-CQ-HA
@@ -5522,7 +5518,7 @@
 "(Locomotive, isPartOfDieselElectricLocomotives, PartOfDieselElectricLocomotives)",Locomotive,isPartOfDieselElectricLocomotives,PartOfDieselElectricLocomotives,How can the locomotive be temporally defined?,0,MeanOfTransportation,WDV-CQ-HA
 "(Locomotive, isDifferentFrom, Locomotive)",Locomotive,isDifferentFrom,Locomotive,What is the similarity relationship between locomotives?,1,MeanOfTransportation,WDV-CQ-HA
 "(Locomotive, hasAStroke, Length)",Locomotive,hasAStroke,Length,What is the similarity relationship between locomotives?,0,MeanOfTransportation,WDV-CQ-HA
-"(Locomotive, isA, Numer)",Locomotive,isA,Numer,How can the locomotive be temporally defined?,0,MeanOfTransportation,WDV-CQ-HA
+"(Locomotive, isA, Number)",Locomotive,isA,Number,How can the locomotive be temporally defined?,0,MeanOfTransportation,WDV-CQ-HA
 "(Locomotive, isDifferentFrom, Locomotive)",Locomotive,isDifferentFrom,Locomotive,What is different from a locomotive?,1,MeanOfTransportation,WDV-CQ-HA
 "(Locomotives, use, Switcher)",Locomotives,use,Switcher,What is different from a locomotive?,0,MeanOfTransportation,WDV-CQ-HA
 "(Locomotive, isDifferentFrom, Locomotive)",Locomotive,isDifferentFrom,Locomotive,What is the relation between locomotives?,1,MeanOfTransportation,WDV-CQ-HA
@@ -5898,7 +5894,7 @@
 "(Tour, isHeldOn, Time)",Tour,isHeldOn,Time,What is the relation between a tour and a time?,1,MeanOfTransportation,WDV-CQ-HA
 "(Locomotive, isReplacedBy, Locomotive)",Locomotive,isReplacedBy,Locomotive,What is the relation between a tour and a time?,0,MeanOfTransportation,WDV-CQ-HA
 "(Tour, isHeldOn, Time)",Tour,isHeldOn,Time,When is a tour held?,1,MeanOfTransportation,WDV-CQ-HA
-"(Locomotive, isA, Numer)",Locomotive,isA,Numer,When is a tour held?,0,MeanOfTransportation,WDV-CQ-HA
+"(Locomotive, isA, Number)",Locomotive,isA,Number,When is a tour held?,0,MeanOfTransportation,WDV-CQ-HA
 "(Locomotive, hasSerialNumber, SerialNumber)",Locomotive,hasSerialNumber,SerialNumber,What has a serial number?,1,MeanOfTransportation,WDV-CQ-HA
 "(Locomotive, hasSerialNumber, SerialNumber)",Locomotive,hasSerialNumber,SerialNumber,What is the relation between a locomotive and a serial number?,1,MeanOfTransportation,WDV-CQ-HA
 "(Locomotive, isPoweredBy, ItsEngine)",Locomotive,isPoweredBy,ItsEngine,What is the relation between a locomotive and a serial number?,0,MeanOfTransportation,WDV-CQ-HA
@@ -5933,7 +5929,7 @@
 "(Tour, isWonBy, Person)",Tour,isWonBy,Person,What is the relation between a tour and a person?,1,MeanOfTransportation,WDV-CQ-HA
 "(Tour, follows, Tour)",Tour,follows,Tour,What is the relation between a tour and a person?,0,MeanOfTransportation,WDV-CQ-HA
 "(Tour, isWonBy, Person)",Tour,isWonBy,Person,Who wins a tour?,1,MeanOfTransportation,WDV-CQ-HA
-"(Locomotive, isA, Number)",Locomotive,isA,Numer,What is the class fleet or registration number of a locomotive?,0,MeanOfTransportation,WDV-CQ-HA
+"(Locomotive, isA, Number)",Locomotive,isA,Number,What is the class fleet or registration number of a locomotive?,0,MeanOfTransportation,WDV-CQ-HA
 "(Locomotive, hasQuality, Quality)",Locomotive,hasQuality,Quality,What is the class fleet or registration number of a locomotive?,0,MeanOfTransportation,WDV-CQ-HA
 "(Locomotive, hasTotalProduced, Number)",Locomotive,hasTotalProduced,Number,What is the total produced?,1,MeanOfTransportation,WDV-CQ-HA
 "(Locomotive, hasNumberOf, Cylinders)",Locomotive,hasNumberOf,Cylinders,What is the total produced?,0,MeanOfTransportation,WDV-CQ-HA
@@ -5962,7 +5958,7 @@
 "(Locomotive, isOperatedBy, Company)",Locomotive,isOperatedBy,Company,What is operated by a company?,1,MeanOfTransportation,WDV-CQ-HA
 "(Locomotive, hasWidth, Width)",Locomotive,hasWidth,Width,What is operated by a company?,0,MeanOfTransportation,WDV-CQ-HA
 "(Locomotive, isOperatedBy, Company)",Locomotive,isOperatedBy,Company,What is the relation between a locomotive and a company?,1,MeanOfTransportation,WDV-CQ-HA
-"(Locomotive, isA, Numer)",Locomotive,isA,Numer,What is the relation between a locomotive and a company?,0,MeanOfTransportation,WDV-CQ-HA
+"(Locomotive, isA, Number)",Locomotive,isA,Number,What is the relation between a locomotive and a company?,0,MeanOfTransportation,WDV-CQ-HA
 "(Locomotive, isOperatedBy, Company)",Locomotive,isOperatedBy,Company,What does a company operate?,1,MeanOfTransportation,WDV-CQ-HA
 "(Sculpture, isMadeBy, Material)",Sculpture,isMadeBy,Material,What is made by a material working process?,1,Monument,WDV-CQ-HA
 "(Scuplture, hasThicknessOf, MeasureOfLenght)",Scuplture,hasThicknessOf,MeasureOfLenght,What is made by a material working process?,0,Monument,WDV-CQ-HA
@@ -6813,11 +6809,8 @@
 "(MacromolecularComplex, hasPart, MacromolecularComplex)",MacromolecularComplex,hasPart,MacromolecularComplex,What melting point does a chemical compound have?,0,Chemical,WDV-CQ-HA
 "(ChemicalCompound, isFoundIn, PlantSpecies)",ChemicalCompound,isFoundIn,PlantSpecies,What is the relation between a chemical compound and a melting point?,0,Chemical,WDV-CQ-HA
 "(ChemicalCompound, hasChemicalFormulaOf, Measurement)",ChemicalCompound,hasChemicalFormulaOf,Measurement,What melting point does a chemical compound have?,0,Chemical,WDV-CQ-HA
-"(HumanChromosome, isA, RnaChromosome)",HumanChromosome,isA,RnaChromosome,What human chromosome is a RNA chromosome?,0,Chemical,WDV-CQ-HA
 "(Rna, isFoundIn, TaxonMammal)",Rna,isFoundIn,TaxonMammal,What human chromosome is a RNA chromosome?,0,Chemical,WDV-CQ-HA
-"(HumanChromosome, isA, RnaChromosome)",HumanChromosome,isA,RnaChromosome,What is the relation between a human chromosome and a RNA chromosome?,0,Chemical,WDV-CQ-HA
 "(Rna, isFoundIn, TaxonMammal)",Rna,isFoundIn,TaxonMammal,What is the relation between a human chromosome and a RNA chromosome?,0,Chemical,WDV-CQ-HA
-"(HumanChromosome, isA, RnaChromosome)",HumanChromosome,isA,RnaChromosome,What RNA chromosome is a human chromosome?,0,Chemical,WDV-CQ-HA
 "(MicroRNA, isEncodedBy, Rna)",MicroRNA,isEncodedBy,Rna,What RNA chromosome is a human chromosome?,0,Chemical,WDV-CQ-HA
 "(MicroRNA, regulates, Gene)",MicroRNA,regulates,Gene,What human chromosome is a RNA chromosome?,0,Chemical,WDV-CQ-HA
 "(Article, hasAuthorName, X)",Article,hasAuthorName,X,What is the relation between a human chromosome and a RNA chromosome?,0,Chemical,WDV-CQ-HA
@@ -6992,9 +6985,7 @@
 "(FictionalCharacter, originatesFrom, FictionalUniverse)",FictionalCharacter,originatesFrom,FictionalUniverse,What fictional character is a fictional character a student of?,0,Comic,WDV-CQ-HA
 "(Person, isPerformerOf, FictionalCharacter)",Person,isPerformerOf,FictionalCharacter,Who is a student of a fictional character?,0,Comic,WDV-CQ-HA
 "(BookCharacter, hasNobleTitle, FictionalTitle)",BookCharacter,hasNobleTitle,FictionalTitle,What is the relation between two fictional characters?,0,Comic,WDV-CQ-HA
-"(FictionalCharacter, isA, Human)",FictionalCharacter,isA,Human,Who is a female human?,0,Comic,WDV-CQ-HA
 "(FictionalCharacter, hasPseudonym, Pseudonym)",FictionalCharacter,hasPseudonym,Pseudonym,Who is a female human?,0,Comic,WDV-CQ-HA
-"(FictionalCharacter, isA, Human)",FictionalCharacter,isA,Human,What is the relation between a fictional character and a female human?,0,Comic,WDV-CQ-HA
 "(FictionalCharacter, hasSuperhumanFeatureOf, Ability)",FictionalCharacter,hasSuperhumanFeatureOf,Ability,What is the relation between a fictional character and a female human?,0,Comic,WDV-CQ-HA
 "(FictionalCharacter, isA, Human)",FictionalCharacter,isA,Human,What is a fictional character?,0,Comic,WDV-CQ-HA
 "(FictionalCharacter, hasFacialHair, FacialHair)",FictionalCharacter,hasFacialHair,FacialHair,What is a fictional character?,0,Comic,WDV-CQ-HA
@@ -7063,11 +7054,8 @@
 "(FictionalCharacter, hasBirthName, Name)",FictionalCharacter,hasBirthName,Name,Who is a sidekick of a fictional character?,0,Comic,WDV-CQ-HA
 "(FictionalCharacter, hasNickname, Nickname)",FictionalCharacter,hasNickname,Nickname,What is the relation between a comics character and a fictional character?,0,Comic,WDV-CQ-HA
 "(FictionalCharacter, isSignificantPersonFor, FictionalCharacter)",FictionalCharacter,isSignificantPersonFor,FictionalCharacter,Who is the sidekick of a comics character?,0,Comic,WDV-CQ-HA
-"(FictionalCharacter, isA, CertainAge)",FictionalCharacter,isA,CertainAge,Who is a certain age?,0,Comic,WDV-CQ-HA
 "(FictionalCharacter, hasCatchphrase, Phrase)",FictionalCharacter,hasCatchphrase,Phrase,Who is a certain age?,0,Comic,WDV-CQ-HA
-"(FictionalCharacter, isA, CertainAge)",FictionalCharacter,isA,CertainAge,What is the relation between a fictional character and age?,0,Comic,WDV-CQ-HA
 "(FictionalPrincess, isBasedOn, BookCharacter)",FictionalPrincess,isBasedOn,BookCharacter,What is the relation between a fictional character and age?,0,Comic,WDV-CQ-HA
-"(FictionalCharacter, isA, CertainAge)",FictionalCharacter,isA,CertainAge,What is the age of a fictional character?,0,Comic,WDV-CQ-HA
 "(FictionalAgency, isEmployersOf, FictionalCharacter)",FictionalAgency,isEmployersOf,FictionalCharacter,What is the age of a fictional character?,0,Comic,WDV-CQ-HA
 "(FictionalCharacter, isDerivativeWorkOf, Series)",FictionalCharacter,isDerivativeWorkOf,Series,What is the relation between a fictional character and age?,0,Comic,WDV-CQ-HA
 "(FictionalCharacter, hasSpouse, FictionalCharacter)",FictionalCharacter,hasSpouse,FictionalCharacter,What is the age of a fictional character?,0,Comic,WDV-CQ-HA
@@ -7149,9 +7137,7 @@
 "(FictionalCharacter, isEmployedBy, FictionalSchool)",FictionalCharacter,isEmployedBy,FictionalSchool,Who is educated at a fictional school?,0,Comic,WDV-CQ-HA
 "(FictionalCharacter, isA, ChiefManager)",FictionalCharacter,isA,ChiefManager,What is the relation between a fictional character and a fictional school?,0,Comic,WDV-CQ-HA
 "(FictionalCharacter, hasCatchphrase, ToInfinityAndBeyond)",FictionalCharacter,hasCatchphrase,ToInfinityAndBeyond,Where is a fictional character educated at?,0,Comic,WDV-CQ-HA
-"(Character, isA, Villain)",Character,isA,Villain,Who is a villain?,0,Comic,WDV-CQ-HA
 "(Character, hasBloodType, BloodType)",Character,hasBloodType,BloodType,Who is a villain?,0,Comic,WDV-CQ-HA
-"(Character, isA, Villain)",Character,isA,Villain,What is the relation between a fictional character and a villain?,0,Comic,WDV-CQ-HA
 "(Character, hasBloodType, BloodType)",Character,hasBloodType,BloodType,What is the relation between a fictional character and a villain?,0,Comic,WDV-CQ-HA
 "(Character, isA, Villain)",Character,isA,Villain,What is a fictional character?,0,Comic,WDV-CQ-HA
 "(Character, hasBloodType, BloodType)",Character,hasBloodType,BloodType,What is a fictional character?,0,Comic,WDV-CQ-HA
@@ -7475,7 +7461,6 @@
 "(FictionalCharacter, isMemberOf, Family)",FictionalCharacter,isMemberOf,Family,Who is from a fictional universe?,0,Comic,WDV-CQ-HA
 "(FictionalCharacter, hasSuperhumanFeatureOrAbilityCalledMagic, SuperhumanFeatureOrAbilityCalledMagic)",FictionalCharacter,hasSuperhumanFeatureOrAbilityCalledMagic,SuperhumanFeatureOrAbilityCalledMagic,What is the relation between a fictional character and a fictional universe?,0,Comic,WDV-CQ-HA
 "(FictionalCharacter, hasMass, Mass)",FictionalCharacter,hasMass,Mass,Where is a fictional character from?,0,Comic,WDV-CQ-HA
-"(FictionalCharacter, isA, Student)",FictionalCharacter,isA,Student,Who is a student?,0,Comic,WDV-CQ-HA
 "(FictionalCharacter, hasSuperhumanFeatureOf, Ability)",FictionalCharacter,hasSuperhumanFeatureOf,Ability,Who is a student?,0,Comic,WDV-CQ-HA
 "(FictionalCharacter, isA, Student)",FictionalCharacter,isA,Student,What is the relation between a fictional character and a role?,0,Comic,WDV-CQ-HA
 "(FictionalCharacter, playsSport, Sport)",FictionalCharacter,playsSport,Sport,What is the relation between a fictional character and a role?,0,Comic,WDV-CQ-HA
@@ -8218,11 +8203,8 @@
 "(Person, hasNumberOf, Followers)",Person,hasNumberOf,Followers,What is the relation between a person and a number of followers?,1,Politician,WDV-CQ-HA
 "(Person, hasNumberOf, Followers)",Person,hasNumberOf,Followers,How many followers on social media does a person have?,1,Politician,WDV-CQ-HA
 "(Person, diedOfCauses, OfCauses)",Person,diedOfCauses,OfCauses,How many followers on social media does a person have?,0,Politician,WDV-CQ-HA
-"(Person, isA, SignificantEvent)",Person,isA,SignificantEvent,Who was a significant event in 1905 legislature?,0,Politician,WDV-CQ-HA
 "(Person, isDifferentFrom, Person)",Person,isDifferentFrom,Person,Who was a significant event in 1905 legislature?,0,Politician,WDV-CQ-HA
-"(Person, isA, SignificantEvent)",Person,isA,SignificantEvent,What is the impact of Us politician in 1905 legislature.,0,Politician,WDV-CQ-HA
 "(Person, isEducatedInSriLanka, Educated)",Person,isEducatedInSriLanka,Educated,What is the impact of Us politician in 1905 legislature.,0,Politician,WDV-CQ-HA
-"(Person, isA, SignificantEvent)",Person,isA,SignificantEvent,Where was US politician significant?,0,Politician,WDV-CQ-HA
 "(Person, diedOn, Time)",Person,diedOn,Time,Where was US politician significant?,0,Politician,WDV-CQ-HA
 "(Person, isSignificantEventIn, Legislature)",Person,isSignificantEventIn,Legislature,What is a significant event in a legislature?,1,Politician,WDV-CQ-HA
 "(Person, hasWorkPeriodEnd, Date)",Person,hasWorkPeriodEnd,Date,What is a significant event in a legislature?,0,Politician,WDV-CQ-HA
@@ -8557,125 +8539,125 @@
 "(hasAchievement, type, Property)",hasAchievement,type,Property,What are the types of achievements in this game?,1,Video Games,CQ2Term
 "(has license, type, Property)",has license,type,Property,Is it open source or not?,1,Software,CQ2Term
 "(Water meter, type, Class)",Water meter,type,Class,What is the geolocation of the water meter?,1,Water,CQ2Term
-"(requires power, type, Property)",requires power,type,Property,Do we need 'Sequencing' as part of the REL?,0,ODRL,CQ2Term
-"(Not Free, type, Class)",Not Free,type,Class,Are there animals that are carnivore but still eat some plants or parts of plants?,0,African Wildlife,CQ2Term
-"(Device, type, Class)",Device,type,Class,What are the achievements of my friends?,0,Video Games,CQ2Term
+"(hasGenomeSequencingMethod, type, Property)",hasGenomeSequencingMethod,type,Property,Do we need 'Sequencing' as part of the REL?,0,ODRL,CQ2Term
+"(flower, type, Class)",flower,type,Class,Are there animals that are carnivore but still eat some plants or parts of plants?,0,African Wildlife,CQ2Term
+"(Friends, type, Property)",Friends,type,Property,What are the achievements of my friends?,0,Video Games,CQ2Term
 "(Item, type, Class)",Item,type,Class,What items does the player have?,1,Video Games,CQ2Term
-"(has specified data output, type, Property)",has specified data output,type,Property,How to express Condition via Constraints?,0,ODRL,CQ2Term
+"(hasAirConditionerCoolingCapacity, type, Property)",hasAirConditionerCoolingCapacity,type,Property,How to express Condition via Constraints?,0,ODRL,CQ2Term
 "(Lion, type, Class)",Lion,type,Class,Does a lion eat plants or plant parts?,1,African Wildlife,CQ2Term
 "(software, type, Class)",software,type,Class,Can software A work with data that are output from software B?,1,Software,CQ2Term
 "(software, type, Class)",software,type,Class,"Given input x, what are the data exports for this version?",1,Software,CQ2Term
 "(hasConstraint, type, Property)",hasConstraint,type,Property,"How do we express 'and', 'or', 'xor' constraints?",1,ODRL,CQ2Term
-"(Vintage, type, Class)",Vintage,type,Class,Which water indicators are defined for Burgos?,0,Water,CQ2Term
+"(Water surface, type, Class)",Water surface,type,Class,Which water indicators are defined for Burgos?,0,Water,CQ2Term
 "(releaseDate, type, Property)",releaseDate,type,Property,What is the release date of the game?,1,Video Games,CQ2Term
 "(has timestamp, type, Property)",has timestamp,type,Property,What is the start date and time of the tariff in use in the water meter?,1,Water,CQ2Term
-"(scope, type, Property)",scope,type,Property,Which wine characteristics should I consider when choosing a wine?,0,Wine,CQ2Term
+"(hasCharacteristic, type, Class)",hasCharacteristic,type,Class,Which wine characteristics should I consider when choosing a wine?,0,Wine,CQ2Term
 "(software developer role, type, Class)",software developer role,type,Class,Who developed it?,1,Software,CQ2Term
-"(Meter, type, Class)",Meter,type,Class,When was the 1.0 version released?,0,Software,CQ2Term
+"(releasedOn, type, Class)",releasedOn,type,Class,When was the 1.0 version released?,0,Software,CQ2Term
 "(Genre, type, Class)",Genre,type,Class,What is the genre of the game?,1,Video Games,CQ2Term
 "(ownsItem, type, Property)",ownsItem,type,Property,What are the games where a player can use this item?,1,Video Games,CQ2Term
 "(Water meter, type, Class)",Water meter,type,Class,What is the fabrication number of the water meter?,1,Water,CQ2Term
 "(Constraint, type, Class)",Constraint,type,Class,How to express exclusive permissions?,1,ODRL,CQ2Term
 "(uses software, type, Property)",uses software,type,Property,Can software A work with data that are output from software B?,1,Software,CQ2Term
-"(software, type, Class)",software,type,Class,Shall the permissions 'Aggregation' and 'Disaggregation' be of the type Transfer Rights?,0,ODRL,CQ2Term
+"(Aggregation, type, Class)",Aggregation,type,Class,Shall the permissions 'Aggregation' and 'Disaggregation' be of the type Transfer Rights?,0,ODRL,CQ2Term
 "(Duty, type, Class)",Duty,type,Class,What duty is specified as a consequence of another duty?,1,ODRL,CQ2Term
 "(Prohibition, type, Class)",Prohibition,type,Class,What operator is used in the constraints of a prohibition?,1,ODRL,CQ2Term
 "(has version, type, Property)",has version,type,Property,What is the version of the water meter?,1,Water,CQ2Term
-"(Prohibition, type, Class)",Prohibition,type,Class,What are the types of achievements a game can have?,0,Video Games,CQ2Term
-"(has specified data input, type, Property)",has specified data input,type,Property,Is Bordeaux a red or white wine?,0,Wine,CQ2Term
-"(Version, type, Class)",Version,type,Class,Which assets compose a water distribution infrastructure?,0,Water,CQ2Term
-"(has specified data input, type, Property)",has specified data input,type,Property,What are the achievements your friend has received?,0,Video Games,CQ2Term
+"(GameBird, type, Class)",GameBird,type,Class,What are the types of achievements a game can have?,0,Video Games,CQ2Term
+"(hasWhiteBloodCellCount, type, Property)",hasWhiteBloodCellCount,type,Property,Is Bordeaux a red or white wine?,0,Wine,CQ2Term
+"(Watercolor painting, type, Class)",Watercolor painting,type,Class,Which assets compose a water distribution infrastructure?,0,Water,CQ2Term
+"(hasFriendshipAnniversary, type, Property)",hasFriendshipAnniversary,type,Property,What are the achievements your friend has received?,0,Video Games,CQ2Term
 "(isFriendWithPlayer, type, Property)",isFriendWithPlayer,type,Property,Who are the friends of the player?,1,Video Games,CQ2Term
-"(WhiteBordeaux, type, Class)",WhiteBordeaux,type,Class,What is the power of the water meter?,0,Water,CQ2Term
+"(Power station, type, Class)",Power station,type,Class,What is the power of the water meter?,0,Water,CQ2Term
 "(assignee, type, Property)",assignee,type,Property,Expressing the various roles of contract parties within the Permission/Duty element.,1,ODRL,CQ2Term
 "(LogicalConstraint, type, Class)",LogicalConstraint,type,Class,How to express Condition via Constraints?,1,ODRL,CQ2Term
-"(Wine, type, Class)",Wine,type,Class,What are the chemical properties of water?,0,Water,CQ2Term
+"(Chemical engineering degree, type, Class)",Chemical engineering degree,type,Class,What are the chemical properties of water?,0,Water,CQ2Term
 "(has property, type, Property)",has property,type,Property,What are the chemical properties of water?,1,Water,CQ2Term
 "(has measurement, type, Property)",has measurement,type,Property,Where do the players live who have not made any IAP?,0,Video Games,CQ2Term
 "(makes measurement, type, Property)",makes measurement,type,Property,Water meters can provide measurements according to different temporal settings.,1,Water,CQ2Term
 "(has fabrication number, type, Property)",has fabrication number,type,Property,What is the fabrication number of the water meter?,1,Water,CQ2Term
 "(Duty, type, Class)",Duty,type,Class,Do we need 'Sequencing' as part of the REL?,1,ODRL,CQ2Term
-"(Game, type, Class)",Game,type,Class,Does a bouquet or body of a specific wine change with vintage year?,0,Wine,CQ2Term
+"(Vineyard, type, Class)",Vineyard,type,Class,Does a bouquet or body of a specific wine change with vintage year?,0,Wine,CQ2Term
 "(Meter, type, Class)",Meter,type,Class,What is the power of the water meter?,1,Water,CQ2Term
 "(software, type, Class)",software,type,Class,Is it open source or not?,1,Software,CQ2Term
 "(RedBordeaux, type, Class)",RedBordeaux,type,Class,Is Bordeaux a red or white wine?,1,Wine,CQ2Term
 "(relation, type, Property)",relation,type,Property,Is [this animal] a herbivore?,0,African Wildlife,CQ2Term
-"(Water meter, type, Class)",Water meter,type,Class,What do we lose if containers are no longer part of ODRL?,0,ODRL,CQ2Term
+"(food container, type, Class)",food container,type,Class,What do we lose if containers are no longer part of ODRL?,0,ODRL,CQ2Term
 "(Water meter, type, Class)",Water meter,type,Class,Water meters can provide measurements according to different temporal settings.,1,Water,CQ2Term
-"(LogicalConstraint, type, Class)",LogicalConstraint,type,Class,What are the types of achievements in this game?,0,Video Games,CQ2Term
+"(GameTheory, type, Class)",GameTheory,type,Class,What are the types of achievements in this game?,0,Video Games,CQ2Term
 "(HasPlayingArea, type, Property)",HasPlayingArea,type,Property,What playing areas does a game have?,1,Video Games,CQ2Term
 "(desktop graphical user interface, type, Class)",desktop graphical user interface,type,Class,"What type of software (API, Desktop application etc) is it?",1,Software,CQ2Term
 "(Duty, type, Class)",Duty,type,Class,How are rights and duties supported for all contract parties?,1,ODRL,CQ2Term
 "(has specified data output, type, Property)",has specified data output,type,Property,"Given input x, what are the data exports for this version?",1,Software,CQ2Term
-"(software, type, Class)",software,type,Class,Does a bouquet or body of a specific wine change with vintage year?,0,Wine,CQ2Term
-"(has version, type, Property)",has version,type,Property,How many players have made in app purchases?,0,Video Games,CQ2Term
+"(BodyArmor, type, Class)",BodyArmor,type,Class,Does a bouquet or body of a specific wine change with vintage year?,0,Wine,CQ2Term
+"(has app, type, Property)",has app,type,Property,How many players have made in app purchases?,0,Video Games,CQ2Term
 "(has specified data input, type, Property)",has specified data input,type,Property,"What open source, maintained software can I use to process these in this format?",1,Software,CQ2Term
-"(hasConstraint, type, Property)",hasConstraint,type,Property,Are there animals that are carnivore but still eat some plants or parts of plants?,0,African Wildlife,CQ2Term
+"(has plant construction cost, type, Property)",has plant construction cost,type,Property,Are there animals that are carnivore but still eat some plants or parts of plants?,0,African Wildlife,CQ2Term
 "(Water meter, type, Class)",Water meter,type,Class,What are the manufacturer and the model of the water meter?,1,Water,CQ2Term
 "(livesIn, type, Property)",livesIn,type,Property,Where do the most paying customers live?,1,Video Games,CQ2Term
-"(has measurement, type, Property)",has measurement,type,Property,Where do the most paying customers live?,0,Video Games,CQ2Term
+"(hasCustomerCreditLimit, type, Property)",hasCustomerCreditLimit,type,Property,Where do the most paying customers live?,0,Video Games,CQ2Term
 "(eventTime, type, Property)",eventTime,type,Property,What time are most of the in app purchases done?,1,Video Games,CQ2Term
 "(playsGame, type, Property)",playsGame,type,Property,What games has the player played?,1,Video Games,CQ2Term
 "(Policy, type, Class)",Policy,type,Class,What conflict resolution strategy is specified by a policy?,1,ODRL,CQ2Term
-"(Game, type, Class)",Game,type,Class,What is the start date and time of the tariff in use in the water meter?,0,Water,CQ2Term
+"(Date palm, type, Class)",Date palm,type,Class,What is the start date and time of the tariff in use in the water meter?,0,Water,CQ2Term
 "(Game, type, Class)",Game,type,Class,What are the types of achievements a game can have?,1,Video Games,CQ2Term
-"(has specified data input, type, Property)",has specified data input,type,Property,Does a bouquet or body of a specific wine change with vintage year?,0,Wine,CQ2Term
+"(hasBodyTemperature, type, Property)",hasBodyTemperature,type,Property,Does a bouquet or body of a specific wine change with vintage year?,0,Wine,CQ2Term
 "(Water meter, type, Class)",Water meter,type,Class,What grapes are used to make Bordeaux wine?,0,Wine,CQ2Term
-"(InAppPurchaseEvent, type, Class)",InAppPurchaseEvent,type,Class,What is the start date and time of the tariff in use in the water meter?,0,Water,CQ2Term
+"(Time zone boundary, type, Class)",Time zone boundary,type,Class,What is the start date and time of the tariff in use in the water meter?,0,Water,CQ2Term
 "(Omnivore, type, Class)",Omnivore,type,Class,Which plant parts does [this omnivorous or herbivorourus animal] eat?,1,African Wildlife,CQ2Term
-"(Permission, type, Class)",Permission,type,Class,What were good vintages for Napa Zinfandel?,0,Wine,CQ2Term
+"(VintageMotorcycle, type, Class)",VintageMotorcycle,type,Class,What were good vintages for Napa Zinfandel?,0,Wine,CQ2Term
 "(.csv, type, Class)",.csv,type,Class,"Can this software export from its proprietary data format to an open format such as csv, txt?",1,Software,CQ2Term
-"(Player, type, Class)",Player,type,Class,Does a lion eat plants or plant parts?,0,African Wildlife,CQ2Term
-"(has period, type, Property)",has period,type,Property,What conflict resolution strategy is specified by a policy?,0,ODRL,CQ2Term
+"(lion statue, type, Class)",lion statue,type,Class,Does a lion eat plants or plant parts?,0,African Wildlife,CQ2Term
+"(NewYearResolution, type, Property)",NewYearResolution,type,Property,What conflict resolution strategy is specified by a policy?,0,ODRL,CQ2Term
 "(has interface, type, Property)",has interface,type,Property,Is this software available as a web service?,1,Software,CQ2Term
-"(has input, type, Property)",has input,type,Property,How are rights and duties supported for all contract parties?,0,ODRL,CQ2Term
+"(hasPoliticalPartyMembership, type, Property)",hasPoliticalPartyMembership,type,Property,How are rights and duties supported for all contract parties?,0,ODRL,CQ2Term
 "(eats, type, Property)",eats,type,Property,Which animals eat [these animals]?,1,African Wildlife,CQ2Term
 "(Task, type, Class)",Task,type,Class,What software can I use my data with to support my task?,1,Software,CQ2Term
-"(Meter, type, Class)",Meter,type,Class,How many players have made in app purchases?,0,Video Games,CQ2Term
+"(Playing, type, Class)",Playing,type,Class,How many players have made in app purchases?,0,Video Games,CQ2Term
 "(plant, type, Class)",plant,type,Class,Which plants eat animals?,1,African Wildlife,CQ2Term
-"(Player, type, Class)",Player,type,Class,What is the valid input for this software?,0,Software,CQ2Term
-"(Bordeaux, type, Class)",Bordeaux,type,Class,Which of the named and published algorithms does this tool use?,0,Software,CQ2Term
+"(Output, type, Class)",Output,type,Class,What is the valid input for this software?,0,Software,CQ2Term
+"(Toolkit, type, Class)",Toolkit,type,Class,Which of the named and published algorithms does this tool use?,0,Software,CQ2Term
 "(Rule, type, Class)",Rule,type,Class,Which rule is activated upon the failure of another rule?,1,ODRL,CQ2Term
-"(hasAction, type, Property)",hasAction,type,Property,What is the duration of the current tariff of the water meter?,0,Water,CQ2Term
-"(Format, type, Class)",Format,type,Class,Which plants eat animals?,0,African Wildlife,CQ2Term
+"(has current ocean speed, type, Property)",has current ocean speed,type,Property,What is the duration of the current tariff of the water meter?,0,Water,CQ2Term
+"(Animation, type, Class)",Animation,type,Class,Which plants eat animals?,0,African Wildlife,CQ2Term
 "(remedy, type, Property)",remedy,type,Property,What duty is specified as a remedy for the violation of a prohibition?,1,ODRL,CQ2Term
-"(Tariff, type, Class)",Tariff,type,Class,How are rights and duties supported for all contract parties?,0,ODRL,CQ2Term
+"(Right wing, type, Class)",Right wing,type,Class,How are rights and duties supported for all contract parties?,0,ODRL,CQ2Term
 "(Water meter, type, Class)",Water meter,type,Class,What firmware version is the water meter using?,1,Water,CQ2Term
-"(InAppPurchaseEvent, type, Class)",InAppPurchaseEvent,type,Class,What conflict resolution strategy is specified by a policy?,0,ODRL,CQ2Term
-"(Policy, type, Class)",Policy,type,Class,What were good vintages for Napa Zinfandel?,0,Wine,CQ2Term
+"(ConflictMineral, type, Class)",ConflictMineral,type,Class,What conflict resolution strategy is specified by a policy?,0,ODRL,CQ2Term
+"(VintageCamera, type, Class)",VintageCamera,type,Class,What were good vintages for Napa Zinfandel?,0,Wine,CQ2Term
 "(InheritRelation, type, Property)",InheritRelation,type,Property,Can the new data model express inheritance?,1,ODRL,CQ2Term
 "(Conflict Strategy Preference, type, Class)",Conflict Strategy Preference,type,Class,Where is the documentation?,0,Software,CQ2Term
 "(Version, type, Class)",Version,type,Class,"Given input x, what are the data exports for this version?",1,Software,CQ2Term
 "(hasAction, type, Property)",hasAction,type,Property,Which animals eat [these animals]?,0,African Wildlife,CQ2Term
 "(Vintage, type, Class)",Vintage,type,Class,What were good vintages for Napa Zinfandel?,1,Wine,CQ2Term
-"(has version, type, Property)",has version,type,Property,What are the types of achievements in this game?,0,Video Games,CQ2Term
-"(hasConstraint, type, Property)",hasConstraint,type,Property,What are the manufacturer and the model of the water meter?,0,Water,CQ2Term
-"(applies to, type, Property)",applies to,type,Property,How to express exclusive permissions?,0,ODRL,CQ2Term
-"(software, type, Class)",software,type,Class,What is the radio frequency level of the water meter?,0,Water,CQ2Term
+"(hasAcademicAchievementGrade, type, Property)",hasAcademicAchievementGrade,type,Property,What are the types of achievements in this game?,0,Video Games,CQ2Term
+"(has fashion model agency, type, Property)",has fashion model agency,type,Property,What are the manufacturer and the model of the water meter?,0,Water,CQ2Term
+"(hasExclusiveClubMembershipFee, type, Property)",hasExclusiveClubMembershipFee,type,Property,How to express exclusive permissions?,0,ODRL,CQ2Term
+"(radio jockey, type, Class)",radio jockey,type,Class,What is the radio frequency level of the water meter?,0,Water,CQ2Term
 "(software, type, Class)",software,type,Class,Is it free or not?,1,Software,CQ2Term
 "(Constraint, type, Class)",Constraint,type,Class,Shall ODRLv2 allow for nested constraints?,1,ODRL,CQ2Term
 "(Format, type, Class)",Format,type,Class,"Given input x, what are the data exports for this version?",1,Software,CQ2Term
 "(Game, type, Class)",Game,type,Class,List all games of a certain Genre?,1,Video Games,CQ2Term
-"(has version, type, Property)",has version,type,Property,What operator is used in the constraints of a prohibition?,0,ODRL,CQ2Term
+"(hasTelephoneOperatorLicense, type, Property)",hasTelephoneOperatorLicense,type,Property,What operator is used in the constraints of a prohibition?,0,ODRL,CQ2Term
 "(Water asset, type, Class)",Water asset,type,Class,What is the release date of the game?,0,Video Games,CQ2Term
-"(hasGameGenre, type, Property)",hasGameGenre,type,Property,What firmware version is the water meter using?,0,Water,CQ2Term
-"(Game, type, Class)",Game,type,Class,What is the duration of the current tariff of the water meter?,0,Water,CQ2Term
+"(has water boiling point, type, Property)",has water boiling point,type,Property,What firmware version is the water meter using?,0,Water,CQ2Term
+"(Tariff, hasDuration, WaterMeter)",Tariff,hasDuration,WaterMeter,What is the duration of the current tariff of the water meter?,0,Water,CQ2Term
 "(Water meter, type, Class)",Water meter,type,Class,What is the duration of the current tariff of the water meter?,1,Water,CQ2Term
 "(software, type, Class)",software,type,Class,"What open source, maintained software can I use to process these in this format?",1,Software,CQ2Term
-"(Constraint, type, Class)",Constraint,type,Class,Are there any modifications to the algorithm the tool uses?,0,Software,CQ2Term
-"(has billing period, type, Property)",has billing period,type,Property,"What type of software (API, Desktop application etc) is it?",0,Software,CQ2Term
-"(has website homepage, type, Property)",has website homepage,type,Property,Is Bordeaux a red or white wine?,0,Wine,CQ2Term
+"(tool shed, type, Class)",tool shed,type,Class,Are there any modifications to the algorithm the tool uses?,0,Software,CQ2Term
+"(has desktop wallpaper color, type, Property)",has desktop wallpaper color,type,Property,"What type of software (API, Desktop application etc) is it?",0,Software,CQ2Term
+"(red car, type, Property)",red car,type,Property,Is Bordeaux a red or white wine?,0,Wine,CQ2Term
 "(implements, type, Property)",implements,type,Property,Are there any modifications to the algorithm the tool uses?,1,Software,CQ2Term
 "(eats, type, Property)",eats,type,Property,Are there animals that are carnivore but still eat some plants or parts of plants?,1,African Wildlife,CQ2Term
-"(has license, type, Property)",has license,type,Property,Do we need 'Sequencing' as part of the REL?,0,ODRL,CQ2Term
+"(hasMusicSequencingTempo, type, Property)",hasMusicSequencingTempo,type,Property,Do we need 'Sequencing' as part of the REL?,0,ODRL,CQ2Term
 "(carnivore, type, Class)",carnivore,type,Class,Are there animals that are carnivore but still eat some plants or parts of plants?,1,African Wildlife,CQ2Term
-"(applies to, type, Property)",applies to,type,Property,What are the types of achievements a game can have?,0,Video Games,CQ2Term
+"(hasGameBirdHuntingSeason, type, Property)",hasGameBirdHuntingSeason,type,Property,What are the types of achievements a game can have?,0,Video Games,CQ2Term
 "(purchasesGameOffering, type, Property)",purchasesGameOffering,type,Property,How many players have made in app purchases?,1,Video Games,CQ2Term
 "(Game, type, Class)",Game,type,Class,What playing areas does a game have?,1,Video Games,CQ2Term
-"(hasOperator, type, Property)",hasOperator,type,Property,"What open source, maintained software can I use to process these in this format?",0,Software,CQ2Term
-"(Wine, type, Class)",Wine,type,Class,What is the billing date of the water meter?,0,Water,CQ2Term
+"(has river source elevation, type, Property)",has river source elevation,type,Property,"What open source, maintained software can I use to process these in this format?",0,Software,CQ2Term
+"(wine, type, Class)",wine,type,Class,What is the billing date of the water meter?,0,Water,CQ2Term
 "(hasAction, type, Property)",hasAction,type,Property,How to express exclusive permissions?,1,ODRL,CQ2Term
-"(software, type, Class)",software,type,Class,What achievements has a player obtained?,0,Video Games,CQ2Term
+"(RecordPlayer, type, Class)",RecordPlayer,type,Class,What achievements has a player obtained?,0,Video Games,CQ2Term
 "(Vintage, type, Class)",Vintage,type,Class,Does a bouquet or body of a specific wine change with vintage year?,1,Wine,CQ2Term
 "(animal, type, Class)",animal,type,Class,Are there animals that are carnivore but still eat some plants or parts of plants?,1,African Wildlife,CQ2Term
 "(is software for, type, Property)",is software for,type,Property,What software can I use my data with to support my task?,1,Software,CQ2Term
@@ -8686,41 +8668,41 @@
 "(Policy, type, Class)",Policy,type,Class,Which policy is directly linked to a given asset?,1,ODRL,CQ2Term
 "(has input, type, Property)",has input,type,Property,"Given input x, what are the data exports for this version?",1,Software,CQ2Term
 "(has version, type, Property)",has version,type,Property,"Given input x, what are the data exports for this version?",1,Software,CQ2Term
-"(has specified data output, type, Property)",has specified data output,type,Property,Shall ODRLv2 allow for nested constraints?,0,ODRL,CQ2Term
+"(hasBirdNestHeight, type, Property)",hasBirdNestHeight,type,Property,Shall ODRLv2 allow for nested constraints?,0,ODRL,CQ2Term
 "(InAppPurchaseEvent, type, Class)",InAppPurchaseEvent,type,Class,Where do the most paying customers live?,1,Video Games,CQ2Term
 "(software, type, Class)",software,type,Class,Is it FOSS?,1,Software,CQ2Term
 "(Achievement, type, Class)",Achievement,type,Class,What are the types of achievements in this game?,1,Video Games,CQ2Term
 "(Game, type, Class)",Game,type,Class,Who developed it?,0,Software,CQ2Term
-"(AssetCollection, type, Class)",AssetCollection,type,Class,What is the geolocation of the water meter?,0,Water,CQ2Term
+"(Parking meter, type, Class)",Parking meter,type,Class,What is the geolocation of the water meter?,0,Water,CQ2Term
 "(requires power, type, Property)",requires power,type,Property,What is the power of the water meter?,1,Water,CQ2Term
-"(or, type, Property)",or,type,Property,Which plant parts does [this omnivorous or herbivorourus animal] eat?,0,African Wildlife,CQ2Term
-"(Water meter, type, Class)",Water meter,type,Class,What playing areas does a game have?,0,Video Games,CQ2Term
-"(onlyOne, type, Property)",onlyOne,type,Property,What is the genre of the game?,0,Video Games,CQ2Term
-"(Format, type, Class)",Format,type,Class,Is Bordeaux a red or white wine?,0,Wine,CQ2Term
+"(has plant factory capacity, type, Property)",has plant factory capacity,type,Property,Which plant parts does [this omnivorous or herbivorourus animal] eat?,0,African Wildlife,CQ2Term
+"(PlaygroundSafetySurface, type, Class)",PlaygroundSafetySurface,type,Class,What playing areas does a game have?,0,Video Games,CQ2Term
+"(hasLiteraryGenre, type, Property)",hasLiteraryGenre,type,Property,What is the genre of the game?,0,Video Games,CQ2Term
+"(WhiteDwarfStar, type, Class)",WhiteDwarfStar,type,Class,Is Bordeaux a red or white wine?,0,Wine,CQ2Term
 "(is developed by, type, Property)",is developed by,type,Property,Who developed it?,1,Software,CQ2Term
 "(has specified data output, type, Property)",has specified data output,type,Property,Can software A work with data that are output from software B?,1,Software,CQ2Term
 "(Constraint, type, Class)",Constraint,type,Class,How to express constraints on requirements?,1,ODRL,CQ2Term
-"(Policy, type, Class)",Policy,type,Class,Which types of sensors are used in water infrastructures?,0,Water,CQ2Term
-"(has specified data output, type, Property)",has specified data output,type,Property,What time are most of the in app purchases done?,0,Video Games,CQ2Term
-"(Action, type, Class)",Action,type,Class,Does a lion eat plants or plant parts?,0,African Wildlife,CQ2Term
-"(Task, type, Class)",Task,type,Class,What is the tariff period of the water meter?,0,Water,CQ2Term
-"(Game, type, Class)",Game,type,Class,What were good vintages for Napa Zinfandel?,0,Wine,CQ2Term
+"(Water polo team, type, Class)",Water polo team,type,Class,Which types of sensors are used in water infrastructures?,0,Water,CQ2Term
+"(hasTimeSignature, type, Property)",hasTimeSignature,type,Property,What time are most of the in app purchases done?,0,Video Games,CQ2Term
+"(plant pot, type, Class)",plant pot,type,Class,Does a lion eat plants or plant parts?,0,African Wildlife,CQ2Term
+"(Period drama, type, Class)",Period drama,type,Class,What is the tariff period of the water meter?,0,Water,CQ2Term
+"(VintageFurniture, type, Class)",VintageFurniture,type,Class,What were good vintages for Napa Zinfandel?,0,Wine,CQ2Term
 "(has license, type, Property)",has license,type,Property,"What open source, maintained software can I use to process these in this format?",1,Software,CQ2Term
-"(has license, type, Property)",has license,type,Property,What are the types of achievements a game can have?,0,Video Games,CQ2Term
-"(Water property, type, Class)",Water property,type,Class,"What type of software (API, Desktop application etc) is it?",0,Software,CQ2Term
+"(hasMilitaryAchievementMedal, type, Property)",hasMilitaryAchievementMedal,type,Property,What are the types of achievements a game can have?,0,Video Games,CQ2Term
+"(desktop lamp, type, Class)",desktop lamp,type,Class,"What type of software (API, Desktop application etc) is it?",0,Software,CQ2Term
 "(animal, type, Class)",animal,type,Class,Is [this animal] a herbivore?,1,African Wildlife,CQ2Term
 "(Game, type, Class)",Game,type,Class,What are the types of achievements in this game?,1,Video Games,CQ2Term
 "(is developed by, type, Property)",is developed by,type,Property,Can we collaborate with developers of software x?,1,Software,CQ2Term
 "(Water meter, type, Class)",Water meter,type,Class,What is the version of the water meter?,1,Water,CQ2Term
 "(has download location, type, Property)",has download location,type,Property,Where can I get the software?,1,Software,CQ2Term
-"(Player, type, Class)",Player,type,Class,What software can I use my data with to support my task?,0,Software,CQ2Term
-"(partOf, type, Property)",partOf,type,Property,What games has the player played?,0,Video Games,CQ2Term
+"(task chair, type, Class)",task chair,type,Class,What software can I use my data with to support my task?,0,Software,CQ2Term
+"(hasTheaterPlayDirector, type, Property)",hasTheaterPlayDirector,type,Property,What games has the player played?,0,Video Games,CQ2Term
 "(has measurement, type, Property)",has measurement,type,Property,Which types of sensors are used in water infrastructures?,1,Water,CQ2Term
-"(Player, type, Class)",Player,type,Class,What duty is specified as a consequence of another duty?,0,ODRL,CQ2Term
+"(DutyFreeShop, type, Class)",DutyFreeShop,type,Class,What duty is specified as a consequence of another duty?,0,ODRL,CQ2Term
 "(Action, type, Class)",Action,type,Class,Shall the permissions 'Aggregation' and 'Disaggregation' be of the type Transfer Rights?,1,ODRL,CQ2Term
-"(Rule, type, Class)",Rule,type,Class,Is [this animal] a herbivore?,0,African Wildlife,CQ2Term
-"(livesIn, type, Property)",livesIn,type,Property,What is the hardware version number of the water meter?,0,Water,CQ2Term
-"(software, type, Class)",software,type,Class,Is [this animal] a herbivore?,0,African Wildlife,CQ2Term
+"(animal costume, type, Class)",animal costume,type,Class,Is [this animal] a herbivore?,0,African Wildlife,CQ2Term
+"(has telephone number prefix, type, Property)",has telephone number prefix,type,Property,What is the hardware version number of the water meter?,0,Water,CQ2Term
+"(animal cracker, type, Class)",animal cracker,type,Class,Is [this animal] a herbivore?,0,African Wildlife,CQ2Term
 "(Game, type, Class)",Game,type,Class,Who are the friends that play other games as well with this player?,1,Video Games,CQ2Term
 "(software, type, Class)",software,type,Class,What is the homepage of the software?,1,Software,CQ2Term
 "(Water meter, type, Class)",Water meter,type,Class,What items exist in a game?,0,Video Games,CQ2Term
@@ -8733,37 +8715,37 @@
 "(open source software license, type, Class)",open source software license,type,Class,Is it FOSS?,1,Software,CQ2Term
 "(eats, type, Property)",eats,type,Property,How to express constraints on requirements?,0,ODRL,CQ2Term
 "(has billing period, type, Property)",has billing period,type,Property,What is the billing date period of the water meter?,1,Water,CQ2Term
-"(has duration, type, Property)",has duration,type,Property,Which plant parts does [this omnivorous or herbivorourus animal] eat?,0,African Wildlife,CQ2Term
+"(has plantation land area, type, Property)",has plantation land area,type,Property,Which plant parts does [this omnivorous or herbivorourus animal] eat?,0,African Wildlife,CQ2Term
 "(hasItem, type, Property)",hasItem,type,Property,What items exist in a game?,1,Video Games,CQ2Term
-"(Player, type, Class)",Player,type,Class,Which policy is directly linked to a given asset?,0,ODRL,CQ2Term
+"(InsurancePolicyPremium, type, Class)",InsurancePolicyPremium,type,Class,Which policy is directly linked to a given asset?,0,ODRL,CQ2Term
 "(has website homepage, type, Property)",has website homepage,type,Property,What is the homepage of the software?,1,Software,CQ2Term
 "(ownsAchievement, type, Property)",ownsAchievement,type,Property,Which wine characteristics should I consider when choosing a wine?,0,Wine,CQ2Term
 "(Item, type, Class)",Item,type,Class,What items exist in a game?,1,Video Games,CQ2Term
 "(Rule, type, Class)",Rule,type,Class,What conflict resolution strategy is specified by a policy?,1,ODRL,CQ2Term
 "(software, type, Class)",software,type,Class,Which URL can I get it from?,1,Software,CQ2Term
-"(software, type, Class)",software,type,Class,What grapes are used to make Bordeaux wine?,0,Wine,CQ2Term
+"(GrapeCandy, type, Class)",GrapeCandy,type,Class,What grapes are used to make Bordeaux wine?,0,Wine,CQ2Term
 "(Duty, type, Class)",Duty,type,Class,How to express constraints on requirements?,1,ODRL,CQ2Term
 "(has website homepage, type, Property)",has website homepage,type,Property,Where can I get the software?,1,Software,CQ2Term
 "(eats, type, Property)",eats,type,Property,Which plants eat animals?,1,African Wildlife,CQ2Term
-"(Open source software license, type, Class)",Open source software license,type,Class,What were good vintages for Napa Zinfandel?,0,Wine,CQ2Term
+"(VintageTypewriter, type, Class)",VintageTypewriter,type,Class,What were good vintages for Napa Zinfandel?,0,Wine,CQ2Term
 "(scope, type, Property)",scope,type,Property,What do we lose if containers are no longer part of ODRL?,1,ODRL,CQ2Term
 "(has documentation, type, Property)",has documentation,type,Property,What time are most of the in app purchases done?,0,Video Games,CQ2Term
-"(desktop graphical user interface, type, Class)",desktop graphical user interface,type,Class,How are rights and duties supported for all contract parties?,0,ODRL,CQ2Term
-"(software, type, Class)",software,type,Class,Which types of actuators are used in water infrastructures?,0,Water,CQ2Term
-"(Tariff, type, Class)",Tariff,type,Class,Is [this animal] a herbivore?,0,African Wildlife,CQ2Term
+"(BirthdayParty, type, Class)",BirthdayParty,type,Class,How are rights and duties supported for all contract parties?,0,ODRL,CQ2Term
+"(Water ski, type, Class)",Water ski,type,Class,Which types of actuators are used in water infrastructures?,0,Water,CQ2Term
+"(animal print fabric, type, Class)",animal print fabric,type,Class,Is [this animal] a herbivore?,0,African Wildlife,CQ2Term
 "(madeFromGrape, type, Property)",madeFromGrape,type,Property,What grapes are used to make Bordeaux wine?,1,Wine,CQ2Term
 "(has output, type, Property)",has output,type,Property,Which wine characteristics should I consider when choosing a wine?,0,Wine,CQ2Term
-"(.csv, type, Class)",.csv,type,Class,What is the power of the water meter?,0,Water,CQ2Term
-"(has input, type, Property)",has input,type,Property,What conflict resolution strategy is specified by a policy?,0,ODRL,CQ2Term
+"(Power tool, type, Class)",Power tool,type,Class,What is the power of the water meter?,0,Water,CQ2Term
+"(hasImageResolution, type, Property)",hasImageResolution,type,Property,What conflict resolution strategy is specified by a policy?,0,ODRL,CQ2Term
 "(Game, type, Class)",Game,type,Class,What achievements does a game have?,1,Video Games,CQ2Term
 "(Asset, type, Class)",Asset,type,Class,Which policy is directly linked to a given asset?,1,ODRL,CQ2Term
-"(inheritsFrom, type, Property)",inheritsFrom,type,Property,What is the hardware version number of the water meter?,0,Water,CQ2Term
+"(has hardware store opening hours, type, Property)",has hardware store opening hours,type,Property,What is the hardware version number of the water meter?,0,Water,CQ2Term
 "(applies to, type, Property)",applies to,type,Property,How to express constraints on requirements?,0,ODRL,CQ2Term
 "(Sensor, type, Class)",Sensor,type,Class,Which types of sensors are used in water infrastructures?,1,Water,CQ2Term
 "(Meter, type, Class)",Meter,type,Class,What items exist in a game?,0,Video Games,CQ2Term
 "(YearValue, type, Property)",YearValue,type,Property,What were good vintages for Napa Zinfandel?,1,Wine,CQ2Term
 "(Game, type, Class)",Game,type,Class,What items exist in a game?,1,Video Games,CQ2Term
-"(Open source software license, type, Class)",Open source software license,type,Class,What is the version of the water meter?,0,Water,CQ2Term
+"(Meter stick, type, Class)",Meter stick,type,Class,What is the version of the water meter?,0,Water,CQ2Term
 "(hasAction, type, Property)",hasAction,type,Property,Shall the permissions 'Aggregation' and 'Disaggregation' be of the type Transfer Rights?,1,ODRL,CQ2Term
 "(hasAchievement, type, Property)",hasAchievement,type,Property,What grapes are used to make Bordeaux wine?,0,Wine,CQ2Term
 "(Genre, type, Class)",Genre,type,Class,List all games of a certain Genre?,1,Video Games,CQ2Term
@@ -8771,7 +8753,7 @@
 "(Rule, type, Class)",Rule,type,Class,What duty is specified as a remedy for the violation of a prohibition?,1,ODRL,CQ2Term
 "(software, type, Class)",software,type,Class,Which software tool created this data?,1,Software,CQ2Term
 "(WhiteWine, type, Class)",WhiteWine,type,Class,Is Bordeaux a red or white wine?,1,Wine,CQ2Term
-"(Plantparts, type, Class)",Plantparts,type,Class,What is the billing date period of the water meter?,0,Water,CQ2Term
+"(Date fruit, type, Class)",Date fruit,type,Class,What is the billing date period of the water meter?,0,Water,CQ2Term
 "(Constraint, type, Class)",Constraint,type,Class,How to express Condition via Constraints?,1,ODRL,CQ2Term
 "(eats, type, Property)",eats,type,Property,Which plant parts does [this omnivorous or herbivorourus animal] eat?,1,African Wildlife,CQ2Term
 "(application programming interface, type, Class)",application programming interface,type,Class,"What type of software (API, Desktop application etc) is it?",1,Software,CQ2Term
@@ -8782,92 +8764,92 @@
 "(has specified data output, type, Property)",has specified data output,type,Property,"Can this software export from its proprietary data format to an open format such as csv, txt?",1,Software,CQ2Term
 "(hasAchievement, type, Property)",hasAchievement,type,Property,What are the types of achievements a game can have?,1,Video Games,CQ2Term
 "(Prohibition, type, Class)",Prohibition,type,Class,What duty is specified as a remedy for the violation of a prohibition?,1,ODRL,CQ2Term
-"(Water meter, type, Class)",Water meter,type,Class,What are the types of achievements in this game?,0,Video Games,CQ2Term
+"(GameFish, type, Class)",GameFish,type,Class,What are the types of achievements in this game?,0,Video Games,CQ2Term
 "(hasAchievement, type, Property)",hasAchievement,type,Property,What achievements does a game have?,1,Video Games,CQ2Term
 "(software, type, Class)",software,type,Class,Is this software available as a web service?,1,Software,CQ2Term
-"(Asset, type, Class)",Asset,type,Class,Are there animals that are carnivore but still eat some plants or parts of plants?,0,African Wildlife,CQ2Term
+"(plant nursery, type, Class)",plant nursery,type,Class,Are there animals that are carnivore but still eat some plants or parts of plants?,0,African Wildlife,CQ2Term
 "(Water meter, type, Class)",Water meter,type,Class,What is the start date and time of the tariff in use in the water meter?,1,Water,CQ2Term
-"(hasduty, type, Property)",hasduty,type,Property,What are the chemical properties of water?,0,Water,CQ2Term
+"(has chemical factory employee count, type, Property)",has chemical factory employee count,type,Property,What are the chemical properties of water?,0,Water,CQ2Term
 "(has specified data output, type, Property)",has specified data output,type,Property,Which software tool created this data?,1,Software,CQ2Term
 "(Player, type, Class)",Player,type,Class,Which plant parts does [this omnivorous or herbivorourus animal] eat?,0,African Wildlife,CQ2Term
 "(web service, type, Class)",web service,type,Class,Is this software available as a web service?,1,Software,CQ2Term
 "(hasOperator, type, Property)",hasOperator,type,Property,How to express constraints on requirements?,1,ODRL,CQ2Term
 "(has specified data input, type, Property)",has specified data input,type,Property,What software can read a .cel file?,1,Software,CQ2Term
 "(has period, type, Property)",has period,type,Property,What is the tariff period of the water meter?,1,Water,CQ2Term
-"(assignee, type, Property)",assignee,type,Property,Can we collaborate with developers of software x?,0,Software,CQ2Term
-"(uses software, type, Property)",uses software,type,Property,What is the geolocation of the water meter?,0,Water,CQ2Term
+"(has real estate developer portfolio, type, Property)",has real estate developer portfolio,type,Property,Can we collaborate with developers of software x?,0,Software,CQ2Term
+"(has meter stick length, type, Property)",has meter stick length,type,Property,What is the geolocation of the water meter?,0,Water,CQ2Term
 "(hasConstraint, type, Property)",hasConstraint,type,Property,How to express constraints on requirements?,1,ODRL,CQ2Term
-"(Water Infrastructure, type, Class)",Water Infrastructure,type,Class,What is the username of the player?,0,Video Games,CQ2Term
-"(Tariff, type, Class)",Tariff,type,Class,Is Bordeaux a red or white wine?,0,Wine,CQ2Term
+"(PlayerPiano, type, Class)",PlayerPiano,type,Class,What is the username of the player?,0,Video Games,CQ2Term
+"(RedGiantStar, type, Class)",RedGiantStar,type,Class,Is Bordeaux a red or white wine?,0,Wine,CQ2Term
 "(consequence, type, Property)",consequence,type,Property,Do we need 'Sequencing' as part of the REL?,1,ODRL,CQ2Term
-"(has download location, type, Property)",has download location,type,Property,Is [this animal] a herbivore?,0,African Wildlife,CQ2Term
-"(Wine, type, Class)",Wine,type,Class,Is Bordeaux a red or white wine?,1,Wine,CQ2Term
-"(data item, type, Class)",data item,type,Class,Which animal eats which other animal?,0,African Wildlife,CQ2Term
+"(has animal costume size, type, Property)",has animal costume size,type,Property,Is [this animal] a herbivore?,0,African Wildlife,CQ2Term
+"(wine, type, Class)",wine,type,Class,Is Bordeaux a red or white wine?,1,Wine,CQ2Term
+"(animal shelter, type, Class)",animal shelter,type,Class,Which animal eats which other animal?,0,African Wildlife,CQ2Term
 "(operand, type, Property)",operand,type,Property,"How do we express 'and', 'or', 'xor' constraints?",1,ODRL,CQ2Term
 "(has support URL, type, Property)",has support URL,type,Property,Which plant parts does [this omnivorous or herbivorourus animal] eat?,0,African Wildlife,CQ2Term
 "(platform, type, Class)",platform,type,Class,What platform does the software run on?,1,Software,CQ2Term
-"(applies to, type, Property)",applies to,type,Property,Which software tool created this data?,0,Software,CQ2Term
-"(software, type, Class)",software,type,Class,List all games of a certain Genre?,0,Video Games,CQ2Term
+"(has tool handle material, type, Property)",has tool handle material,type,Property,Which software tool created this data?,0,Software,CQ2Term
+"(LiteraryGenre, type, Class)",LiteraryGenre,type,Class,List all games of a certain Genre?,0,Video Games,CQ2Term
 "(Water meter, type, Class)",Water meter,type,Class,"Given input x, what are the data exports for this version?",0,Software,CQ2Term
 "(Player, type, Class)",Player,type,Class,Where do the most paying customers live?,1,Video Games,CQ2Term
 "(Water Infrastructure, type, Class)",Water Infrastructure,type,Class,Which types of sensors are used in water infrastructures?,1,Water,CQ2Term
 "(obligation, type, Property)",obligation,type,Property,How to express constraints on requirements?,1,ODRL,CQ2Term
 "(hasConstraint, type, Property)",hasConstraint,type,Property,What firmware version is the water meter using?,0,Water,CQ2Term
-"(ownsAchievement, type, Property)",ownsAchievement,type,Property,Is it open source or not?,0,Software,CQ2Term
-"(Rule, type, Class)",Rule,type,Class,What is the version of the water meter?,0,Water,CQ2Term
+"(has open door width, type, Property)",has open door width,type,Property,Is it open source or not?,0,Software,CQ2Term
+"(Water clock, type, Class)",Water clock,type,Class,What is the version of the water meter?,0,Water,CQ2Term
 "(Item, type, Class)",Item,type,Class,What are the games where a player can use this item?,1,Video Games,CQ2Term
-"(Wine, type, Class)",Wine,type,Class,Which wine characteristics should I consider when choosing a wine?,1,Wine,CQ2Term
-"(Achievement, type, Class)",Achievement,type,Class,Does a lion eat plants or plant parts?,0,African Wildlife,CQ2Term
+"(wine, type, Class)",wine,type,Class,Which wine characteristics should I consider when choosing a wine?,1,Wine,CQ2Term
+"(lion dance costume, type, Class)",lion dance costume,type,Class,Does a lion eat plants or plant parts?,0,African Wildlife,CQ2Term
 "(Achievement, type, Class)",Achievement,type,Class,What are the types of achievements a game can have?,1,Video Games,CQ2Term
 "(hasOperator, type, Property)",hasOperator,type,Property,What operator is used in the constraints of a prohibition?,1,ODRL,CQ2Term
 "(Tariff, type, Class)",Tariff,type,Class,What is the tariff period of the water meter?,1,Water,CQ2Term
 "(isEventAssociatedToPlayer, type, Property)",isEventAssociatedToPlayer,type,Property,Which wine characteristics should I consider when choosing a wine?,0,Wine,CQ2Term
 "(username, type, Property)",username,type,Property,What is the username of the player?,1,Video Games,CQ2Term
-"(has website homepage, type, Property)",has website homepage,type,Property,Does a bouquet or body of a specific wine change with vintage year?,0,Wine,CQ2Term
-"(implements, type, Property)",implements,type,Property,What conflict resolution strategy is specified by a policy?,0,ODRL,CQ2Term
+"(hasBouquetRibbonColor, type, Property)",hasBouquetRibbonColor,type,Property,Does a bouquet or body of a specific wine change with vintage year?,0,Wine,CQ2Term
+"(hasMilitaryConflictStartDate, type, Property)",hasMilitaryConflictStartDate,type,Property,What conflict resolution strategy is specified by a policy?,0,ODRL,CQ2Term
 "(Tariff, type, Class)",Tariff,type,Class,What is the duration of the current tariff of the water meter?,1,Water,CQ2Term
 "(has license, type, Property)",has license,type,Property,Is it FOSS?,1,Software,CQ2Term
 "(software, type, Class)",software,type,Class,Can we collaborate with developers of software x?,1,Software,CQ2Term
-"(Item, type, Class)",Item,type,Class,Are there animals that are carnivore but still eat some plants or parts of plants?,0,African Wildlife,CQ2Term
+"(animal toy, type, Class)",animal toy,type,Class,Are there animals that are carnivore but still eat some plants or parts of plants?,0,African Wildlife,CQ2Term
 "(Meter, type, Class)",Meter,type,Class,Water meters can provide measurements according to different temporal settings.,1,Water,CQ2Term
 "(YearValue, type, Property)",YearValue,type,Property,Does a bouquet or body of a specific wine change with vintage year?,1,Wine,CQ2Term
-"(software, type, Class)",software,type,Class,Does a lion eat plants or plant parts?,0,African Wildlife,CQ2Term
-"(Water meter, type, Class)",Water meter,type,Class,Is Bordeaux a red or white wine?,0,Wine,CQ2Term
-"(Wine, type, Class)",Wine,type,Class,Which assets compose a water distribution infrastructure?,0,Water,CQ2Term
+"(lion emblem, type, Class)",lion emblem,type,Class,Does a lion eat plants or plant parts?,0,African Wildlife,CQ2Term
+"(RedTrafficLight, type, Class)",RedTrafficLight,type,Class,Is Bordeaux a red or white wine?,0,Wine,CQ2Term
+"(Water park, type, Class)",Water park,type,Class,Which assets compose a water distribution infrastructure?,0,Water,CQ2Term
 "(software, type, Class)",software,type,Class,Which plant parts does [this omnivorous or herbivorourus animal] eat?,0,African Wildlife,CQ2Term
-"(has website homepage, type, Property)",has website homepage,type,Property,Expressing the various roles of contract parties within the Permission/Duty element.,0,ODRL,CQ2Term
-"(VintageYear, type, Class)",VintageYear,type,Class,What is the geolocation of the water meter?,0,Water,CQ2Term
+"(hasTheaterRoleScript, type, Property)",hasTheaterRoleScript,type,Property,Expressing the various roles of contract parties within the Permission/Duty element.,0,ODRL,CQ2Term
+"(Water taxi, type, Class)",Water taxi,type,Class,What is the geolocation of the water meter?,0,Water,CQ2Term
 "(animal, type, Class)",animal,type,Class,Which animals eat [these animals]?,1,African Wildlife,CQ2Term
 "(Party, type, Class)",Party,type,Class,Expressing the various roles of contract parties within the Permission/Duty element.,1,ODRL,CQ2Term
-"(ownsItem, type, Property)",ownsItem,type,Property,Where can I get the software?,0,Software,CQ2Term
-"(Meter, type, Class)",Meter,type,Class,What time are most of the in app purchases done?,0,Video Games,CQ2Term
+"(has software company office rent, type, Property)",has software company office rent,type,Property,Where can I get the software?,0,Software,CQ2Term
+"(TimeCapsule, type, Class)",TimeCapsule,type,Class,What time are most of the in app purchases done?,0,Video Games,CQ2Term
 "(software, type, Class)",software,type,Class,What are the input and output formats for this software?,1,Software,CQ2Term
 "(has firmware version, type, Property)",has firmware version,type,Property,What firmware version is the water meter using?,1,Water,CQ2Term
-"(animal, type, Class)",animal,type,Class,Shall ODRLv2 allow for nested constraints?,0,ODRL,CQ2Term
+"(NestedDoll, type, Class)",NestedDoll,type,Class,Shall ODRLv2 allow for nested constraints?,0,ODRL,CQ2Term
 "(Zinfandel, type, Class)",Zinfandel,type,Class,What were good vintages for Napa Zinfandel?,1,Wine,CQ2Term
 "(andSequence, type, Property)",andSequence,type,Property,Do we need 'Sequencing' as part of the REL?,1,ODRL,CQ2Term
 "(software, type, Class)",software,type,Class,Does this software provide XML editing?,1,Software,CQ2Term
-"(eventTime, type, Property)",eventTime,type,Property,What firmware version is the water meter using?,0,Water,CQ2Term
+"(has water polo team captain, type, Property)",has water polo team captain,type,Property,What firmware version is the water meter using?,0,Water,CQ2Term
 "(plant, type, Class)",plant,type,Class,Are there animals that are carnivore but still eat some plants or parts of plants?,1,African Wildlife,CQ2Term
 "(has model, type, Property)",has model,type,Property,What are the manufacturer and the model of the water meter?,1,Water,CQ2Term
-"(has interface, type, Property)",has interface,type,Property,What do we lose if containers are no longer part of ODRL?,0,ODRL,CQ2Term
-"(isEventAssociatedToPlayer, type, Property)",isEventAssociatedToPlayer,type,Property,Is [this animal] a herbivore?,0,African Wildlife,CQ2Term
+"(hasShippingContainerTareWeight, type, Property)",hasShippingContainerTareWeight,type,Property,What do we lose if containers are no longer part of ODRL?,0,ODRL,CQ2Term
+"(has animal cracker shape, type, Property)",has animal cracker shape,type,Property,Is [this animal] a herbivore?,0,African Wildlife,CQ2Term
 "(Game, type, Class)",Game,type,Class,Shall the permissions 'Aggregation' and 'Disaggregation' be of the type Transfer Rights?,0,ODRL,CQ2Term
-"(Rule, type, Class)",Rule,type,Class,Which plants eat animals?,0,African Wildlife,CQ2Term
+"(plant stand, type, Class)",plant stand,type,Class,Which plants eat animals?,0,African Wildlife,CQ2Term
 "(playsGame, type, Property)",playsGame,type,Property,Who are the friends that play other games as well with this player?,1,Video Games,CQ2Term
 "(PlayingArea, type, Class)",PlayingArea,type,Class,Is it FOSS?,0,Software,CQ2Term
-"(RedWine, type, Class)",RedWine,type,Class,What is the radio frequency level of the water meter?,0,Water,CQ2Term
+"(Radio drama, type, Class)",Radio drama,type,Class,What is the radio frequency level of the water meter?,0,Water,CQ2Term
 "(has specified data input, type, Property)",has specified data input,type,Property,What grapes are used to make Bordeaux wine?,0,Wine,CQ2Term
 "(Bordeaux, type, Class)",Bordeaux,type,Class,What grapes are used to make Bordeaux wine?,1,Wine,CQ2Term
 "(Game, type, Class)",Game,type,Class,When was the 1.0 version released?,0,Software,CQ2Term
 "(Duty, type, Class)",Duty,type,Class,Does this software provide XML editing?,0,Software,CQ2Term
 "(software, type, Class)",software,type,Class,What is the version of this software?,1,Software,CQ2Term
 "(has measurement, type, Property)",has measurement,type,Property,Which types of actuators are used in water infrastructures?,1,Water,CQ2Term
-"(WineGrape, type, Class)",WineGrape,type,Class,Water meters can provide measurements according to different temporal settings.,0,Water,CQ2Term
-"(has interface, type, Property)",has interface,type,Property,Which rule is activated upon the failure of another rule?,0,ODRL,CQ2Term
+"(Water slide, type, Class)",Water slide,type,Class,Water meters can provide measurements according to different temporal settings.,0,Water,CQ2Term
+"(hasCropFailureInsurancePremium, type, Property)",hasCropFailureInsurancePremium,type,Property,Which rule is activated upon the failure of another rule?,0,ODRL,CQ2Term
 "(Game, type, Class)",Game,type,Class,A water meter is a device that measures different aspects of a water infrastructure.,0,Water,CQ2Term
 "(eats, type, Property)",eats,type,Property,Does a lion eat plants or plant parts?,1,African Wildlife,CQ2Term
-"(Player, type, Class)",Player,type,Class,"Can this software export from its proprietary data format to an open format such as csv, txt?",0,Software,CQ2Term
+"(export cargo ship, type, Class)",export cargo ship,type,Class,"Can this software export from its proprietary data format to an open format such as csv, txt?",0,Software,CQ2Term
 "(LogicalConstraint, type, Class)",LogicalConstraint,type,Class,Shall ODRLv2 allow for nested constraints?,1,ODRL,CQ2Term
 "(function, type, Property)",function,type,Property,Expressing the various roles of contract parties within the Permission/Duty element.,1,ODRL,CQ2Term
 "(applies to, type, Property)",applies to,type,Property,What is the billing date period of the water meter?,1,Water,CQ2Term
@@ -8913,7 +8895,7 @@
 "(hasVintageYear, type, Property)",hasVintageYear,type,Property,Is [this animal] a herbivore?,0,African Wildlife,CQ2Term
 "(hasOperator, type, Property)",hasOperator,type,Property,What is the version of this software?,0,Software,CQ2Term
 "(applies to, type, Property)",applies to,type,Property,Does a bouquet or body of a specific wine change with vintage year?,0,Wine,CQ2Term
-"(Wine, type, Class)",Wine,type,Class,Does a bouquet or body of a specific wine change with vintage year?,1,Wine,CQ2Term
+"(wine, type, Class)",wine,type,Class,Does a bouquet or body of a specific wine change with vintage year?,1,Wine,CQ2Term
 "(isEventAssociatedToPlayer, type, Property)",isEventAssociatedToPlayer,type,Property,Where do the players who have done the most IAP live?,1,Video Games,CQ2Term
 "(Permission, type, Class)",Permission,type,Class,Shall the permissions 'Aggregation' and 'Disaggregation' be of the type Transfer Rights?,1,ODRL,CQ2Term
 "(ownsAchievement, type, Property)",ownsAchievement,type,Property,What are the achievements of my friends?,1,Video Games,CQ2Term
@@ -8976,24 +8958,24 @@
 "(operand, type, Property)",operand,type,Property,Is it FOSS?,0,Software,CQ2Term
 "(has billing date, type, Property)",has billing date,type,Property,What is the billing date period of the water meter?,1,Water,CQ2Term
 "(operates at radio frequency, type, Property)",operates at radio frequency,type,Property,Is Bordeaux a red or white wine?,0,Wine,CQ2Term
-"(Action, type, Class)",Action,type,Class,Which wine characteristics should I consider when choosing a wine?,0,Wine,CQ2Term
+"(WineRack, type, Class)",WineRack,type,Class,Which wine characteristics should I consider when choosing a wine?,0,Wine,CQ2Term
 "(software, type, Class)",software,type,Class,Which rule is activated upon the failure of another rule?,0,ODRL,CQ2Term
-"(Asset, type, Class)",Asset,type,Class,Can software A work with data that are output from software B?,0,Software,CQ2Term
+"(work boot, type, Class)",work boot,type,Class,Can software A work with data that are output from software B?,0,Software,CQ2Term
 "(operates at radio frequency, type, Property)",operates at radio frequency,type,Property,What is the radio frequency level of the water meter?,1,Water,CQ2Term
-"(Version, type, Class)",Version,type,Class,What operator is used in the constraints of a prohibition?,0,ODRL,CQ2Term
-"(herbivore, type, Class)",herbivore,type,Class,What software can read a .cel file?,0,Software,CQ2Term
-"(carnivore, type, Class)",carnivore,type,Class,Does a bouquet or body of a specific wine change with vintage year?,0,Wine,CQ2Term
+"(TelephoneOperator, type, Class)",TelephoneOperator,type,Class,What operator is used in the constraints of a prohibition?,0,ODRL,CQ2Term
+"(reading lamp, type, Class)",reading lamp,type,Class,What software can read a .cel file?,0,Software,CQ2Term
+"(BodyLotion, type, Class)",BodyLotion,type,Class,Does a bouquet or body of a specific wine change with vintage year?,0,Wine,CQ2Term
 "(Plantparts, type, Class)",Plantparts,type,Class,Which wine characteristics should I consider when choosing a wine?,0,Wine,CQ2Term
-"(uses software, type, Property)",uses software,type,Property,What do we lose if containers are no longer part of ODRL?,0,ODRL,CQ2Term
+"(hasFoodContainerLidColor, type, Property)",hasFoodContainerLidColor,type,Property,What do we lose if containers are no longer part of ODRL?,0,ODRL,CQ2Term
 "(uses software, type, Property)",uses software,type,Property,Does this software provide XML editing?,1,Software,CQ2Term
 "(isEventAssociatedToPlayer, type, Property)",isEventAssociatedToPlayer,type,Property,How many players have made in app purchases?,1,Video Games,CQ2Term
 "(Vintage, type, Class)",Vintage,type,Class,Which types of sensors are used in water infrastructures?,0,Water,CQ2Term
 "(hasWineDescriptor, type, Property)",hasWineDescriptor,type,Property,A water meter is a device that measures different aspects of a water infrastructure.,0,Water,CQ2Term
 "(Water meter, type, Class)",Water meter,type,Class,What is the hardware version number of the water meter?,1,Water,CQ2Term
-"(Constraint, type, Class)",Constraint,type,Class,What are the achievements your friend has received?,0,Video Games,CQ2Term
+"(FriendshipBracelet, type, Class)",FriendshipBracelet,type,Class,What are the achievements your friend has received?,0,Video Games,CQ2Term
 "(herbivore, type, Class)",herbivore,type,Class,Which plant parts does [this omnivorous or herbivorourus animal] eat?,1,African Wildlife,CQ2Term
 "(Meter, type, Class)",Meter,type,Class,What is the version of the water meter?,1,Water,CQ2Term
-"(playsGame, type, Property)",playsGame,type,Property,Which rule is activated upon the failure of another rule?,0,ODRL,CQ2Term
+"(hasSchoolRulePenalty, type, Property)",hasSchoolRulePenalty,type,Property,Which rule is activated upon the failure of another rule?,0,ODRL,CQ2Term
 "(plant, type, Class)",plant,type,Class,Is this software available as a web service?,0,Software,CQ2Term
 "(Key Performance Indicator, type, Class)",Key Performance Indicator,type,Class,Which water indicators are defined for Burgos?,1,Water,CQ2Term
 "(CEL binary format, type, Class)",CEL binary format,type,Class,How to express exclusive permissions?,0,ODRL,CQ2Term
@@ -9003,25 +8985,25 @@
 "(Sensor, type, Class)",Sensor,type,Class,What achievements does a game have?,0,Video Games,CQ2Term
 "(isEventAssociatedToPlayer, type, Property)",isEventAssociatedToPlayer,type,Property,What is the fabrication number of the water meter?,0,Water,CQ2Term
 "(Player, type, Class)",Player,type,Class,What games has the player played?,1,Video Games,CQ2Term
-"(Operator, type, Class)",Operator,type,Class,Which plant parts does [this omnivorous or herbivorourus animal] eat?,0,African Wildlife,CQ2Term
-"(LogicalConstraint, type, Class)",LogicalConstraint,type,Class,Which animals eat [these animals]?,0,African Wildlife,CQ2Term
+"(plant fiber textile, type, Class)",plant fiber textile,type,Class,Which plant parts does [this omnivorous or herbivorourus animal] eat?,0,African Wildlife,CQ2Term
+"(animal mask, type, Class)",animal mask,type,Class,Which animals eat [these animals]?,0,African Wildlife,CQ2Term
 "(animal, type, Class)",animal,type,Class,What items exist in a game?,0,Video Games,CQ2Term
-"(Water meter, type, Class)",Water meter,type,Class,Can the new data model express inheritance?,0,ODRL,CQ2Term
+"(InheritanceTax, type, Class)",InheritanceTax,type,Class,Can the new data model express inheritance?,0,ODRL,CQ2Term
 "(has specified data input, type, Property)",has specified data input,type,Property,Can software A work with data that are output from software B?,1,Software,CQ2Term
 "(failure, type, Property)",failure,type,Property,Which rule is activated upon the failure of another rule?,1,ODRL,CQ2Term
 "(has release date, type, Property)",has release date,type,Property,When was the 1.0 version released?,1,Software,CQ2Term
-"(has specified data output, type, Property)",has specified data output,type,Property,What items does the player have?,0,Video Games,CQ2Term
+"(hasPlayerPianoPedalCount, type, Property)",hasPlayerPianoPedalCount,type,Property,What items does the player have?,0,Video Games,CQ2Term
 "(PlayingArea, type, Class)",PlayingArea,type,Class,What playing areas does a game have?,1,Video Games,CQ2Term
 "(LogicalConstraint, type, Class)",LogicalConstraint,type,Class,"How do we express 'and', 'or', 'xor' constraints?",1,ODRL,CQ2Term
 "(assigner, type, Property)",assigner,type,Property,Which types of actuators are used in water infrastructures?,0,Water,CQ2Term
 "(Device, type, Class)",Device,type,Class,A water meter is a device that measures different aspects of a water infrastructure.,1,Water,CQ2Term
-"(has manufacturer, type, Property)",has manufacturer,type,Property,Which animals eat [these animals]?,0,African Wildlife,CQ2Term
+"(has animal toy material, type, Property)",has animal toy material,type,Property,Which animals eat [these animals]?,0,African Wildlife,CQ2Term
 "(City, type, Class)",City,type,Class,Which water indicators are defined for Burgos?,1,Water,CQ2Term
 "(Player, type, Class)",Player,type,Class,Where do the players who have done the most IAP live?,1,Video Games,CQ2Term
 "(Achievement, type, Class)",Achievement,type,Class,Which policy is directly linked to a given asset?,0,ODRL,CQ2Term
-"(isFriendWithPlayer, type, Property)",isFriendWithPlayer,type,Property,"Given input x, what are the data exports for this version?",0,Software,CQ2Term
+"(has export cargo weight, type, Property)",has export cargo weight,type,Property,"Given input x, what are the data exports for this version?",0,Software,CQ2Term
 "(WhiteBordeaux, type, Class)",WhiteBordeaux,type,Class,Is Bordeaux a red or white wine?,1,Wine,CQ2Term
-"(Party, type, Class)",Party,type,Class,Is Bordeaux a red or white wine?,0,Wine,CQ2Term
+"(WhiteMarbleSculpture, type, Class)",WhiteMarbleSculpture,type,Class,Is Bordeaux a red or white wine?,0,Wine,CQ2Term
 "(Constraint, type, Class)",Constraint,type,Class,Who developed it?,0,Software,CQ2Term
 "(isFriendWithPlayer, type, Property)",isFriendWithPlayer,type,Property,Who are the friends that play other games as well with this player?,1,Video Games,CQ2Term
 "(Algorithm, type, Class)",Algorithm,type,Class,Are there any modifications to the algorithm the tool uses?,1,Software,CQ2Term
@@ -9029,7 +9011,7 @@
 "(Player, type, Class)",Player,type,Class,What are the chemical properties of water?,0,Water,CQ2Term
 "(ownsAchievement, type, Property)",ownsAchievement,type,Property,What achievements has a player obtained?,1,Video Games,CQ2Term
 "(hasItem, type, Property)",hasItem,type,Property,What is the hardware version number of the water meter?,0,Water,CQ2Term
-"(Zinfandel, type, Class)",Zinfandel,type,Class,What is the version of this software?,0,Software,CQ2Term
+"(cover version song, type, Class)",cover version song,type,Class,What is the version of this software?,0,Software,CQ2Term
 "(Version, type, Class)",Version,type,Class,What is the version of this software?,1,Software,CQ2Term
 "(has Geometry, type, Property)",has Geometry,type,Property,What is the geolocation of the water meter?,1,Water,CQ2Term
 "(Water meter, type, Class)",Water meter,type,Class,What is the billing date of the water meter?,1,Water,CQ2Term
@@ -9038,15 +9020,15 @@
 "(Plantparts, type, Class)",Plantparts,type,Class,Does a lion eat plants or plant parts?,1,African Wildlife,CQ2Term
 "(has billing date, type, Property)",has billing date,type,Property,What is the billing date of the water meter?,1,Water,CQ2Term
 "(Water Infrastructure, type, Class)",Water Infrastructure,type,Class,A water meter is a device that measures different aspects of a water infrastructure.,1,Water,CQ2Term
-"(YearValue, type, Property)",YearValue,type,Property,Can the new data model express inheritance?,0,ODRL,CQ2Term
+"(hasInheritanceTaxRate, type, Property)",hasInheritanceTaxRate,type,Property,Can the new data model express inheritance?,0,ODRL,CQ2Term
 "(web service, type, Class)",web service,type,Class,Water meters can provide measurements according to different temporal settings.,0,Water,CQ2Term
 "(text editing, type, Class)",text editing,type,Class,How to express exclusive permissions?,0,ODRL,CQ2Term
 "(isEventAssociatedToPlayer, type, Property)",isEventAssociatedToPlayer,type,Property,Where do the players live who have not made any IAP?,1,Video Games,CQ2Term
-"(has start timestamp, type, Property)",has start timestamp,type,Property,Which plants eat animals?,0,African Wildlife,CQ2Term
+"(has plant pot diameter, type, Property)",has plant pot diameter,type,Property,Which plants eat animals?,0,African Wildlife,CQ2Term
 "(madeFromGrape, type, Property)",madeFromGrape,type,Property,Which rule is activated upon the failure of another rule?,0,ODRL,CQ2Term
 "(targetPolicy, type, Property)",targetPolicy,type,Property,Which policy is directly linked to a given asset?,1,ODRL,CQ2Term
 "(hasVintageYear, type, Property)",hasVintageYear,type,Property,Does a bouquet or body of a specific wine change with vintage year?,1,Wine,CQ2Term
-"(ownsItem, type, Property)",ownsItem,type,Property,Which of the named and published algorithms does this tool use?,0,Software,CQ2Term
+"(has toolbox lock type, type, Property)",has toolbox lock type,type,Property,Which of the named and published algorithms does this tool use?,0,Software,CQ2Term
 "(eats, type, Property)",eats,type,Property,What operator is used in the constraints of a prohibition?,0,ODRL,CQ2Term
 "(has output, type, Property)",has output,type,Property,"Given input x, what are the data exports for this version?",1,Software,CQ2Term
 "(Water meter, type, Class)",Water meter,type,Class,What is the tariff period of the water meter?,1,Water,CQ2Term
@@ -9054,19 +9036,19 @@
 "(Player, type, Class)",Player,type,Class,What is the username of the player?,1,Video Games,CQ2Term
 "(software, type, Class)",software,type,Class,What is the username of the player?,0,Video Games,CQ2Term
 "(partOf, type, Property)",partOf,type,Property,What do we lose if containers are no longer part of ODRL?,1,ODRL,CQ2Term
-"(Measurement, type, Class)",Measurement,type,Class,Which animal eats which other animal?,0,African Wildlife,CQ2Term
-"(Achievement, type, Class)",Achievement,type,Class,What software can read a .cel file?,0,Software,CQ2Term
+"(animal puppet, type, Class)",animal puppet,type,Class,Which animal eats which other animal?,0,African Wildlife,CQ2Term
+"(software company cafeteria, type, Class)",software company cafeteria,type,Class,What software can read a .cel file?,0,Software,CQ2Term
 "(AssetCollection, type, Class)",AssetCollection,type,Class,What do we lose if containers are no longer part of ODRL?,1,ODRL,CQ2Term
-"(consequence, type, Property)",consequence,type,Property,What are the achievements of my friends?,0,Video Games,CQ2Term
+"(hasFriendshipBraceletLength, type, Property)",hasFriendshipBraceletLength,type,Property,What are the achievements of my friends?,0,Video Games,CQ2Term
 "(has key performance indicator, type, Property)",has key performance indicator,type,Property,Which water indicators are defined for Burgos?,1,Water,CQ2Term
-"(Key Performance Indicator, type, Class)",Key Performance Indicator,type,Class,Which animals eat [these animals]?,0,African Wildlife,CQ2Term
-"(releaseDate, type, Property)",releaseDate,type,Property,Which plants eat animals?,0,African Wildlife,CQ2Term
+"(animal wallpaper, type, Class)",animal wallpaper,type,Class,Which animals eat [these animals]?,0,African Wildlife,CQ2Term
+"(has plant stand height, type, Property)",has plant stand height,type,Property,Which plants eat animals?,0,African Wildlife,CQ2Term
 "(Water asset, type, Class)",Water asset,type,Class,Which assets compose a water distribution infrastructure?,1,Water,CQ2Term
-"(Game, type, Class)",Game,type,Class,Is Bordeaux a red or white wine?,0,Wine,CQ2Term
+"(RedBrickHouse, type, Class)",RedBrickHouse,type,Class,Is Bordeaux a red or white wine?,0,Wine,CQ2Term
 "(Water property, type, Class)",Water property,type,Class,What are the chemical properties of water?,1,Water,CQ2Term
 "(relation, type, Property)",relation,type,Property,What do we lose if containers are no longer part of ODRL?,1,ODRL,CQ2Term
-"(open source software license, type, Class)",open source software license,type,Class,What were good vintages for Napa Zinfandel?,0,Wine,CQ2Term
-"(Data, type, Class)",Data,type,Class,Which animal eats which other animal?,0,African Wildlife,CQ2Term
+"(VintageRadio, type, Class)",VintageRadio,type,Class,What were good vintages for Napa Zinfandel?,0,Wine,CQ2Term
+"(animal calendar, type, Class)",animal calendar,type,Class,Which animal eats which other animal?,0,African Wildlife,CQ2Term
 "(has specified data output, type, Property)",has specified data output,type,Property,Who are the friends that play other games as well with this player?,0,Video Games,CQ2Term
 "(hasAchievement, type, Property)",hasAchievement,type,Property,Is it free or not?,0,Software,CQ2Term
 "(has support URL, type, Property)",has support URL,type,Property,Which URL can I get it from?,1,Software,CQ2Term
@@ -9079,36 +9061,36 @@
 "(Format, type, Class)",Format,type,Class,What are the input and output formats for this software?,1,Software,CQ2Term
 "(Meter, type, Class)",Meter,type,Class,Where is the documentation?,0,Software,CQ2Term
 "(software, type, Class)",software,type,Class,Which policy is directly linked to a given asset?,0,ODRL,CQ2Term
-"(hasAchievement, type, Property)",hasAchievement,type,Property,Expressing the various roles of contract parties within the Permission/Duty element.,0,ODRL,CQ2Term
+"(hasBirthdayPartyVenue, type, Property)",hasBirthdayPartyVenue,type,Property,Expressing the various roles of contract parties within the Permission/Duty element.,0,ODRL,CQ2Term
 "(XML, type, Class)",XML,type,Class,Does this software provide XML editing?,1,Software,CQ2Term
-"(and, type, Property)",and,type,Property,What grapes are used to make Bordeaux wine?,0,Wine,CQ2Term
+"(hasGrapeJellyJarSize, type, Property)",hasGrapeJellyJarSize,type,Property,What grapes are used to make Bordeaux wine?,0,Wine,CQ2Term
 "(Duty, type, Class)",Duty,type,Class,A water meter is a device that measures different aspects of a water infrastructure.,0,Water,CQ2Term
-"(Player, type, Class)",Player,type,Class,What grapes are used to make Bordeaux wine?,0,Wine,CQ2Term
+"(GrapePatternWallpaper, type, Class)",GrapePatternWallpaper,type,Class,What grapes are used to make Bordeaux wine?,0,Wine,CQ2Term
 "(Water meter, type, Class)",Water meter,type,Class,Are there any modifications to the algorithm the tool uses?,0,Software,CQ2Term
 "(handlePolicyConflicts, type, Property)",handlePolicyConflicts,type,Property,What conflict resolution strategy is specified by a policy?,1,ODRL,CQ2Term
 "(hasProhibition, type, Property)",hasProhibition,type,Property,How many players have made in app purchases?,0,Video Games,CQ2Term
 "(playsGame, type, Property)",playsGame,type,Property,What are the games where a player can use this item?,1,Video Games,CQ2Term
-"(has version, type, Property)",has version,type,Property,What duty is specified as a remedy for the violation of a prohibition?,0,ODRL,CQ2Term
-"(has property, type, Property)",has property,type,Property,What games has the player played?,0,Video Games,CQ2Term
-"(livesIn, type, Property)",livesIn,type,Property,Does a bouquet or body of a specific wine change with vintage year?,0,Wine,CQ2Term
+"(hasDutyFreeShopFloorArea, type, Property)",hasDutyFreeShopFloorArea,type,Property,What duty is specified as a remedy for the violation of a prohibition?,0,ODRL,CQ2Term
+"(hasPlayerPianoManufacturer, type, Property)",hasPlayerPianoManufacturer,type,Property,What games has the player played?,0,Video Games,CQ2Term
+"(hasBodyArmorWeight, type, Property)",hasBodyArmorWeight,type,Property,Does a bouquet or body of a specific wine change with vintage year?,0,Wine,CQ2Term
 "(has documentation, type, Property)",has documentation,type,Property,Where is the documentation?,1,Software,CQ2Term
 "(software, type, Class)",software,type,Class,How to express Condition via Constraints?,0,ODRL,CQ2Term
 "(Bordeaux, type, Class)",Bordeaux,type,Class,What is the version of the water meter?,0,Water,CQ2Term
-"(Tariff, type, Class)",Tariff,type,Class,What is the valid input for this software?,0,Software,CQ2Term
-"(consequence, type, Property)",consequence,type,Property,What grapes are used to make Bordeaux wine?,0,Wine,CQ2Term
+"(input tax credit, type, Class)",input tax credit,type,Class,What is the valid input for this software?,0,Software,CQ2Term
+"(hasGrapePatternFabricWidth, type, Property)",hasGrapePatternFabricWidth,type,Property,What grapes are used to make Bordeaux wine?,0,Wine,CQ2Term
 "(eats, type, Property)",eats,type,Property,Which animal eats which other animal?,1,African Wildlife,CQ2Term
 "(Achievement, type, Class)",Achievement,type,Class,What are the achievements your friend has received?,1,Video Games,CQ2Term
 "(hasduty, type, Property)",hasduty,type,Property,How are rights and duties supported for all contract parties?,1,ODRL,CQ2Term
 "(data item, type, Class)",data item,type,Class,"How do we express 'and', 'or', 'xor' constraints?",0,ODRL,CQ2Term
-"(andSequence, type, Property)",andSequence,type,Property,Which animal eats which other animal?,0,African Wildlife,CQ2Term
+"(has animal puppet string count, type, Property)",has animal puppet string count,type,Property,Which animal eats which other animal?,0,African Wildlife,CQ2Term
 "(Water, type, Class)",Water,type,Class,Are there animals that are carnivore but still eat some plants or parts of plants?,0,African Wildlife,CQ2Term
 "(Not Free, type, Class)",Not Free,type,Class,Is it free or not?,1,Software,CQ2Term
 "(has hardware version, type, Property)",has hardware version,type,Property,What is the hardware version number of the water meter?,1,Water,CQ2Term
 "(Free, type, Class)",Free,type,Class,Is it free or not?,1,Software,CQ2Term
 "(Player, type, Class)",Player,type,Class,Where do the players live who have not made any IAP?,1,Video Games,CQ2Term
-"(Omnivore, type, Class)",Omnivore,type,Class,Is Bordeaux a red or white wine?,0,Wine,CQ2Term
-"(isFriendWithPlayer, type, Property)",isFriendWithPlayer,type,Property,Can software A work with data that are output from software B?,0,Software,CQ2Term
-"(Plantparts, type, Class)",Plantparts,type,Class,Can the new data model express inheritance?,0,ODRL,CQ2Term
+"(WhiteNoiseMachine, type, Class)",WhiteNoiseMachine,type,Class,Is Bordeaux a red or white wine?,0,Wine,CQ2Term
+"(has work boot shoe size, type, Property)",has work boot shoe size,type,Property,Can software A work with data that are output from software B?,0,Software,CQ2Term
+"(FashionModel, type, Class)",FashionModel,type,Class,Can the new data model express inheritance?,0,ODRL,CQ2Term
 "(eats, type, Property)",eats,type,Property,Where do the most paying customers live?,0,Video Games,CQ2Term
 "(animal, type, Class)",animal,type,Class,Which animal eats which other animal?,1,African Wildlife,CQ2Term
 "(Water meter, type, Class)",Water meter,type,Class,Which plant parts does [this omnivorous or herbivorourus animal] eat?,0,African Wildlife,CQ2Term
@@ -9120,7 +9102,7 @@
 "(hasBody, type, Property)",hasBody,type,Property,Does a bouquet or body of a specific wine change with vintage year?,1,Wine,CQ2Term
 "(Genre, type, Class)",Genre,type,Class,What is the homepage of the software?,0,Software,CQ2Term
 "(Water meter, type, Class)",Water meter,type,Class,What is the radio frequency level of the water meter?,1,Water,CQ2Term
-"(hasItem, type, Property)",hasItem,type,Property,What grapes are used to make Bordeaux wine?,0,Wine,CQ2Term
+"(hasGrapeCandyPackageWeight, type, Property)",hasGrapeCandyPackageWeight,type,Property,What grapes are used to make Bordeaux wine?,0,Wine,CQ2Term
 "(Game, type, Class)",Game,type,Class,Which plants eat animals?,0,African Wildlife,CQ2Term
 "(Duty, type, Class)",Duty,type,Class,What achievements does a game have?,0,Video Games,CQ2Term
 "(eats, type, Property)",eats,type,Property,What is the billing date of the water meter?,0,Water,CQ2Term
@@ -9128,18 +9110,18 @@
 "(Asset, type, Class)",Asset,type,Class,What do we lose if containers are no longer part of ODRL?,1,ODRL,CQ2Term
 "(obligation, type, Property)",obligation,type,Property,Which plants eat animals?,0,African Wildlife,CQ2Term
 "(applies to, type, Property)",applies to,type,Property,What is the start date and time of the tariff in use in the water meter?,1,Water,CQ2Term
-"(isFriendWithPlayer, type, Property)",isFriendWithPlayer,type,Property,What is the version of this software?,0,Software,CQ2Term
+"(has cover version performer, type, Property)",has cover version performer,type,Property,What is the version of this software?,0,Software,CQ2Term
 "(has input, type, Property)",has input,type,Property,What is the valid input for this software?,1,Software,CQ2Term
 "(text editing, type, Class)",text editing,type,Class,Does this software provide XML editing?,1,Software,CQ2Term
-"(ownsAchievement, type, Property)",ownsAchievement,type,Property,"What open source, maintained software can I use to process these in this format?",0,Software,CQ2Term
+"(has source river length, type, Property)",has source river length,type,Property,"What open source, maintained software can I use to process these in this format?",0,Software,CQ2Term
 "(inheritsFrom, type, Property)",inheritsFrom,type,Property,Can the new data model express inheritance?,1,ODRL,CQ2Term
-"(Meter, type, Class)",Meter,type,Class,Which wine characteristics should I consider when choosing a wine?,0,Wine,CQ2Term
+"(WineGlassChandelier, type, Class)",WineGlassChandelier,type,Class,Which wine characteristics should I consider when choosing a wine?,0,Wine,CQ2Term
 "(livesIn, type, Property)",livesIn,type,Property,Where do the players who have done the most IAP live?,1,Video Games,CQ2Term
-"(targetPolicy, type, Property)",targetPolicy,type,Property,List all games of a certain Genre?,0,Video Games,CQ2Term
-"(plant, type, Class)",plant,type,Class,Is it open source or not?,0,Software,CQ2Term
+"(hasFilmGenre, type, Property)",hasFilmGenre,type,Property,List all games of a certain Genre?,0,Video Games,CQ2Term
+"(open door, type, Class)",open door,type,Class,Is it open source or not?,0,Software,CQ2Term
 "(isEventAssociatedToPlayer, type, Property)",isEventAssociatedToPlayer,type,Property,"Given input x, what are the data exports for this version?",0,Software,CQ2Term
 "(Water meter, type, Class)",Water meter,type,Class,Who are the friends of the player?,0,Video Games,CQ2Term
-"(software, type, Class)",software,type,Class,What were good vintages for Napa Zinfandel?,0,Wine,CQ2Term
+"(VintageTelephone, type, Class)",VintageTelephone,type,Class,What were good vintages for Napa Zinfandel?,0,Wine,CQ2Term
 "(Item, type, Class)",Item,type,Class,What duty is specified as a remedy for the violation of a prohibition?,0,ODRL,CQ2Term
 "(hasWineDescriptor, type, Property)",hasWineDescriptor,type,Property,Which wine characteristics should I consider when choosing a wine?,1,Wine,CQ2Term
 "(Game, type, Class)",Game,type,Class,What are the games where a player can use this item?,1,Video Games,CQ2Term
@@ -9151,7 +9133,7 @@
 "(Free, type, Class)",Free,type,Class,What is the tariff period of the water meter?,0,Water,CQ2Term
 "(Meter, type, Class)",Meter,type,Class,Are there animals that are carnivore but still eat some plants or parts of plants?,0,African Wildlife,CQ2Term
 "(Achievement, type, Class)",Achievement,type,Class,What achievements has a player obtained?,1,Video Games,CQ2Term
-"(Water meter, type, Class)",Water meter,type,Class,What are the achievements your friend has received?,0,Video Games,CQ2Term
+"(FriendshipNecklace, type, Class)",FriendshipNecklace,type,Class,What are the achievements your friend has received?,0,Video Games,CQ2Term
 "(hasPermission, type, Property)",hasPermission,type,Property,How to express exclusive permissions?,1,ODRL,CQ2Term
 "(VintageYear, type, Class)",VintageYear,type,Class,Does a bouquet or body of a specific wine change with vintage year?,1,Wine,CQ2Term
 "(has website homepage, type, Property)",has website homepage,type,Property,Where is the documentation?,1,Software,CQ2Term
@@ -9159,7 +9141,7 @@
 "(Lion, type, Class)",Lion,type,Class,Which assets compose a water distribution infrastructure?,0,Water,CQ2Term
 "(Meter, type, Class)",Meter,type,Class,Which animal eats which other animal?,0,African Wildlife,CQ2Term
 "(data item, type, Class)",data item,type,Class,Which software tool created this data?,1,Software,CQ2Term
-"(Player, type, Class)",Player,type,Class,Which of the named and published algorithms does this tool use?,0,Software,CQ2Term
+"(tool belt, type, Class)",tool belt,type,Class,Which of the named and published algorithms does this tool use?,0,Software,CQ2Term
 "(ChemicalProperty, type, Class)",ChemicalProperty,type,Class,What grapes are used to make Bordeaux wine?,0,Wine,CQ2Term
 "(target, type, Property)",target,type,Property,Who are the friends that play other games as well with this player?,0,Video Games,CQ2Term
 "(data item, type, Class)",data item,type,Class,What software can I use my data with to support my task?,1,Software,CQ2Term
@@ -9174,7 +9156,7 @@
 "(Player, type, Class)",Player,type,Class,How many players have made in app purchases?,1,Video Games,CQ2Term
 "(XML, type, Class)",XML,type,Class,Do we need 'Sequencing' as part of the REL?,0,ODRL,CQ2Term
 "(Game, type, Class)",Game,type,Class,What is the release date of the game?,1,Video Games,CQ2Term
-"(has billing date, type, Property)",has billing date,type,Property,List all games of a certain Genre?,0,Video Games,CQ2Term
+"(hasMusicGenre, type, Property)",hasMusicGenre,type,Property,List all games of a certain Genre?,0,Video Games,CQ2Term
 "(software, type, Class)",software,type,Class,What software can I use my data with to support my task?,1,Software,CQ2Term
 "(InAppPurchaseEvent, type, Class)",InAppPurchaseEvent,type,Class,Is [this animal] a herbivore?,0,African Wildlife,CQ2Term
 "(or, type, Property)",or,type,Property,"How do we express 'and', 'or', 'xor' constraints?",1,ODRL,CQ2Term
@@ -9190,8 +9172,8 @@
 "(hasConstraint, type, Property)",hasConstraint,type,Property,Does a lion eat plants or plant parts?,0,African Wildlife,CQ2Term
 "(has format specification, type, Property)",has format specification,type,Property,What are the input and output formats for this software?,1,Software,CQ2Term
 "(hasItem, type, Property)",hasItem,type,Property,What are the games where a player can use this item?,1,Video Games,CQ2Term
-"(software, type, Class)",software,type,Class,What items does the player have?,0,Video Games,CQ2Term
-"(username, type, Property)",username,type,Property,"Can this software export from its proprietary data format to an open format such as csv, txt?",0,Software,CQ2Term
+"(PlayerPianoRoll, type, Class)",PlayerPianoRoll,type,Class,What items does the player have?,0,Video Games,CQ2Term
+"(has export ship draft, type, Property)",has export ship draft,type,Property,"Can this software export from its proprietary data format to an open format such as csv, txt?",0,Software,CQ2Term
 "(Game, type, Class)",Game,type,Class,What games has the player played?,1,Video Games,CQ2Term
 "(Tariff, type, Class)",Tariff,type,Class,What is the billing date of the water meter?,1,Water,CQ2Term
 "(Conflict Strategy Preference, type, Class)",Conflict Strategy Preference,type,Class,What conflict resolution strategy is specified by a policy?,1,ODRL,CQ2Term
@@ -9201,7 +9183,7 @@
 "(InAppPurchaseEvent, type, Class)",InAppPurchaseEvent,type,Class,Where do the players who have done the most IAP live?,1,Video Games,CQ2Term
 "(Game, type, Class)",Game,type,Class,What is the genre of the game?,1,Video Games,CQ2Term
 "(Format, type, Class)",Format,type,Class,Which water indicators are defined for Burgos?,0,Water,CQ2Term
-"(Wine, type, Class)",Wine,type,Class,What grapes are used to make Bordeaux wine?,1,Wine,CQ2Term
+"(wine, type, Class)",wine,type,Class,What grapes are used to make Bordeaux wine?,1,Wine,CQ2Term
 "(software, type, Class)",software,type,Class,How to express constraints on requirements?,0,ODRL,CQ2Term
 "(WineDescriptor, type, Class)",WineDescriptor,type,Class,Which wine characteristics should I consider when choosing a wine?,1,Wine,CQ2Term
 "(applies to, type, Property)",applies to,type,Property,What is the billing date of the water meter?,1,Water,CQ2Term
@@ -9210,19 +9192,19 @@
 "(has timestamp, type, Property)",has timestamp,type,Property,What were good vintages for Napa Zinfandel?,0,Wine,CQ2Term
 "(RedWine, type, Class)",RedWine,type,Class,Is Bordeaux a red or white wine?,1,Wine,CQ2Term
 "(Player, type, Class)",Player,type,Class,What are the achievements of my friends?,1,Video Games,CQ2Term
-"(is software for, type, Property)",is software for,type,Property,Where do the players live who have not made any IAP?,0,Video Games,CQ2Term
+"(hasLiveTheaterSeatCount, type, Property)",hasLiveTheaterSeatCount,type,Property,Where do the players live who have not made any IAP?,0,Video Games,CQ2Term
 "(software, type, Class)",software,type,Class,What platform does the software run on?,1,Software,CQ2Term
 "(has specified data input, type, Property)",has specified data input,type,Property,What are the input and output formats for this software?,1,Software,CQ2Term
 "(software, type, Class)",software,type,Class,What duty is specified as a consequence of another duty?,0,ODRL,CQ2Term
 "(Achievement, type, Class)",Achievement,type,Class,Which URL can I get it from?,0,Software,CQ2Term
 "(Actuator, type, Class)",Actuator,type,Class,Which types of actuators are used in water infrastructures?,1,Water,CQ2Term
-"(playsGame, type, Property)",playsGame,type,Property,What are the input and output formats for this software?,0,Software,CQ2Term
+"(has input tax credit amount, type, Property)",has input tax credit amount,type,Property,What are the input and output formats for this software?,0,Software,CQ2Term
 "(Permission, type, Class)",Permission,type,Class,How to express exclusive permissions?,1,ODRL,CQ2Term
 "(Format, type, Class)",Format,type,Class,"What open source, maintained software can I use to process these in this format?",1,Software,CQ2Term
-"(has hardware version, type, Property)",has hardware version,type,Property,Is this software available as a web service?,0,Software,CQ2Term
+"(has spider web silk thickness, type, Property)",has spider web silk thickness,type,Property,Is this software available as a web service?,0,Software,CQ2Term
 "(Meter, type, Class)",Meter,type,Class,What were good vintages for Napa Zinfandel?,0,Wine,CQ2Term
 "(isFriendWithPlayer, type, Property)",isFriendWithPlayer,type,Property,What are the achievements your friend has received?,1,Video Games,CQ2Term
-"(Wine, type, Class)",Wine,type,Class,Where do the players live who have not made any IAP?,0,Video Games,CQ2Term
+"(wine, type, Class)",wine,type,Class,Where do the players live who have not made any IAP?,0,Video Games,CQ2Term
 "(software, type, Class)",software,type,Class,When was the 1.0 version released?,1,Software,CQ2Term
 "(has specified data input, type, Property)",has specified data input,type,Property,"Given input x, what are the data exports for this version?",1,Software,CQ2Term
 "(Algorithm, type, Class)",Algorithm,type,Class,Which of the named and published algorithms does this tool use?,1,Software,CQ2Term
@@ -9231,7 +9213,7 @@
 "(WineDescriptor, equivalentClass, WineColor or WineTaste)",WineDescriptor,equivalentClass,WineColor or WineTaste,Which wine characteristics should I consider when choosing a wine?,1,Wine,CQ2Onto
 "(WineSugar, subClassOf, WineTaste)",WineSugar,subClassOf,WineTaste,Which wine characteristics should I consider when choosing a wine?,1,Wine,CQ2Onto
 "(WineTaste, subClassOf, WineDescriptor)",WineTaste,subClassOf,WineDescriptor,Which wine characteristics should I consider when choosing a wine?,1,Wine,CQ2Onto
-"(Wine, hasSugar, WineSugar)",Wine,hasSugar,WineSugar,Which wine characteristics should I consider when choosing a wine?,1,Wine,CQ2Onto
+"(wine, hasSugar, WineSugar)",wine,hasSugar,WineSugar,Which wine characteristics should I consider when choosing a wine?,1,Wine,CQ2Onto
 "(hasBody, subPropertyOf, hasWineDescriptor)",hasBody,subPropertyOf,hasWineDescriptor,Which wine characteristics should I consider when choosing a wine?,1,Wine,CQ2Onto
 "(hasColor, subPropertyOf, hasWineDescriptor)",hasColor,subPropertyOf,hasWineDescriptor,Which wine characteristics should I consider when choosing a wine?,1,Wine,CQ2Onto
 "(hasFlavor, subPropertyOf, hasWineDescriptor)",hasFlavor,subPropertyOf,hasWineDescriptor,Which wine characteristics should I consider when choosing a wine?,1,Wine,CQ2Onto
@@ -9243,15 +9225,15 @@
 "(RedWine, equivalentClass, wine and (hasColor value Red))",RedWine,equivalentClass,wine and (hasColor value Red),Is Bordeaux a red or white wine?,1,Wine,CQ2Onto
 "(WhiteBordeaux, equivalentClass, Bordeaux and WhiteWine)",WhiteBordeaux,equivalentClass,Bordeaux and WhiteWine,Is Bordeaux a red or white wine?,1,Wine,CQ2Onto
 "(WhiteWine, equivalentClass, wine and (hasColor value White))",WhiteWine,equivalentClass,wine and (hasColor value White),Is Bordeaux a red or white wine?,1,Wine,CQ2Onto
-"(RedWine, subClassOf, Wine)",RedWine,subClassOf,Wine,Is Bordeaux a red or white wine?,1,Wine,CQ2Onto
+"(RedWine, subClassOf, wine)",RedWine,subClassOf,wine,Is Bordeaux a red or white wine?,1,Wine,CQ2Onto
 "(hasColor, domain, wine)",hasColor,domain,wine,Is Bordeaux a red or white wine?,1,Wine,CQ2Onto
 "(hasColor, range, WineColor)",hasColor,range,WineColor,Is Bordeaux a red or white wine?,1,Wine,CQ2Onto
 "(hasVintageYear, domain, Vintage)",hasVintageYear,domain,Vintage,Is Bordeaux a red or white wine?,0,Wine,CQ2Onto
 "(yearValue, domain, VintageYear)",yearValue,domain,VintageYear,Is Bordeaux a red or white wine?,0,Wine,CQ2Onto
-"(Vintage, subClassOf, hasVintageYear)",Vintage,subClassOf,hasVintageYear,Is Bordeaux a red or white wine?,0,Wine,CQ2Onto
+"(Vintage, hasVintageYear, VintageYear)",Vintage,hasVintageYear,VintageYear,Is Bordeaux a red or white wine?,0,Wine,CQ2Onto
 "(WineBody, subClassOf, WineTaste)",WineBody,subClassOf,WineTaste,Is Bordeaux a red or white wine?,0,Wine,CQ2Onto
 "(WineTaste, subClassOf, WineDescriptor)",WineTaste,subClassOf,WineDescriptor,Is Bordeaux a red or white wine?,0,Wine,CQ2Onto
-"(wine, subClassOf, hasFlavor)",wine,subClassOf,hasFlavor,Is Bordeaux a red or white wine?,0,Wine,CQ2Onto
+"(wine, hasFlavor, WineFlavor)",wine,hasFlavor,WineFlavor,Is Bordeaux a red or white wine?,0,Wine,CQ2Onto
 "(hasFlavor, subPropertyOf, hasWineDescriptor)",hasFlavor,subPropertyOf,hasWineDescriptor,Is Bordeaux a red or white wine?,0,Wine,CQ2Onto
 "(hasBody, domain, Vintage)",hasBody,domain,Vintage,Is Bordeaux a red or white wine?,0,Wine,CQ2Onto
 "(VintageYear, subClassOf, Vintage)",VintageYear,subClassOf,Vintage,Is Bordeaux a red or white wine?,0,Wine,CQ2Onto
@@ -9262,8 +9244,8 @@
 "(hasVintageYear, range, VintageYear)",hasVintageYear,range,VintageYear,Does a bouquet or body of a specific wine change with vintage year?,1,Wine,CQ2Onto
 "(yearValue, domain, VintageYear)",yearValue,domain,VintageYear,Does a bouquet or body of a specific wine change with vintage year?,1,Wine,CQ2Onto
 "(WineFlavor, subClassOf, WineTaste)",WineFlavor,subClassOf,WineTaste,Does a bouquet or body of a specific wine change with vintage year?,1,Wine,CQ2Onto
-"(wine, subClassOf, hasBody)",wine,subClassOf,hasBody,Does a bouquet or body of a specific wine change with vintage year?,1,Wine,CQ2Onto
-"(wine, subClassOf, hasFlavor)",wine,subClassOf,hasFlavor,Does a bouquet or body of a specific wine change with vintage year?,0,Wine,CQ2Onto
+"(wine, hasBody, WineBody)",wine,hasBody,WineBody,Does a bouquet or body of a specific wine change with vintage year?,1,Wine,CQ2Onto
+"(wine, hasFlavor, WineFlavor)",wine,hasFlavor,WineFlavor,Does a bouquet or body of a specific wine change with vintage year?,1,Wine,CQ2Onto
 "(hasBody, range, WineBody)",hasBody,range,WineBody,Does a bouquet or body of a specific wine change with vintage year?,1,Wine,CQ2Onto
 "(hasFlavor, range, WineFlavor)",hasFlavor,range,WineFlavor,Does a bouquet or body of a specific wine change with vintage year?,1,Wine,CQ2Onto
 "(wine, subClassOf, locatedIn some Region)",wine,subClassOf,locatedIn some Region,Does a bouquet or body of a specific wine change with vintage year?,0,Wine,CQ2Onto
@@ -9272,10 +9254,10 @@
 "(madeFromGrape, range, Region)",madeFromGrape,range,Region,Does a bouquet or body of a specific wine change with vintage year?,0,Wine,CQ2Onto
 "(hasColor, subPropertyOf, madeFromGrape)",hasColor,subPropertyOf,madeFromGrape,Does a bouquet or body of a specific wine change with vintage year?,0,Wine,CQ2Onto
 "(Region, subClassOf, wine)",Region,subClassOf,wine,Does a bouquet or body of a specific wine change with vintage year?,0,Wine,CQ2Onto
-"(Vintage, subClassOf, hasVintageYear)",Vintage,subClassOf,hasVintageYear,What were good vintages for Napa Zinfandel?,0,Wine,CQ2Onto
+"(Vintage, hasVintageYear, VintageYear)",Vintage,hasVintageYear,VintageYear,What were good vintages for Napa Zinfandel?,1,Wine,CQ2Onto
 "(hasVintageYear, domain, Vintage)",hasVintageYear,domain,Vintage,What were good vintages for Napa Zinfandel?,1,Wine,CQ2Onto
 "(yearValue, range, xsd:integer)",yearValue,range,xsd:integer,What were good vintages for Napa Zinfandel?,1,Wine,CQ2Onto
-"(wine, subClassOf, locatedIn some Region)",wine,subClassOf,locatedIn some Region,What were good vintages for Napa Zinfandel?,0,Wine,CQ2Onto
+"(wine, subClassOf, locatedIn some Region)",wine,subClassOf,locatedIn some Region,What were good vintages for Napa Zinfandel?,1,Wine,CQ2Onto
 "(locatedIn, range, Region)",locatedIn,range,Region,What were good vintages for Napa Zinfandel?,1,Wine,CQ2Onto
 "(RedBordeaux, equivalentClass, Bordeaux and RedWine)",RedBordeaux,equivalentClass,Bordeaux and RedWine,What were good vintages for Napa Zinfandel?,0,Wine,CQ2Onto
 "(WhiteWine, equivalentClass, wine and (hasColor value White))",WhiteWine,equivalentClass,wine and (hasColor value White),What were good vintages for Napa Zinfandel?,0,Wine,CQ2Onto
@@ -9289,8 +9271,8 @@
 "(RedWine, equivalentClass, wine and (hasColor value Red))",RedWine,equivalentClass,wine and (hasColor value Red),What grapes are used to make Bordeaux wine?,0,Wine,CQ2Onto
 "(WineSugar, subClassOf, WineTaste)",WineSugar,subClassOf,WineTaste,What grapes are used to make Bordeaux wine?,0,Wine,CQ2Onto
 "(WineColor, subClassOf, WineDescriptor)",WineColor,subClassOf,WineDescriptor,What grapes are used to make Bordeaux wine?,0,Wine,CQ2Onto
-"(wine, subClassOf, hasBody)",wine,subClassOf,hasBody,What grapes are used to make Bordeaux wine?,0,Wine,CQ2Onto
-"(wine, subClassOf, hasSugar)",wine,subClassOf,hasSugar,What grapes are used to make Bordeaux wine?,0,Wine,CQ2Onto
+"(wine, hasBody, WineBody)",wine,hasBody,WineBody,What grapes are used to make Bordeaux wine?,0,Wine,CQ2Onto
+"(wine, hasSugar, WineSugar)",wine,hasSugar,WineSugar,What grapes are used to make Bordeaux wine?,0,Wine,CQ2Onto
 "(hasSugar, range, WineColor)",hasSugar,range,WineColor,What grapes are used to make Bordeaux wine?,0,Wine,CQ2Onto
 "(WineFlavor, subClassOf, WineColor)",WineFlavor,subClassOf,WineColor,What grapes are used to make Bordeaux wine?,0,Wine,CQ2Onto
 "(RedWine, disjointWith, wine)",RedWine,disjointWith,wine,What grapes are used to make Bordeaux wine?,0,Wine,CQ2Onto
@@ -9467,7 +9449,7 @@
 "(Actuator, subClassOf, Device)",Actuator,subClassOf,Device,Which types of actuators are used in water infrastructures?,1,Water,CQ2Onto
 "(TimeBasedTariff, subClassOf, Tariff)",TimeBasedTariff,subClassOf,Tariff,Which types of actuators are used in water infrastructures?,0,Water,CQ2Onto
 "(Meter, subClassOf, WaterMeter)",Meter,subClassOf,WaterMeter,Which types of actuators are used in water infrastructures?,0,Water,CQ2Onto
-"(Device, subClassOf, Measurement)",Device,subClassOf,makesMeasurement only Measurement,A water meter is a device that measures different aspects of a water infrastructure.,1,Water,CQ2Onto
+"(Device, subClassOf, makesMeasurement only Measurement)",Device,subClassOf,makesMeasurement only Measurement,A water meter is a device that measures different aspects of a water infrastructure.,1,Water,CQ2Onto
 "(featureIsMeasuredByDevice, range, Device)",featureIsMeasuredByDevice,range,Device,A water meter is a device that measures different aspects of a water infrastructure.,1,Water,CQ2Onto
 "(WaterMeter, subClassOf, hasFabricationNumber max 1 Thing)",WaterMeter,subClassOf,hasFabricationNumber max 1 Thing,What is the fabrication number of the water meter?,1,Water,CQ2Onto
 "(appliesTo, domain, Tariff)",appliesTo,domain,Tariff,What is the fabrication number of the water meter?,0,Water,CQ2Onto
@@ -9485,7 +9467,7 @@
 "(hasStartTimestamp, domain, Tariff)",hasStartTimestamp,domain,Tariff,What firmware version is the water meter using?,0,Water,CQ2Onto
 "(hasPhenomenonTime, range, TemporalDuration)",hasPhenomenonTime,range,TemporalDuration,What firmware version is the water meter using?,0,Water,CQ2Onto
 "(Point, subClassOf, Geometry)",Point,subClassOf,Geometry,What is the geolocation of the water meter?,1,Water,CQ2Onto
-"(Water, subClassOf, hasProperty)",Water,subClassOf,hasProperty only WaterProperty,What is the geolocation of the water meter?,0,Water,CQ2Onto
+"(Water, subClassOf, hasProperty only WaterProperty)",Water,subClassOf,hasProperty only WaterProperty,What is the geolocation of the water meter?,0,Water,CQ2Onto
 "(WaterMeter, subClassOf, hasVersion max 1 Thing)",WaterMeter,subClassOf,hasVersion max 1 Thing,What is the geolocation of the water meter?,0,Water,CQ2Onto
 "(hasDuration, domain, Tariff)",hasDuration,domain,Tariff,What is the geolocation of the water meter?,0,Water,CQ2Onto
 "(Tariff, subClassOf, TimeBasedTariff)",Tariff,subClassOf,TimeBasedTariff,What is the geolocation of the water meter?,0,Water,CQ2Onto
@@ -9499,7 +9481,6 @@
 "(hasKPI, subPropertyOf, hasMeasurement)",hasKPI,subPropertyOf,hasMeasurement,Water meters can provide measurements according to different temporal settings.,0,Water,CQ2Onto
 "(AcceptabilityProperty, subClassOf, WaterProperty)",AcceptabilityProperty,subClassOf,WaterProperty,What are the physical properties of water?,1,Water,CQ2Onto
 "(ChemicalProperty, subClassOf, WaterProperty)",ChemicalProperty,subClassOf,WaterProperty,What are the chemical properties of water?,1,Water,CQ2Onto
-"(Water, hasChemicalProperty, ChemicalProperty)",Water,hasChemicalProperty,ChemicalProperty,What are the chemical properties of water?,1,Water,CQ2Onto
 "(Actuator, subClassOf, Device)",Actuator,subClassOf,Device,What are the chemical properties of water?,0,Water,CQ2Onto
 "(appliesTo, range, WaterMeter)",appliesTo,range,WaterMeter,What are the chemical properties of water?,0,Water,CQ2Onto
 "(Meter, subClassOf, Sensor)",Meter,subClassOf,Sensor,What are the chemical properties of water?,0,Water,CQ2Onto
