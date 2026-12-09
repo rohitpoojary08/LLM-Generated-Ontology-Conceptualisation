@@ -156,6 +156,8 @@ def extract_elements(domain_description,cqs,persona,ontology_metrics,few_shot_en
             Make sure that the generated ontology reflects the previous metrics 
             and has a high subclass count; if the class count is n, 
             the subclass count should at least be n-1.
+
+            Only classes, properties and axioms; no individuals or instances.
         """
 
     return send_prompt(
@@ -228,6 +230,7 @@ def generate_conceptual_model(domain_description,cqs,elements,persona,ontology_m
             (e.g., Wrong inverse relationships, Cycles in a class hierarchy, Multiple domains or ranges, 
             and Wrong transitive relationships).
             
+            Only classes, properties and axioms; no individuals or instances.
         """
 
     return send_prompt(

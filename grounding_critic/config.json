@@ -7,12 +7,12 @@
   "test_fraction": 0.15,
   "theme_splits": {
     "WDV-CQ-HA": {
-      "train": ["Airport", "Athlete", "Celestial", "Chemical", "City", "Comic", "Consolidate_data.csv", "Food", "MeanOfTransportation", "Monument", "Mountain", "Painting", "Politician", "Sports", "Street", "Taxon", "Written"],
+      "train": ["Airport", "Athlete", "Celestial", "Chemical", "City", "Comic", "Food", "MeanOfTransportation", "Monument", "Mountain", "Painting", "Politician", "Sports", "Street", "Taxon", "Written"],
       "validation": ["Artist", "Astronaut"],
       "test": ["Building", "University"]
     },
     "CQ2Term": {
-      "train": ["Software", "Water", "Video games", "Wine"],
+      "train": ["Software", "Water", "Video Games", "Wine"],
       "validation": ["African Wildlife"],
       "test": ["ODRL"]
     },
