@@ -1,0 +1,5 @@
+{
+  "epoch": 5,
+  "validation_f1_macro": 0.9661071866532533,
+  "model_dir": "/misc/usrhomes/g122/projects/LLM-Generated-Ontology-Conceptualisation/grounding_critic/artifacts_grounding_corrected/model"
+}

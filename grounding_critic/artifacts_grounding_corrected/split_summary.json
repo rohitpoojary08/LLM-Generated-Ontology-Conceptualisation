@@ -1,0 +1,140 @@
+{
+  "dataset": "/misc/usrhomes/g122/projects/LLM-Generated-Ontology-Conceptualisation/Datasets/Grounding_Training_Dataset.csv",
+  "dataset_sha256": "edc053c6e66ebbbad9bed013c49441999a235d3f0e5b30c0c2537f87dfa84f07",
+  "seed": 42,
+  "strategy": "Each source is split by whole themes. Train, validation, and test use disjoint themes within a source.",
+  "fractions_requested": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "splits": {
+    "train": {
+      "total": 6975,
+      "class_0": 3912,
+      "class_1": 3063
+    },
+    "validation": {
+      "total": 1477,
+      "class_0": 769,
+      "class_1": 708
+    },
+    "test": {
+      "total": 1572,
+      "class_0": 766,
+      "class_1": 806
+    }
+  },
+  "sources": {
+    "WDV-CQ-HA": {
+      "total": 8877,
+      "splits": {
+        "train": {
+          "total": 6170,
+          "class_0": 3526,
+          "class_1": 2644,
+          "themes": {
+            "Airport": 313,
+            "Athlete": 570,
+            "Celestial": 250,
+            "Chemical": 247,
+            "City": 339,
+            "Comic": 591,
+            "Food": 478,
+            "MeanOfTransportation": 471,
+            "Monument": 504,
+            "Mountain": 257,
+            "Painting": 245,
+            "Politician": 585,
+            "Sports": 543,
+            "Street": 232,
+            "Taxon": 295,
+            "Written": 250
+          }
+        },
+        "validation": {
+          "total": 1331,
+          "class_0": 678,
+          "class_1": 653,
+          "themes": {
+            "Artist": 696,
+            "Astronaut": 635
+          }
+        },
+        "test": {
+          "total": 1376,
+          "class_0": 673,
+          "class_1": 703,
+          "themes": {
+            "Building": 715,
+            "University": 661
+          }
+        }
+      }
+    },
+    "CQ2Term": {
+      "total": 685,
+      "splits": {
+        "train": {
+          "total": 480,
+          "class_0": 223,
+          "class_1": 257,
+          "themes": {
+            "Software": 148,
+            "Video Games": 127,
+            "Water": 128,
+            "Wine": 77
+          }
+        },
+        "validation": {
+          "total": 79,
+          "class_0": 57,
+          "class_1": 22,
+          "themes": {
+            "African Wildlife": 79
+          }
+        },
+        "test": {
+          "total": 126,
+          "class_0": 58,
+          "class_1": 68,
+          "themes": {
+            "ODRL": 126
+          }
+        }
+      }
+    },
+    "CQ2Onto": {
+      "total": 462,
+      "splits": {
+        "train": {
+          "total": 325,
+          "class_0": 163,
+          "class_1": 162,
+          "themes": {
+            "African Wildlife": 43,
+            "ODRL": 122,
+            "Software": 54,
+            "Video Games": 106
+          }
+        },
+        "validation": {
+          "total": 67,
+          "class_0": 34,
+          "class_1": 33,
+          "themes": {
+            "Water": 67
+          }
+        },
+        "test": {
+          "total": 70,
+          "class_0": 35,
+          "class_1": 35,
+          "themes": {
+            "Wine": 70
+          }
+        }
+      }
+    }
+  }
+}

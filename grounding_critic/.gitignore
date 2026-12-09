@@ -6,3 +6,4 @@ __pycache__/
 artifacts/model/
 artifacts_full/model/
 artifacts_grounding/model/
+artifacts_grounding_corrected/model/
