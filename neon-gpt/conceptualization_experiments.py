@@ -141,14 +141,33 @@ def extract_elements(domain_description,cqs,persona,ontology_metrics,few_shot_en
             Include every CQ, even if a category has no elements; write None
             for that category. Do not invent or paraphrase CQs.
 
+            Include a supporting_passage for every entity, relation, and axiom.
+            Copy the shortest sufficient passage verbatim from DOMAIN DESCRIPTION.
+            Preserve its original wording; do not paraphrase or invent evidence.
+            For relations and axioms, the passage must support the relationship,
+            not merely mention the entities involved.
+            Use null when no passage explicitly supports the item, including
+            items introduced through inference or general domain knowledge.
+            Do not use competency questions, examples, or previously generated
+            statements as factual evidence. Ontology metrics never justify
+            inventing a supporting passage.
+
             Use this format for each block:
             CQ: <exact input CQ text>
             Entities:
             - <entity>
+              supporting_passage: <quoted verbatim passage or null>
             Relations (properties):
             - <relation>
+              supporting_passage: <quoted verbatim passage or null>
             Axioms:
             - <axiom>
+              supporting_passage: <quoted verbatim passage or null>
+
+            Write each supporting_passage as a double-quoted JSON string or
+            literal null, not the string "null". Escape quotes and newlines
+            within passage strings. If a category has no items, write None
+            without a supporting_passage for that category.
 
             Put all CQ blocks between ###start_output### and ###end_output###.
 
@@ -197,6 +216,23 @@ def generate_conceptual_model(domain_description,cqs,elements,persona,ontology_m
             to meet ontology metrics. Attribute any necessary supporting
             hierarchy or axiom triples to the CQ(s) they help answer.
 
+            Include a supporting_passage for every triple.
+            Copy the shortest sufficient passage verbatim from DOMAIN DESCRIPTION.
+            Preserve its original wording; do not paraphrase or invent evidence.
+            The passage must support the relationship expressed by the complete
+            triple, not merely mention the subject and object.
+            Use null when no passage explicitly supports the triple, including
+            triples introduced through inference or general domain knowledge.
+            Do not use competency questions, examples, or previously generated
+            statements as factual evidence. Ontology metrics never justify
+            inventing a supporting passage.
+
+            Carry forward the corresponding extracted axiom's supporting_passage
+            when it supports the complete triple and appears verbatim in DOMAIN
+            DESCRIPTION. Otherwise, select a suitable passage from DOMAIN
+            DESCRIPTION or use null. Evidence for an entity alone does not
+            establish a relationship between entities.
+
             Return a valid JSON array, with one object per CQ, using this schema:
             [
               {{
@@ -205,14 +241,18 @@ def generate_conceptual_model(domain_description,cqs,elements,persona,ontology_m
                   {{
                     "subject": "<subject name>",
                     "predicate": "<relation name>",
-                    "object": "<object name>"
+                    "object": "<object name>",
+                    "supporting_passage": "<verbatim passage from domain description>"
                   }}
                 ]
               }}
             ]
 
-            Each triple must have exactly the keys "subject", "predicate", and
-            "object", with string values. Use double-quoted JSON keys and strings,
+            Each triple must have exactly four keys: "subject", "predicate",
+            "object", and "supporting_passage". The first three values must be
+            nonempty strings. supporting_passage must be a nonempty string
+            containing a verbatim passage from DOMAIN DESCRIPTION, or JSON null.
+            Do not write "null" as a string. Use double-quoted JSON keys and strings,
             escape quotes and newlines within strings, and omit trailing commas.
             Use names, not RDF prefixes or URIs. Do not output Turtle,
             @prefix declarations, RDF/OWL syntax, Markdown tables, code fences,
@@ -371,11 +411,12 @@ if __name__ == "__main__":
     config = ONTOLOGY_CONFIGS["GeothermalEnergy"]
 
     # Case A
-    '''result = run_experiment(
+    result = run_experiment(
         domain_description=config["domain_description"],
         config=config,
-        model="deepseek/deepseek-v3.2-exp"
-    )'''
+        model="deepseek/deepseek-v3.2-exp",
+        grounding=False,
+    )
 
     # Load requirements generated during Case A
     with open("outputs/Case_A/DeepSeek_GeoThermal_requirements_A.txt","r",encoding="utf-8") as f:
@@ -398,13 +439,13 @@ if __name__ == "__main__":
     )'''
 
     # Case C
-    result = run_experiment(
+    '''result = run_experiment(
         domain_description=config["domain_description"],
         requirements=supplied_requirements,
         cqs=supplied_cqs,
         config=config,
         model="deepseek/deepseek-v3.2-exp"
-    )
+    )'''
 
     print("\n\n========== FINAL CONCEPTUAL MODEL ==========\n")
     if result["grounded_conceptual_model"] is not None:

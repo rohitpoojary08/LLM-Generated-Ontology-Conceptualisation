@@ -1,0 +1,625 @@
+CQ: What is geothermal energy?
+Entities:
+- GeothermalEnergy
+  supporting_passage: "Geothermal energy is thermal energy extracted from the Earth's crust."
+- ThermalEnergy
+  supporting_passage: "Geothermal energy is thermal energy extracted from the Earth's crust."
+- EarthCrust
+  supporting_passage: "Geothermal energy is thermal energy extracted from the Earth's crust."
+Relations (properties):
+- isExtractedFrom
+  supporting_passage: "Geothermal energy is thermal energy extracted from the Earth's crust."
+Axioms:
+- GeothermalEnergy SubClassOf ThermalEnergy
+  supporting_passage: "Geothermal energy is thermal energy extracted from the Earth's crust."
+- GeothermalEnergy SubClassOf isExtractedFrom some EarthCrust
+  supporting_passage: "Geothermal energy is thermal energy extracted from the Earth's crust."
+
+CQ: What is a geothermal resource?
+Entities:
+- GeothermalResource
+  supporting_passage: "The domain includes geothermal energy resources"
+- Heat
+  supporting_passage: "Geothermal resources are associated with heat contained within the Earth"
+- Earth
+  supporting_passage: "Geothermal resources are associated with heat contained within the Earth"
+Relations (properties):
+- isAssociatedWith
+  supporting_passage: "Geothermal resources are associated with heat contained within the Earth"
+- contains
+  supporting_passage: "Geothermal resources are associated with heat contained within the Earth"
+Axioms:
+- GeothermalResource SubClassOf isAssociatedWith some Heat
+  supporting_passage: "Geothermal resources are associated with heat contained within the Earth"
+- Heat SubClassOf containedIn some Earth
+  supporting_passage: "Geothermal resources are associated with heat contained within the Earth"
+
+CQ: What are the main subtypes of geothermal resources (e.g., hydrothermal, enhanced geothermal system)?
+Entities:
+- HydrothermalResource
+  supporting_passage: null
+- EnhancedGeothermalSystem
+  supporting_passage: null
+Relations (properties):
+- isSubtypeOf
+  supporting_passage: null
+Axioms:
+- HydrothermalResource SubClassOf GeothermalResource
+  supporting_passage: null
+- EnhancedGeothermalSystem SubClassOf GeothermalResource
+  supporting_passage: null
+
+CQ: What is a hot spring and how is it classified?
+Entities:
+- HotSpring
+  supporting_passage: "The domain includes ... hot springs"
+- GeothermalResource
+  supporting_passage: "The domain includes geothermal energy resources"
+Relations (properties):
+- isClassifiedAs
+  supporting_passage: null
+Axioms:
+- HotSpring SubClassOf GeothermalResource
+  supporting_passage: null
+
+CQ: What is the Earth's crust in the context of geothermal energy?
+Entities:
+- EarthCrust
+  supporting_passage: "Geothermal energy is thermal energy extracted from the Earth's crust."
+- GeologicalFeature
+  supporting_passage: null
+Relations (properties):
+- isPartOf
+  supporting_passage: null
+Axioms:
+- EarthCrust SubClassOf GeologicalFeature
+  supporting_passage: null
+
+CQ: What is thermal energy?
+Entities:
+- ThermalEnergy
+  supporting_passage: "Geothermal energy is thermal energy extracted from the Earth's crust."
+Relations (properties):
+None
+Axioms:
+None
+
+CQ: What geological feature contains a geothermal resource?
+Entities:
+- GeologicalFeature
+  supporting_passage: null
+- GeothermalResource
+  supporting_passage: "The domain includes geothermal energy resources"
+Relations (properties):
+- contains
+  supporting_passage: null
+Axioms:
+- GeologicalFeature SubClassOf contains some GeothermalResource
+  supporting_passage: null
+
+CQ: What geological formation hosts a specific geothermal resource?
+Entities:
+- GeologicalFormation
+  supporting_passage: "The domain also includes the exploration and development of geothermal resources, drilling, geothermal fluids, heat extraction, power generation, district heating, industrial uses, and operational issues that arise in geothermal systems."
+- GeothermalResource
+  supporting_passage: "The domain includes geothermal energy resources"
+Relations (properties):
+- hosts
+  supporting_passage: null
+Axioms:
+- GeologicalFormation SubClassOf hosts some GeothermalResource
+  supporting_passage: null
+
+CQ: What tectonic setting is a geothermal resource associated with?
+Entities:
+- TectonicSetting
+  supporting_passage: "The domain includes ... tectonic settings"
+- GeothermalResource
+  supporting_passage: "The domain includes geothermal energy resources"
+Relations (properties):
+- isAssociatedWith
+  supporting_passage: "Geothermal resources are associated with heat contained within the Earth"
+Axioms:
+- GeothermalResource SubClassOf isAssociatedWith some TectonicSetting
+  supporting_passage: "Many geothermal developments occur near tectonic plate boundaries."
+
+CQ: Are geothermal resources commonly located near tectonic plate boundaries?
+Entities:
+- GeothermalResource
+  supporting_passage: "The domain includes geothermal energy resources"
+- TectonicPlateBoundary
+  supporting_passage: "Many geothermal developments occur near tectonic plate boundaries."
+Relations (properties):
+- locatedNear
+  supporting_passage: "Many geothermal developments occur near tectonic plate boundaries."
+Axioms:
+- GeothermalResource SubClassOf locatedNear some TectonicPlateBoundary
+  supporting_passage: "Many geothermal developments occur near tectonic plate boundaries."
+
+CQ: What is the temperature of a given geothermal resource?
+Entities:
+- GeothermalResource
+  supporting_passage: "The domain includes geothermal energy resources"
+Relations (properties):
+- hasTemperature
+  supporting_passage: null
+Axioms:
+None
+
+CQ: What physical entity contains the heat within a geothermal resource?
+Entities:
+- PhysicalEntity
+  supporting_passage: null
+- Heat
+  supporting_passage: "Geothermal resources are associated with heat contained within the Earth"
+- GeothermalResource
+  supporting_passage: "The domain includes geothermal energy resources"
+Relations (properties):
+- contains
+  supporting_passage: "Geothermal resources are associated with heat contained within the Earth"
+Axioms:
+- GeothermalResource SubClassOf contains some Heat
+  supporting_passage: "Geothermal resources are associated with heat contained within the Earth"
+
+CQ: How is a geothermal resource accessed?
+Entities:
+- GeothermalResource
+  supporting_passage: "The domain includes geothermal energy resources"
+- AccessMethod
+  supporting_passage: null
+Relations (properties):
+- isAccessedBy
+  supporting_passage: null
+Axioms:
+- GeothermalResource SubClassOf isAccessedBy some AccessMethod
+  supporting_passage: null
+
+CQ: What is a geothermal well?
+Entities:
+- GeothermalWell
+  supporting_passage: "The domain also includes the exploration and development of geothermal resources, drilling"
+Relations (properties):
+None
+Axioms:
+None
+
+CQ: What is the depth of a specific geothermal well?
+Entities:
+- GeothermalWell
+  supporting_passage: "The domain also includes the exploration and development of geothermal resources, drilling"
+Relations (properties):
+- hasDepth
+  supporting_passage: null
+Axioms:
+None
+
+CQ: What resource does a particular well access?
+Entities:
+- GeothermalWell
+  supporting_passage: "The domain also includes the exploration and development of geothermal resources, drilling"
+- GeothermalResource
+  supporting_passage: "The domain includes geothermal energy resources"
+Relations (properties):
+- accesses
+  supporting_passage: null
+Axioms:
+- GeothermalWell SubClassOf accesses some GeothermalResource
+  supporting_passage: null
+
+CQ: What is geothermal fluid?
+Entities:
+- GeothermalFluid
+  supporting_passage: "The domain also includes ... geothermal fluids"
+Relations (properties):
+None
+Axioms:
+None
+
+CQ: What is the flow rate of a geothermal fluid?
+Entities:
+- GeothermalFluid
+  supporting_passage: "The domain also includes ... geothermal fluids"
+Relations (properties):
+- hasFlowRate
+  supporting_passage: null
+Axioms:
+None
+
+CQ: What role does geothermal fluid play in heat transport?
+Entities:
+- GeothermalFluid
+  supporting_passage: "The domain also includes ... geothermal fluids"
+- Heat
+  supporting_passage: "Geothermal resources are associated with heat contained within the Earth"
+Relations (properties):
+- transports
+  supporting_passage: null
+Axioms:
+- GeothermalFluid SubClassOf transports some Heat
+  supporting_passage: null
+
+CQ: What is the process of drilling a geothermal well?
+Entities:
+- DrillingProcess
+  supporting_passage: "The domain also includes ... drilling"
+- GeothermalWell
+  supporting_passage: "The domain also includes the exploration and development of geothermal resources, drilling"
+Relations (properties):
+- creates
+  supporting_passage: null
+Axioms:
+- DrillingProcess SubClassOf creates some GeothermalWell
+  supporting_passage: null
+
+CQ: What is the process of heat extraction?
+Entities:
+- HeatExtractionProcess
+  supporting_passage: "The domain also includes ... heat extraction"
+- Heat
+  supporting_passage: "Geothermal resources are associated with heat contained within the Earth"
+Relations (properties):
+- extracts
+  supporting_passage: null
+Axioms:
+- HeatExtractionProcess SubClassOf extracts some Heat
+  supporting_passage: null
+
+CQ: What is extracted during the heat extraction process?
+Entities:
+- HeatExtractionProcess
+  supporting_passage: "The domain also includes ... heat extraction"
+- Heat
+  supporting_passage: "Geothermal resources are associated with heat contained within the Earth"
+Relations (properties):
+- extracts
+  supporting_passage: null
+Axioms:
+- HeatExtractionProcess SubClassOf extracts some Heat
+  supporting_passage: null
+
+CQ: What are the inputs and outputs of the heat extraction process?
+Entities:
+- HeatExtractionProcess
+  supporting_passage: "The domain also includes ... heat extraction"
+- Input
+  supporting_passage: null
+- Output
+  supporting_passage: null
+Relations (properties):
+- hasInput
+  supporting_passage: null
+- hasOutput
+  supporting_passage: null
+Axioms:
+- HeatExtractionProcess SubClassOf hasInput some Input
+  supporting_passage: null
+- HeatExtractionProcess SubClassOf hasOutput some Output
+  supporting_passage: null
+
+CQ: What is a geothermal utilization system?
+Entities:
+- GeothermalUtilizationSystem
+  supporting_passage: null
+Relations (properties):
+None
+Axioms:
+None
+
+CQ: What is a geothermal heating system?
+Entities:
+- GeothermalHeatingSystem
+  supporting_passage: "Geothermal heating includes the direct use of geothermal energy for heating buildings and water."
+Relations (properties):
+None
+Axioms:
+- GeothermalHeatingSystem SubClassOf GeothermalUtilizationSystem
+  supporting_passage: null
+
+CQ: What objects (e.g., buildings, water) can a geothermal heating system heat?
+Entities:
+- GeothermalHeatingSystem
+  supporting_passage: "Geothermal heating includes the direct use of geothermal energy for heating buildings and water."
+- Building
+  supporting_passage: "Geothermal heating includes the direct use of geothermal energy for heating buildings and water."
+- Water
+  supporting_passage: "Geothermal heating includes the direct use of geothermal energy for heating buildings and water."
+Relations (properties):
+- heats
+  supporting_passage: "Geothermal heating includes the direct use of geothermal energy for heating buildings and water."
+Axioms:
+- GeothermalHeatingSystem SubClassOf heats some (Building or Water)
+  supporting_passage: "Geothermal heating includes the direct use of geothermal energy for heating buildings and water."
+
+CQ: What is a ground-source heat pump (GSHP)?
+Entities:
+- GroundSourceHeatPump
+  supporting_passage: "The domain includes ... ground-source heat pumps"
+Relations (properties):
+None
+Axioms:
+- GroundSourceHeatPump SubClassOf GeothermalHeatingSystem
+  supporting_passage: null
+
+CQ: What does a ground-source heat pump extract heat from?
+Entities:
+- GroundSourceHeatPump
+  supporting_passage: "The domain includes ... ground-source heat pumps"
+- Ground
+  supporting_passage: null
+- Heat
+  supporting_passage: "Geothermal resources are associated with heat contained within the Earth"
+Relations (properties):
+- extractsHeatFrom
+  supporting_passage: null
+Axioms:
+- GroundSourceHeatPump SubClassOf extractsHeatFrom some Ground
+  supporting_passage: null
+
+CQ: What is a geothermal power plant?
+Entities:
+- GeothermalPowerPlant
+  supporting_passage: "The domain includes ... geothermal power plants"
+Relations (properties):
+None
+Axioms:
+- GeothermalPowerPlant SubClassOf GeothermalUtilizationSystem
+  supporting_passage: null
+
+CQ: How does a geothermal power plant differ from a geothermal heating system?
+Entities:
+- GeothermalPowerPlant
+  supporting_passage: "The domain includes ... geothermal power plants"
+- GeothermalHeatingSystem
+  supporting_passage: "Geothermal heating includes the direct use of geothermal energy for heating buildings and water."
+Relations (properties):
+None
+Axioms:
+- GeothermalPowerPlant DisjointWith GeothermalHeatingSystem
+  supporting_passage: null
+
+CQ: What does a geothermal power plant use to generate electricity?
+Entities:
+- GeothermalPowerPlant
+  supporting_passage: "The domain includes ... geothermal power plants"
+- GeothermalEnergy
+  supporting_passage: "Geothermal energy is thermal energy extracted from the Earth's crust."
+- Electricity
+  supporting_passage: "geothermal power generation"
+Relations (properties):
+- uses
+  supporting_passage: null
+- generates
+  supporting_passage: null
+Axioms:
+- GeothermalPowerPlant SubClassOf uses some GeothermalEnergy
+  supporting_passage: null
+- GeothermalPowerPlant SubClassOf generates some Electricity
+  supporting_passage: null
+
+CQ: What does a geothermal power plant generate?
+Entities:
+- GeothermalPowerPlant
+  supporting_passage: "The domain includes ... geothermal power plants"
+- Electricity
+  supporting_passage: "geothermal power generation"
+Relations (properties):
+- generates
+  supporting_passage: null
+Axioms:
+- GeothermalPowerPlant SubClassOf generates some Electricity
+  supporting_passage: null
+
+CQ: What is the direct use of geothermal energy?
+Entities:
+- DirectUseOfGeothermalEnergy
+  supporting_passage: "Geothermal heating includes the direct use of geothermal energy for heating buildings and water."
+- GeothermalEnergy
+  supporting_passage: "Geothermal energy is thermal energy extracted from the Earth's crust."
+Relations (properties):
+- uses
+  supporting_passage: null
+Axioms:
+- DirectUseOfGeothermalEnergy SubClassOf uses some GeothermalEnergy
+  supporting_passage: "Geothermal heating includes the direct use of geothermal energy for heating buildings and water."
+
+CQ: What are examples of direct use applications (e.g., district heating, industrial use)?
+Entities:
+- DistrictHeating
+  supporting_passage: "The domain also includes ... district heating"
+- IndustrialUse
+  supporting_passage: "The domain also includes ... industrial uses"
+- DirectUseOfGeothermalEnergy
+  supporting_passage: "Geothermal heating includes the direct use of geothermal energy for heating buildings and water."
+Relations (properties):
+- isExampleOf
+  supporting_passage: null
+Axioms:
+- DistrictHeating SubClassOf DirectUseOfGeothermalEnergy
+  supporting_passage: null
+- IndustrialUse SubClassOf DirectUseOfGeothermalEnergy
+  supporting_passage: null
+
+CQ: What is district heating?
+Entities:
+- DistrictHeating
+  supporting_passage: "The domain also includes ... district heating"
+Relations (properties):
+None
+Axioms:
+None
+
+CQ: What geothermal heating systems can feed into a district heating network?
+Entities:
+- GeothermalHeatingSystem
+  supporting_passage: "Geothermal heating includes the direct use of geothermal energy for heating buildings and water."
+- DistrictHeatingNetwork
+  supporting_passage: null
+Relations (properties):
+- feedsInto
+  supporting_passage: null
+Axioms:
+- GeothermalHeatingSystem SubClassOf feedsInto some DistrictHeatingNetwork
+  supporting_passage: null
+
+CQ: What are the industrial uses of geothermal energy?
+Entities:
+- IndustrialUse
+  supporting_passage: "The domain also includes ... industrial uses"
+- GeothermalEnergy
+  supporting_passage: "Geothermal energy is thermal energy extracted from the Earth's crust."
+Relations (properties):
+- uses
+  supporting_passage: null
+Axioms:
+- IndustrialUse SubClassOf uses some GeothermalEnergy
+  supporting_passage: "The domain also includes ... industrial uses"
+
+CQ: What are the main activities/stages involved in geothermal resource development?
+Entities:
+- GeothermalResourceDevelopment
+  supporting_passage: "The domain also includes the exploration and development of geothermal resources"
+- Activity
+  supporting_passage: null
+- Stage
+  supporting_passage: null
+Relations (properties):
+- involvesActivity
+  supporting_passage: null
+- involvesStage
+  supporting_passage: null
+Axioms:
+- GeothermalResourceDevelopment SubClassOf involvesActivity some Activity
+  supporting_passage: null
+- GeothermalResourceDevelopment SubClassOf involvesStage some Stage
+  supporting_passage: null
+
+CQ: What is resource exploration?
+Entities:
+- ResourceExploration
+  supporting_passage: "The domain also includes the exploration and development of geothermal resources"
+Relations (properties):
+None
+Axioms:
+- ResourceExploration SubClassOf Activity
+  supporting_passage: null
+
+CQ: What activity is required before drilling a geothermal well?
+Entities:
+- Drilling
+  supporting_passage: "The domain also includes ... drilling"
+- PrerequisiteActivity
+  supporting_passage: null
+Relations (properties):
+- hasPrerequisite
+  supporting_passage: null
+Axioms:
+- Drilling SubClassOf hasPrerequisite some PrerequisiteActivity
+  supporting_passage: null
+
+CQ: What is electricity generation from geothermal sources?
+Entities:
+- ElectricityGeneration
+  supporting_passage: "geothermal power generation"
+- GeothermalSource
+  supporting_passage: null
+Relations (properties):
+- usesSource
+  supporting_passage: null
+Axioms:
+- ElectricityGeneration SubClassOf usesSource some GeothermalSource
+  supporting_passage: null
+
+CQ: What is the sequence of activities from exploration to power generation?
+Entities:
+- ResourceExploration
+  supporting_passage: "The domain also includes the exploration and development of geothermal resources"
+- PowerGeneration
+  supporting_passage: "geothermal power generation"
+Relations (properties):
+- precedes
+  supporting_passage: null
+Axioms:
+- ResourceExploration SubClassOf precedes some PowerGeneration
+  supporting_passage: null
+
+CQ: What are operational issues in geothermal systems?
+Entities:
+- OperationalIssue
+  supporting_passage: "The domain also includes ... operational issues that arise in geothermal systems."
+- GeothermalSystem
+  supporting_passage: "operational issues that arise in geothermal systems."
+Relations (properties):
+- arisesIn
+  supporting_passage: "operational issues that arise in geothermal systems."
+Axioms:
+- OperationalIssue SubClassOf arisesIn some GeothermalSystem
+  supporting_passage: "operational issues that arise in geothermal systems."
+
+CQ: What kind of operational issues can a geothermal utilization system experience?
+Entities:
+- OperationalIssue
+  supporting_passage: "The domain also includes ... operational issues that arise in geothermal systems."
+- GeothermalUtilizationSystem
+  supporting_passage: null
+Relations (properties):
+- experiences
+  supporting_passage: null
+Axioms:
+- GeothermalUtilizationSystem SubClassOf experiences some OperationalIssue
+  supporting_passage: null
+
+CQ: Where is geothermal energy extracted from?
+Entities:
+- GeothermalEnergy
+  supporting_passage: "Geothermal energy is thermal energy extracted from the Earth's crust."
+- EarthCrust
+  supporting_passage: "Geothermal energy is thermal energy extracted from the Earth's crust."
+Relations (properties):
+- isExtractedFrom
+  supporting_passage: "Geothermal energy is thermal energy extracted from the Earth's crust."
+Axioms:
+- GeothermalEnergy SubClassOf isExtractedFrom some EarthCrust
+  supporting_passage: "Geothermal energy is thermal energy extracted from the Earth's crust."
+
+CQ: What is geothermal energy used for?
+Entities:
+- GeothermalEnergy
+  supporting_passage: "Geothermal energy is thermal energy extracted from the Earth's crust."
+- Use
+  supporting_passage: "the use of geothermal energy for heating and electricity generation."
+Relations (properties):
+- isUsedFor
+  supporting_passage: "the use of geothermal energy for heating and electricity generation."
+Axioms:
+- GeothermalEnergy SubClassOf isUsedFor some Use
+  supporting_passage: "the use of geothermal energy for heating and electricity generation."
+
+CQ: What are the main uses of geothermal energy (heating vs. power generation)?
+Entities:
+- GeothermalEnergy
+  supporting_passage: "Geothermal energy is thermal energy extracted from the Earth's crust."
+- GeothermalHeating
+  supporting_passage: "Geothermal heating includes the direct use of geothermal energy for heating buildings and water."
+- GeothermalPower
+  supporting_passage: "Geothermal power refers to the generation of electricity from geothermal energy."
+Relations (properties):
+- isUsedFor
+  supporting_passage: "the use of geothermal energy for heating and electricity generation."
+Axioms:
+- GeothermalHeating SubClassOf isUsedFor some GeothermalEnergy
+  supporting_passage: "Geothermal heating includes the direct use of geothermal energy for heating buildings and water."
+- GeothermalPower SubClassOf isUsedFor some GeothermalEnergy
+  supporting_passage: "Geothermal power refers to the generation of electricity from geothermal energy."
+
+CQ: What technologies are used to extract geothermal heat?
+Entities:
+- Technology
+  supporting_passage: null
+- GeothermalHeat
+  supporting_passage: null
+Relations (properties):
+- isUsedToExtract
+  supporting_passage: null
+Axioms:
+- Technology SubClassOf isUsedToExtract some GeothermalHeat
+  supporting_passage: null

@@ -1,0 +1,950 @@
+[
+  {
+    "cq": "What is geothermal energy?",
+    "triples": [
+      {
+        "subject": "GeothermalEnergy",
+        "predicate": "rdfs:subClassOf",
+        "object": "ThermalEnergy",
+        "supporting_passage": "Geothermal energy is thermal energy extracted from the Earth's crust."
+      },
+      {
+        "subject": "GeothermalEnergy",
+        "predicate": "isExtractedFrom",
+        "object": "EarthCrust",
+        "supporting_passage": "Geothermal energy is thermal energy extracted from the Earth's crust."
+      }
+    ]
+  },
+  {
+    "cq": "What is a geothermal resource?",
+    "triples": [
+      {
+        "subject": "GeothermalResource",
+        "predicate": "isAssociatedWith",
+        "object": "Heat",
+        "supporting_passage": "Geothermal resources are associated with heat contained within the Earth"
+      },
+      {
+        "subject": "Heat",
+        "predicate": "containedIn",
+        "object": "Earth",
+        "supporting_passage": "Geothermal resources are associated with heat contained within the Earth"
+      },
+      {
+        "subject": "GeothermalResource",
+        "predicate": "rdfs:subClassOf",
+        "object": "EnergyResource",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What are the main subtypes of geothermal resources (e.g., hydrothermal, enhanced geothermal system)?",
+    "triples": [
+      {
+        "subject": "HydrothermalResource",
+        "predicate": "rdfs:subClassOf",
+        "object": "GeothermalResource",
+        "supporting_passage": null
+      },
+      {
+        "subject": "EnhancedGeothermalSystem",
+        "predicate": "rdfs:subClassOf",
+        "object": "GeothermalResource",
+        "supporting_passage": null
+      },
+      {
+        "subject": "ConductiveResource",
+        "predicate": "rdfs:subClassOf",
+        "object": "GeothermalResource",
+        "supporting_passage": null
+      },
+      {
+        "subject": "MagmaticResource",
+        "predicate": "rdfs:subClassOf",
+        "object": "GeothermalResource",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What is a hot spring and how is it classified?",
+    "triples": [
+      {
+        "subject": "HotSpring",
+        "predicate": "rdfs:subClassOf",
+        "object": "GeothermalResource",
+        "supporting_passage": null
+      },
+      {
+        "subject": "HotSpring",
+        "predicate": "rdfs:subClassOf",
+        "object": "HydrothermalResource",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What is the Earth's crust in the context of geothermal energy?",
+    "triples": [
+      {
+        "subject": "EarthCrust",
+        "predicate": "rdfs:subClassOf",
+        "object": "GeologicalFeature",
+        "supporting_passage": null
+      },
+      {
+        "subject": "EarthCrust",
+        "predicate": "partOf",
+        "object": "Earth",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What is thermal energy?",
+    "triples": [
+      {
+        "subject": "ThermalEnergy",
+        "predicate": "rdfs:subClassOf",
+        "object": "Energy",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What geological feature contains a geothermal resource?",
+    "triples": [
+      {
+        "subject": "GeologicalFeature",
+        "predicate": "contains",
+        "object": "GeothermalResource",
+        "supporting_passage": null
+      },
+      {
+        "subject": "EarthCrust",
+        "predicate": "rdfs:subClassOf",
+        "object": "GeologicalFeature",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What geological formation hosts a specific geothermal resource?",
+    "triples": [
+      {
+        "subject": "GeologicalFormation",
+        "predicate": "hosts",
+        "object": "GeothermalResource",
+        "supporting_passage": null
+      },
+      {
+        "subject": "GeologicalFormation",
+        "predicate": "rdfs:subClassOf",
+        "object": "GeologicalFeature",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What tectonic setting is a geothermal resource associated with?",
+    "triples": [
+      {
+        "subject": "GeothermalResource",
+        "predicate": "isAssociatedWith",
+        "object": "TectonicSetting",
+        "supporting_passage": "Many geothermal developments occur near tectonic plate boundaries."
+      },
+      {
+        "subject": "TectonicSetting",
+        "predicate": "rdfs:subClassOf",
+        "object": "GeologicalFeature",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "Are geothermal resources commonly located near tectonic plate boundaries?",
+    "triples": [
+      {
+        "subject": "GeothermalResource",
+        "predicate": "locatedNear",
+        "object": "TectonicPlateBoundary",
+        "supporting_passage": "Many geothermal developments occur near tectonic plate boundaries."
+      },
+      {
+        "subject": "TectonicPlateBoundary",
+        "predicate": "rdfs:subClassOf",
+        "object": "TectonicSetting",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What is the temperature of a given geothermal resource?",
+    "triples": [
+      {
+        "subject": "GeothermalResource",
+        "predicate": "hasTemperature",
+        "object": "xsd:decimal",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What physical entity contains the heat within a geothermal resource?",
+    "triples": [
+      {
+        "subject": "GeothermalResource",
+        "predicate": "contains",
+        "object": "Heat",
+        "supporting_passage": "Geothermal resources are associated with heat contained within the Earth"
+      },
+      {
+        "subject": "GeothermalResource",
+        "predicate": "rdfs:subClassOf",
+        "object": "PhysicalEntity",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "How is a geothermal resource accessed?",
+    "triples": [
+      {
+        "subject": "GeothermalResource",
+        "predicate": "isAccessedBy",
+        "object": "AccessMethod",
+        "supporting_passage": null
+      },
+      {
+        "subject": "Drilling",
+        "predicate": "rdfs:subClassOf",
+        "object": "AccessMethod",
+        "supporting_passage": null
+      },
+      {
+        "subject": "WellBore",
+        "predicate": "rdfs:subClassOf",
+        "object": "AccessMethod",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What is a geothermal well?",
+    "triples": [
+      {
+        "subject": "GeothermalWell",
+        "predicate": "rdfs:subClassOf",
+        "object": "WellBore",
+        "supporting_passage": null
+      },
+      {
+        "subject": "GeothermalWell",
+        "predicate": "rdfs:subClassOf",
+        "object": "Infrastructure",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What is the depth of a specific geothermal well?",
+    "triples": [
+      {
+        "subject": "GeothermalWell",
+        "predicate": "hasDepth",
+        "object": "xsd:decimal",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What resource does a particular well access?",
+    "triples": [
+      {
+        "subject": "GeothermalWell",
+        "predicate": "accesses",
+        "object": "GeothermalResource",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What is geothermal fluid?",
+    "triples": [
+      {
+        "subject": "GeothermalFluid",
+        "predicate": "rdfs:subClassOf",
+        "object": "Fluid",
+        "supporting_passage": null
+      },
+      {
+        "subject": "GeothermalFluid",
+        "predicate": "contains",
+        "object": "Heat",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What is the flow rate of a geothermal fluid?",
+    "triples": [
+      {
+        "subject": "GeothermalFluid",
+        "predicate": "hasFlowRate",
+        "object": "xsd:decimal",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What role does geothermal fluid play in heat transport?",
+    "triples": [
+      {
+        "subject": "GeothermalFluid",
+        "predicate": "transports",
+        "object": "Heat",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What is the process of drilling a geothermal well?",
+    "triples": [
+      {
+        "subject": "DrillingProcess",
+        "predicate": "creates",
+        "object": "GeothermalWell",
+        "supporting_passage": null
+      },
+      {
+        "subject": "DrillingProcess",
+        "predicate": "rdfs:subClassOf",
+        "object": "Activity",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What is the process of heat extraction?",
+    "triples": [
+      {
+        "subject": "HeatExtractionProcess",
+        "predicate": "extracts",
+        "object": "Heat",
+        "supporting_passage": null
+      },
+      {
+        "subject": "HeatExtractionProcess",
+        "predicate": "rdfs:subClassOf",
+        "object": "Activity",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What is extracted during the heat extraction process?",
+    "triples": [
+      {
+        "subject": "HeatExtractionProcess",
+        "predicate": "extracts",
+        "object": "Heat",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What are the inputs and outputs of the heat extraction process?",
+    "triples": [
+      {
+        "subject": "HeatExtractionProcess",
+        "predicate": "hasInput",
+        "object": "Input",
+        "supporting_passage": null
+      },
+      {
+        "subject": "HeatExtractionProcess",
+        "predicate": "hasOutput",
+        "object": "Output",
+        "supporting_passage": null
+      },
+      {
+        "subject": "GeothermalFluid",
+        "predicate": "rdfs:subClassOf",
+        "object": "Input",
+        "supporting_passage": null
+      },
+      {
+        "subject": "Heat",
+        "predicate": "rdfs:subClassOf",
+        "object": "Output",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What is a geothermal utilization system?",
+    "triples": [
+      {
+        "subject": "GeothermalUtilizationSystem",
+        "predicate": "rdfs:subClassOf",
+        "object": "System",
+        "supporting_passage": null
+      },
+      {
+        "subject": "GeothermalUtilizationSystem",
+        "predicate": "uses",
+        "object": "GeothermalEnergy",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What is a geothermal heating system?",
+    "triples": [
+      {
+        "subject": "GeothermalHeatingSystem",
+        "predicate": "rdfs:subClassOf",
+        "object": "GeothermalUtilizationSystem",
+        "supporting_passage": null
+      },
+      {
+        "subject": "GeothermalHeatingSystem",
+        "predicate": "rdfs:subClassOf",
+        "object": "HeatingSystem",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What objects (e.g., buildings, water) can a geothermal heating system heat?",
+    "triples": [
+      {
+        "subject": "GeothermalHeatingSystem",
+        "predicate": "heats",
+        "object": "Building",
+        "supporting_passage": "Geothermal heating includes the direct use of geothermal energy for heating buildings and water."
+      },
+      {
+        "subject": "GeothermalHeatingSystem",
+        "predicate": "heats",
+        "object": "Water",
+        "supporting_passage": "Geothermal heating includes the direct use of geothermal energy for heating buildings and water."
+      },
+      {
+        "subject": "Building",
+        "predicate": "rdfs:subClassOf",
+        "object": "HeatedObject",
+        "supporting_passage": null
+      },
+      {
+        "subject": "Water",
+        "predicate": "rdfs:subClassOf",
+        "object": "HeatedObject",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What is a ground-source heat pump (GSHP)?",
+    "triples": [
+      {
+        "subject": "GroundSourceHeatPump",
+        "predicate": "rdfs:subClassOf",
+        "object": "GeothermalHeatingSystem",
+        "supporting_passage": null
+      },
+      {
+        "subject": "GroundSourceHeatPump",
+        "predicate": "rdfs:subClassOf",
+        "object": "HeatPump",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What does a ground-source heat pump extract heat from?",
+    "triples": [
+      {
+        "subject": "GroundSourceHeatPump",
+        "predicate": "extractsHeatFrom",
+        "object": "Ground",
+        "supporting_passage": null
+      },
+      {
+        "subject": "Ground",
+        "predicate": "rdfs:subClassOf",
+        "object": "EarthCrust",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What is a geothermal power plant?",
+    "triples": [
+      {
+        "subject": "GeothermalPowerPlant",
+        "predicate": "rdfs:subClassOf",
+        "object": "GeothermalUtilizationSystem",
+        "supporting_passage": null
+      },
+      {
+        "subject": "GeothermalPowerPlant",
+        "predicate": "rdfs:subClassOf",
+        "object": "PowerPlant",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "How does a geothermal power plant differ from a geothermal heating system?",
+    "triples": [
+      {
+        "subject": "GeothermalPowerPlant",
+        "predicate": "owl:disjointWith",
+        "object": "GeothermalHeatingSystem",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What does a geothermal power plant use to generate electricity?",
+    "triples": [
+      {
+        "subject": "GeothermalPowerPlant",
+        "predicate": "uses",
+        "object": "GeothermalEnergy",
+        "supporting_passage": null
+      },
+      {
+        "subject": "GeothermalPowerPlant",
+        "predicate": "generates",
+        "object": "Electricity",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What does a geothermal power plant generate?",
+    "triples": [
+      {
+        "subject": "GeothermalPowerPlant",
+        "predicate": "generates",
+        "object": "Electricity",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What is the direct use of geothermal energy?",
+    "triples": [
+      {
+        "subject": "DirectUseOfGeothermalEnergy",
+        "predicate": "uses",
+        "object": "GeothermalEnergy",
+        "supporting_passage": "Geothermal heating includes the direct use of geothermal energy for heating buildings and water."
+      },
+      {
+        "subject": "DirectUseOfGeothermalEnergy",
+        "predicate": "rdfs:subClassOf",
+        "object": "GeothermalUtilization",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What are examples of direct use applications (e.g., district heating, industrial use)?",
+    "triples": [
+      {
+        "subject": "DistrictHeating",
+        "predicate": "rdfs:subClassOf",
+        "object": "DirectUseOfGeothermalEnergy",
+        "supporting_passage": null
+      },
+      {
+        "subject": "IndustrialUse",
+        "predicate": "rdfs:subClassOf",
+        "object": "DirectUseOfGeothermalEnergy",
+        "supporting_passage": null
+      },
+      {
+        "subject": "AgriculturalUse",
+        "predicate": "rdfs:subClassOf",
+        "object": "DirectUseOfGeothermalEnergy",
+        "supporting_passage": null
+      },
+      {
+        "subject": "AquacultureUse",
+        "predicate": "rdfs:subClassOf",
+        "object": "DirectUseOfGeothermalEnergy",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What is district heating?",
+    "triples": [
+      {
+        "subject": "DistrictHeating",
+        "predicate": "rdfs:subClassOf",
+        "object": "HeatingSystem",
+        "supporting_passage": null
+      },
+      {
+        "subject": "DistrictHeating",
+        "predicate": "distributesHeatTo",
+        "object": "MultipleBuildings",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What geothermal heating systems can feed into a district heating network?",
+    "triples": [
+      {
+        "subject": "GeothermalHeatingSystem",
+        "predicate": "feedsInto",
+        "object": "DistrictHeatingNetwork",
+        "supporting_passage": null
+      },
+      {
+        "subject": "DistrictHeatingNetwork",
+        "predicate": "rdfs:subClassOf",
+        "object": "Infrastructure",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What are the industrial uses of geothermal energy?",
+    "triples": [
+      {
+        "subject": "IndustrialUse",
+        "predicate": "uses",
+        "object": "GeothermalEnergy",
+        "supporting_passage": "The domain also includes ... industrial uses"
+      },
+      {
+        "subject": "IndustrialUse",
+        "predicate": "rdfs:subClassOf",
+        "object": "DirectUseOfGeothermalEnergy",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What are the main activities/stages involved in geothermal resource development?",
+    "triples": [
+      {
+        "subject": "GeothermalResourceDevelopment",
+        "predicate": "involvesActivity",
+        "object": "Activity",
+        "supporting_passage": null
+      },
+      {
+        "subject": "GeothermalResourceDevelopment",
+        "predicate": "involvesStage",
+        "object": "Stage",
+        "supporting_passage": null
+      },
+      {
+        "subject": "ResourceExploration",
+        "predicate": "rdfs:subClassOf",
+        "object": "Stage",
+        "supporting_passage": null
+      },
+      {
+        "subject": "FeasibilityStudy",
+        "predicate": "rdfs:subClassOf",
+        "object": "Stage",
+        "supporting_passage": null
+      },
+      {
+        "subject": "Drilling",
+        "predicate": "rdfs:subClassOf",
+        "object": "Stage",
+        "supporting_passage": null
+      },
+      {
+        "subject": "PlantConstruction",
+        "predicate": "rdfs:subClassOf",
+        "object": "Stage",
+        "supporting_passage": null
+      },
+      {
+        "subject": "Operation",
+        "predicate": "rdfs:subClassOf",
+        "object": "Stage",
+        "supporting_passage": null
+      },
+      {
+        "subject": "Decommissioning",
+        "predicate": "rdfs:subClassOf",
+        "object": "Stage",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What is resource exploration?",
+    "triples": [
+      {
+        "subject": "ResourceExploration",
+        "predicate": "rdfs:subClassOf",
+        "object": "Activity",
+        "supporting_passage": null
+      },
+      {
+        "subject": "ResourceExploration",
+        "predicate": "rdfs:subClassOf",
+        "object": "Stage",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What activity is required before drilling a geothermal well?",
+    "triples": [
+      {
+        "subject": "Drilling",
+        "predicate": "hasPrerequisite",
+        "object": "PrerequisiteActivity",
+        "supporting_passage": null
+      },
+      {
+        "subject": "ResourceExploration",
+        "predicate": "rdfs:subClassOf",
+        "object": "PrerequisiteActivity",
+        "supporting_passage": null
+      },
+      {
+        "subject": "FeasibilityStudy",
+        "predicate": "rdfs:subClassOf",
+        "object": "PrerequisiteActivity",
+        "supporting_passage": null
+      },
+      {
+        "subject": "Permitting",
+        "predicate": "rdfs:subClassOf",
+        "object": "PrerequisiteActivity",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What is electricity generation from geothermal sources?",
+    "triples": [
+      {
+        "subject": "ElectricityGeneration",
+        "predicate": "usesSource",
+        "object": "GeothermalSource",
+        "supporting_passage": null
+      },
+      {
+        "subject": "GeothermalSource",
+        "predicate": "rdfs:subClassOf",
+        "object": "EnergySource",
+        "supporting_passage": null
+      },
+      {
+        "subject": "GeothermalEnergy",
+        "predicate": "rdfs:subClassOf",
+        "object": "GeothermalSource",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What is the sequence of activities from exploration to power generation?",
+    "triples": [
+      {
+        "subject": "ResourceExploration",
+        "predicate": "precedes",
+        "object": "PowerGeneration",
+        "supporting_passage": null
+      },
+      {
+        "subject": "FeasibilityStudy",
+        "predicate": "precedes",
+        "object": "Drilling",
+        "supporting_passage": null
+      },
+      {
+        "subject": "Drilling",
+        "predicate": "precedes",
+        "object": "PlantConstruction",
+        "supporting_passage": null
+      },
+      {
+        "subject": "PlantConstruction",
+        "predicate": "precedes",
+        "object": "PowerGeneration",
+        "supporting_passage": null
+      },
+      {
+        "subject": "PowerGeneration",
+        "predicate": "rdfs:subClassOf",
+        "object": "Stage",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What are operational issues in geothermal systems?",
+    "triples": [
+      {
+        "subject": "OperationalIssue",
+        "predicate": "arisesIn",
+        "object": "GeothermalSystem",
+        "supporting_passage": "operational issues that arise in geothermal systems."
+      },
+      {
+        "subject": "OperationalIssue",
+        "predicate": "rdfs:subClassOf",
+        "object": "Issue",
+        "supporting_passage": null
+      },
+      {
+        "subject": "GeothermalUtilizationSystem",
+        "predicate": "rdfs:subClassOf",
+        "object": "GeothermalSystem",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What kind of operational issues can a geothermal utilization system experience?",
+    "triples": [
+      {
+        "subject": "GeothermalUtilizationSystem",
+        "predicate": "experiences",
+        "object": "OperationalIssue",
+        "supporting_passage": null
+      },
+      {
+        "subject": "Scaling",
+        "predicate": "rdfs:subClassOf",
+        "object": "OperationalIssue",
+        "supporting_passage": null
+      },
+      {
+        "subject": "Corrosion",
+        "predicate": "rdfs:subClassOf",
+        "object": "OperationalIssue",
+        "supporting_passage": null
+      },
+      {
+        "subject": "FluidDepletion",
+        "predicate": "rdfs:subClassOf",
+        "object": "OperationalIssue",
+        "supporting_passage": null
+      },
+      {
+        "subject": "PressureDecline",
+        "predicate": "rdfs:subClassOf",
+        "object": "OperationalIssue",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "Where is geothermal energy extracted from?",
+    "triples": [
+      {
+        "subject": "GeothermalEnergy",
+        "predicate": "isExtractedFrom",
+        "object": "EarthCrust",
+        "supporting_passage": "Geothermal energy is thermal energy extracted from the Earth's crust."
+      }
+    ]
+  },
+  {
+    "cq": "What is geothermal energy used for?",
+    "triples": [
+      {
+        "subject": "GeothermalEnergy",
+        "predicate": "isUsedFor",
+        "object": "Use",
+        "supporting_passage": "the use of geothermal energy for heating and electricity generation."
+      },
+      {
+        "subject": "GeothermalHeating",
+        "predicate": "rdfs:subClassOf",
+        "object": "Use",
+        "supporting_passage": null
+      },
+      {
+        "subject": "GeothermalPower",
+        "predicate": "rdfs:subClassOf",
+        "object": "Use",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What are the main uses of geothermal energy (heating vs. power generation)?",
+    "triples": [
+      {
+        "subject": "GeothermalHeating",
+        "predicate": "isUsedFor",
+        "object": "GeothermalEnergy",
+        "supporting_passage": "Geothermal heating includes the direct use of geothermal energy for heating buildings and water."
+      },
+      {
+        "subject": "GeothermalPower",
+        "predicate": "isUsedFor",
+        "object": "GeothermalEnergy",
+        "supporting_passage": "Geothermal power refers to the generation of electricity from geothermal energy."
+      },
+      {
+        "subject": "GeothermalHeating",
+        "predicate": "rdfs:subClassOf",
+        "object": "Use",
+        "supporting_passage": null
+      },
+      {
+        "subject": "GeothermalPower",
+        "predicate": "rdfs:subClassOf",
+        "object": "Use",
+        "supporting_passage": null
+      }
+    ]
+  },
+  {
+    "cq": "What technologies are used to extract geothermal heat?",
+    "triples": [
+      {
+        "subject": "Technology",
+        "predicate": "isUsedToExtract",
+        "object": "GeothermalHeat",
+        "supporting_passage": null
+      },
+      {
+        "subject": "GeothermalHeat",
+        "predicate": "rdfs:subClassOf",
+        "object": "Heat",
+        "supporting_passage": null
+      },
+      {
+        "subject": "DrillingTechnology",
+        "predicate": "rdfs:subClassOf",
+        "object": "Technology",
+        "supporting_passage": null
+      },
+      {
+        "subject": "HeatExchanger",
+        "predicate": "rdfs:subClassOf",
+        "object": "Technology",
+        "supporting_passage": null
+      },
+      {
+        "subject": "PowerCycleTechnology",
+        "predicate": "rdfs:subClassOf",
+        "object": "Technology",
+        "supporting_passage": null
+      }
+    ]
+  }
+]
