@@ -1,0 +1,707 @@
+﻿subject,predicate,object,disposition
+_:cb13da9c338868ca6731f67c13a1b7e8bc0b70ca34ddf6061303f7fd3e4add8b90f,rdf:type,owl:Restriction,blank_node_restriction_or_structure
+_:cb13da9c338868ca6731f67c13a1b7e8bc0b70ca34ddf6061303f7fd3e4add8b90f,owl:onProperty,isDesignedFor,blank_node_restriction_or_structure
+_:cb13da9c338868ca6731f67c13a1b7e8bc0b70ca34ddf6061303f7fd3e4add8b90f,owl:someValuesFrom,WaterKind,blank_node_restriction_or_structure
+_:cb17fae46ba8c12b89097f0075998ae1e8e4d8429c676a7be3aaf54fe7fcf1348cf,rdf:type,owl:Restriction,blank_node_restriction_or_structure
+_:cb17fae46ba8c12b89097f0075998ae1e8e4d8429c676a7be3aaf54fe7fcf1348cf,owl:onProperty,isIntendedFor,blank_node_restriction_or_structure
+_:cb17fae46ba8c12b89097f0075998ae1e8e4d8429c676a7be3aaf54fe7fcf1348cf,owl:someValuesFrom,WaterUse,blank_node_restriction_or_structure
+_:cb22403d07fbd33567ddb81edf5c622569530acf870b22745104011d031d666e8b0,rdf:type,owl:Restriction,blank_node_restriction_or_structure
+_:cb22403d07fbd33567ddb81edf5c622569530acf870b22745104011d031d666e8b0,owl:maxCardinality,1,blank_node_restriction_or_structure
+_:cb22403d07fbd33567ddb81edf5c622569530acf870b22745104011d031d666e8b0,owl:onProperty,hasHardwareVersion,blank_node_restriction_or_structure
+_:cb2299fb813f68145adf288c67d06995667a8afc4d226f84d3fa1283ba03e17fdfa,rdf:type,owl:Restriction,blank_node_restriction_or_structure
+_:cb2299fb813f68145adf288c67d06995667a8afc4d226f84d3fa1283ba03e17fdfa,owl:onProperty,saref:observes,blank_node_restriction_or_structure
+_:cb2299fb813f68145adf288c67d06995667a8afc4d226f84d3fa1283ba03e17fdfa,owl:someValuesFrom,WaterFlowProperty,blank_node_restriction_or_structure
+_:cb23d562ca957611f47bf72703c58f4dd25e8b6fef198c2594f94450cc1303b4f6e,rdf:type,owl:Restriction,blank_node_restriction_or_structure
+_:cb23d562ca957611f47bf72703c58f4dd25e8b6fef198c2594f94450cc1303b4f6e,owl:allValuesFrom,WaterProperty,blank_node_restriction_or_structure
+_:cb23d562ca957611f47bf72703c58f4dd25e8b6fef198c2594f94450cc1303b4f6e,owl:onProperty,saref:hasProperty,blank_node_restriction_or_structure
+_:cb2432c94427007599fbb3f82adea2c218f4733d5b35e05bc9cd9846009f9a91c0e,rdf:type,owl:Restriction,blank_node_restriction_or_structure
+_:cb2432c94427007599fbb3f82adea2c218f4733d5b35e05bc9cd9846009f9a91c0e,owl:maxCardinality,1,blank_node_restriction_or_structure
+_:cb2432c94427007599fbb3f82adea2c218f4733d5b35e05bc9cd9846009f9a91c0e,owl:onProperty,hasFabricationNumber,blank_node_restriction_or_structure
+_:cb260602ed966bb666709d4dab76cc853cf94474dd3b28b9c453bad17c3e00e7acc,rdf:type,owl:Restriction,blank_node_restriction_or_structure
+_:cb260602ed966bb666709d4dab76cc853cf94474dd3b28b9c453bad17c3e00e7acc,owl:maxCardinality,1,blank_node_restriction_or_structure
+_:cb260602ed966bb666709d4dab76cc853cf94474dd3b28b9c453bad17c3e00e7acc,owl:onProperty,hasFirmwareVersion,blank_node_restriction_or_structure
+_:cb27a13a7e399699fa8add244f490f8933081d5f317e4a6643b36889f28c3f5123c,rdf:type,owl:Restriction,blank_node_restriction_or_structure
+_:cb27a13a7e399699fa8add244f490f8933081d5f317e4a6643b36889f28c3f5123c,owl:allValuesFrom,WaterMeterProperty,blank_node_restriction_or_structure
+_:cb27a13a7e399699fa8add244f490f8933081d5f317e4a6643b36889f28c3f5123c,owl:onProperty,saref:hasProperty,blank_node_restriction_or_structure
+http://purl.org/dc/terms/creator,rdf:type,owl:AnnotationProperty,external_subject
+http://purl.org/dc/terms/description,rdf:type,owl:AnnotationProperty,external_subject
+http://purl.org/dc/terms/issued,rdf:type,owl:AnnotationProperty,external_subject
+http://purl.org/dc/terms/license,rdf:type,owl:AnnotationProperty,external_subject
+http://purl.org/dc/terms/modified,rdf:type,owl:AnnotationProperty,external_subject
+http://purl.org/dc/terms/publisher,rdf:type,owl:AnnotationProperty,external_subject
+http://purl.org/dc/terms/source,rdf:type,owl:AnnotationProperty,external_subject
+http://purl.org/dc/terms/title,rdf:type,owl:AnnotationProperty,external_subject
+http://purl.org/vocab/vann/preferredNamespacePrefix,rdf:type,owl:AnnotationProperty,external_subject
+http://purl.org/vocab/vann/preferredNamespaceUri,rdf:type,owl:AnnotationProperty,external_subject
+http://schema.org/Organization,rdf:type,owl:Class,external_subject
+http://schema.org/Person,rdf:type,owl:Class,external_subject
+http://schema.org/affiliation,rdf:type,owl:ObjectProperty,external_subject
+http://schema.org/familyName,rdf:type,owl:DatatypeProperty,external_subject
+http://schema.org/givenName,rdf:type,owl:DatatypeProperty,external_subject
+http://schema.org/name,rdf:type,owl:DatatypeProperty,external_subject
+http://www.garcia-castro.com/foaf.rdf#me,http://schema.org/affiliation,https://www.upm.es/,external_subject
+http://www.garcia-castro.com/foaf.rdf#me,http://schema.org/familyName,García-Castro,external_subject
+http://www.garcia-castro.com/foaf.rdf#me,http://schema.org/givenName,Raúl,external_subject
+http://www.garcia-castro.com/foaf.rdf#me,rdf:type,http://schema.org/Person,external_subject
+geo:Feature,rdf:type,owl:Class,external_subject
+geo:Feature,rdfs:comment,"This class represents the top-level feature type. This class is equivalent to GFI_Feature defined in ISO 19156:2011, and it is superclass of all feature types.",external_subject
+geo:Feature,rdfs:isDefinedBy,geo:,external_subject
+geo:Feature,rdfs:label,Feature,external_subject
+geo:Feature,rdfs:subClassOf,geo:SpatialObject,external_subject
+geo:Geometry,rdf:type,owl:Class,external_subject
+geo:Geometry,rdfs:comment,"The class represents the top-level geometry type. This class is equivalent to the UML class GM_Object defined in ISO 19107, and it is superclass of all geometry types.",external_subject
+geo:Geometry,rdfs:isDefinedBy,geo:,external_subject
+geo:Geometry,rdfs:label,Geometry,external_subject
+geo:Geometry,rdfs:subClassOf,geo:SpatialObject,external_subject
+geo:SpatialObject,rdf:type,owl:Class,external_subject
+geo:SpatialObject,rdfs:isDefinedBy,geo:,external_subject
+geo:SpatialObject,rdfs:label,Spatial object,external_subject
+geo:hasGeometry,rdf:type,owl:ObjectProperty,external_subject
+geo:hasGeometry,rdfs:isDefinedBy,geo:,external_subject
+geo:hasGeometry,rdfs:label,hasGeometry,external_subject
+geo:sfContains,rdf:type,owl:ObjectProperty,external_subject
+geo:sfContains,rdfs:isDefinedBy,geo:,external_subject
+geo:sfContains,rdfs:label,sfContains,external_subject
+geo:sfWithin,rdf:type,owl:ObjectProperty,external_subject
+geo:sfWithin,rdfs:isDefinedBy,geo:,external_subject
+geo:sfWithin,rdfs:label,sfWithin,external_subject
+sf:Point,rdf:type,owl:Class,external_subject
+sf:Point,rdfs:isDefinedBy,sf:,external_subject
+sf:Point,rdfs:label,Point,external_subject
+sf:Point,rdfs:subClassOf,geo:Geometry,external_subject
+sf:Polygon,rdf:type,owl:Class,external_subject
+sf:Polygon,rdfs:isDefinedBy,sf:,external_subject
+sf:Polygon,rdfs:label,Polygon,external_subject
+sf:Polygon,rdfs:subClassOf,geo:Geometry,external_subject
+xsd:gDay,rdf:type,rdfs:Datatype,external_subject
+time:DayOfWeek,rdf:type,owl:Class,external_subject
+time:DayOfWeek,rdfs:isDefinedBy,time:,external_subject
+time:Interval,rdf:type,owl:Class,external_subject
+time:Interval,rdfs:isDefinedBy,time:,external_subject
+time:TemporalDuration,rdf:type,owl:Class,external_subject
+time:TemporalDuration,rdfs:isDefinedBy,time:,external_subject
+,http://purl.org/dc/terms/creator,http://www.garcia-castro.com/foaf.rdf#me,external_subject
+,http://purl.org/dc/terms/description,"This ontology extends the SAREF ontology for the water domain. This work has been developed in the context of the STF 566, which was established with the goal to create three SAREF extensions, one of them for the water domain.",external_subject
+,http://purl.org/dc/terms/issued,2025-04-25,external_subject
+,http://purl.org/dc/terms/license,https://forge.etsi.org/etsi-software-license,external_subject
+,http://purl.org/dc/terms/modified,2025-04-24,external_subject
+,http://purl.org/dc/terms/publisher,https://www.etsi.org/,external_subject
+,http://purl.org/dc/terms/source,https://saref.etsi.org/sources/saref4watr/,external_subject
+,http://purl.org/dc/terms/title,SAREF4WATR: an extension of SAREF for the water domain,external_subject
+,http://purl.org/vocab/vann/preferredNamespacePrefix,s4watr,external_subject
+,http://purl.org/vocab/vann/preferredNamespaceUri,,external_subject
+,rdf:type,owl:Ontology,external_subject
+,rdfs:seeAlso,https://www.etsi.org/deliver/etsi_ts/103400_103499/10341010/02.01.01_60/ts_10341010v020101p.pdf,external_subject
+,owl:imports,saref:v4.1.1/,external_subject
+,owl:imports,s4city:v2.1.1/,external_subject
+,owl:imports,s4syst:v1.1.2/,external_subject
+,owl:priorVersion,v1.1.1/,external_subject
+,owl:versionIRI,v2.1.1/,external_subject
+,owl:versionInfo,v2.1.1,external_subject
+12Dichloroethane,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+12Dichloroethane,rdf:type,ChemicalProperty,controlled_vocabulary_membership_not_pilot_target
+12Dichloroethane,rdfs:comment,"Property of the water indicating its concentration of 1,2-dichloroethane.",annotation_or_structural_metadata
+12Dichloroethane,rdfs:label,"1,2-dichloroethane",annotation_or_structural_metadata
+AcceptabilityProperty,rdf:type,owl:Class,candidate
+AcceptabilityProperty,rdfs:comment,An acceptability property is a property of water that is related to its acceptability.,annotation_or_structural_metadata
+AcceptabilityProperty,rdfs:label,Acceptability property,annotation_or_structural_metadata
+AcceptabilityProperty,rdfs:subClassOf,WaterProperty,candidate
+Acrylamide,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Acrylamide,rdf:type,ChemicalProperty,controlled_vocabulary_membership_not_pilot_target
+Acrylamide,rdfs:comment,Property of the water indicating its concentration of acrylamide.,annotation_or_structural_metadata
+Acrylamide,rdfs:label,Acrylamide,annotation_or_structural_metadata
+Agriculture,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Agriculture,rdf:type,WaterUse,controlled_vocabulary_membership_not_pilot_target
+Agriculture,rdfs:comment,Use of water for the farming of plants and livestock.,annotation_or_structural_metadata
+Agriculture,rdfs:label,Agriculture,annotation_or_structural_metadata
+Aluminium,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Aluminium,rdf:type,ChemicalProperty,controlled_vocabulary_membership_not_pilot_target
+Aluminium,rdfs:comment,Property of the water indicating its concentration of aluminium.,annotation_or_structural_metadata
+Aluminium,rdfs:label,Aluminium,annotation_or_structural_metadata
+Ammonium,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Ammonium,rdf:type,ChemicalProperty,controlled_vocabulary_membership_not_pilot_target
+Ammonium,rdfs:comment,Property of the water indicating its concentration of ammonium.,annotation_or_structural_metadata
+Ammonium,rdfs:label,Ammonium,annotation_or_structural_metadata
+Antimony,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Antimony,rdf:type,ChemicalProperty,controlled_vocabulary_membership_not_pilot_target
+Antimony,rdfs:comment,Property of the water indicating its concentration of antimony.,annotation_or_structural_metadata
+Antimony,rdfs:label,Antimony,annotation_or_structural_metadata
+Aquaculture,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Aquaculture,rdf:type,WaterUse,controlled_vocabulary_membership_not_pilot_target
+Aquaculture,rdfs:comment,"Use of water for the farming of fish, crustaceans, molluscs, aquatic plants, algae, and other organisms.",annotation_or_structural_metadata
+Aquaculture,rdfs:label,Aquaculture,annotation_or_structural_metadata
+Aquifer,rdf:type,owl:Class,candidate
+Aquifer,rdfs:comment,"An aquifer is an underground layer of water-bearing permeable rock, rock fractures or unconsolidated materials.",annotation_or_structural_metadata
+Aquifer,rdfs:label,Aquifer,annotation_or_structural_metadata
+Aquifer,rdfs:subClassOf,StorageAsset,candidate
+Arsenic,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Arsenic,rdf:type,ChemicalProperty,controlled_vocabulary_membership_not_pilot_target
+Arsenic,rdfs:comment,Property of the water indicating its concentration of arsenic.,annotation_or_structural_metadata
+Arsenic,rdfs:label,Arsenic,annotation_or_structural_metadata
+AtmosphericPressure,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+AtmosphericPressure,rdf:type,EnvironmentalProperty,controlled_vocabulary_membership_not_pilot_target
+AtmosphericPressure,rdfs:comment,Property of the environment indicating the atmospheric pressure.,annotation_or_structural_metadata
+AtmosphericPressure,rdfs:label,Atmospheric pressure,annotation_or_structural_metadata
+BacterialProperty,rdf:type,owl:Class,candidate
+BacterialProperty,rdfs:comment,A bacterial property is a property of water that is related to bacteria.,annotation_or_structural_metadata
+BacterialProperty,rdfs:label,Bacterial property,annotation_or_structural_metadata
+BacterialProperty,rdfs:subClassOf,MicrobialProperty,candidate
+BatteryLastChange,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+BatteryLastChange,rdf:type,WaterMeterProperty,controlled_vocabulary_membership_not_pilot_target
+BatteryLastChange,rdfs:comment,The time in which the battery was last changed.,annotation_or_structural_metadata
+BatteryLastChange,rdfs:label,Battery last change,annotation_or_structural_metadata
+BatteryOperatingTime,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+BatteryOperatingTime,rdf:type,WaterMeterProperty,controlled_vocabulary_membership_not_pilot_target
+BatteryOperatingTime,rdfs:comment,The time for which the battery has been operating since the last charge.,annotation_or_structural_metadata
+BatteryOperatingTime,rdfs:label,Battery operating time,annotation_or_structural_metadata
+BatteryRemainingTime,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+BatteryRemainingTime,rdf:type,WaterMeterProperty,controlled_vocabulary_membership_not_pilot_target
+BatteryRemainingTime,rdfs:comment,The time until the battery is discharged.,annotation_or_structural_metadata
+BatteryRemainingTime,rdfs:label,Battery remaining time,annotation_or_structural_metadata
+Benzene,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Benzene,rdf:type,ChemicalProperty,controlled_vocabulary_membership_not_pilot_target
+Benzene,rdfs:comment,Property of the water indicating its concentration of benzene.,annotation_or_structural_metadata
+Benzene,rdfs:label,Benzene,annotation_or_structural_metadata
+Benzoapyrene,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Benzoapyrene,rdf:type,ChemicalProperty,controlled_vocabulary_membership_not_pilot_target
+Benzoapyrene,rdfs:comment,Property of the water indicating its concentration of benzo(a)pyrene.,annotation_or_structural_metadata
+Benzoapyrene,rdfs:label,Benzo(a)pyrene,annotation_or_structural_metadata
+Boron,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Boron,rdf:type,ChemicalProperty,controlled_vocabulary_membership_not_pilot_target
+Boron,rdfs:comment,Property of the water indicating its concentration of boron.,annotation_or_structural_metadata
+Boron,rdfs:label,Boron,annotation_or_structural_metadata
+Bromate,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Bromate,rdf:type,ChemicalProperty,controlled_vocabulary_membership_not_pilot_target
+Bromate,rdfs:comment,Property of the water indicating its concentration of bromate.,annotation_or_structural_metadata
+Bromate,rdfs:label,Bromate,annotation_or_structural_metadata
+Cadmium,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Cadmium,rdf:type,ChemicalProperty,controlled_vocabulary_membership_not_pilot_target
+Cadmium,rdfs:comment,Property of the water indicating its concentration of cadmium.,annotation_or_structural_metadata
+Cadmium,rdfs:label,Cadmium,annotation_or_structural_metadata
+Channel,rdf:type,owl:Class,candidate
+Channel,rdfs:comment,"A channel is a passage of water flowing in an open conduit (i.e., subject to atmospheric pressure).",annotation_or_structural_metadata
+Channel,rdfs:label,Channel,annotation_or_structural_metadata
+Channel,rdfs:subClassOf,Main,candidate
+ChemicalProperty,rdf:type,owl:Class,candidate
+ChemicalProperty,rdfs:comment,A chemical property is a property of water that is related to chemical components.,annotation_or_structural_metadata
+ChemicalProperty,rdfs:label,ChemicalProperty,annotation_or_structural_metadata
+ChemicalProperty,rdfs:subClassOf,WaterProperty,candidate
+Chloride,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Chloride,rdf:type,ChemicalProperty,controlled_vocabulary_membership_not_pilot_target
+Chloride,rdfs:comment,Property of the water indicating its concentration of chloride.,annotation_or_structural_metadata
+Chloride,rdfs:label,Chloride,annotation_or_structural_metadata
+Chromium,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Chromium,rdf:type,ChemicalProperty,controlled_vocabulary_membership_not_pilot_target
+Chromium,rdfs:comment,Property of the water indicating its concentration of chromium.,annotation_or_structural_metadata
+Chromium,rdfs:label,Chromium,annotation_or_structural_metadata
+ClostridiumPerfringens,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+ClostridiumPerfringens,rdf:type,BacterialProperty,controlled_vocabulary_membership_not_pilot_target
+ClostridiumPerfringens,rdfs:comment,Property of the water indicating its concentration of clostridium perfringens.,annotation_or_structural_metadata
+ClostridiumPerfringens,rdfs:label,Clostridium perfringens,annotation_or_structural_metadata
+ColiformBacteria,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+ColiformBacteria,rdf:type,BacterialProperty,controlled_vocabulary_membership_not_pilot_target
+ColiformBacteria,rdfs:comment,Property of the water indicating its concentration of coliform bacteria.,annotation_or_structural_metadata
+ColiformBacteria,rdfs:label,Coliform bacteria,annotation_or_structural_metadata
+ColonyCount22C,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+ColonyCount22C,rdf:type,BacterialProperty,controlled_vocabulary_membership_not_pilot_target
+ColonyCount22C,rdfs:comment,Property of the water indicating its colony count at 22 ºC.,annotation_or_structural_metadata
+ColonyCount22C,rdfs:label,Colony count at 22 °C,annotation_or_structural_metadata
+ColonyCount37C,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+ColonyCount37C,rdf:type,BacterialProperty,controlled_vocabulary_membership_not_pilot_target
+ColonyCount37C,rdfs:comment,Property of the water indicating its colony count at 37 ºC.,annotation_or_structural_metadata
+ColonyCount37C,rdfs:label,Colony count at 37 °C,annotation_or_structural_metadata
+Colour,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Colour,rdf:type,AcceptabilityProperty,controlled_vocabulary_membership_not_pilot_target
+Colour,rdfs:comment,Property of the water indicating its colour.,annotation_or_structural_metadata
+Colour,rdfs:label,Colour,annotation_or_structural_metadata
+Conductivity,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Conductivity,rdf:type,AcceptabilityProperty,controlled_vocabulary_membership_not_pilot_target
+Conductivity,rdfs:comment,Property of the water indicating its conductivity.,annotation_or_structural_metadata
+Conductivity,rdfs:label,Conductivity,annotation_or_structural_metadata
+ConsumptionBasedTariff,rdf:type,owl:Class,candidate
+ConsumptionBasedTariff,rdfs:comment,A consumption-based tariff is a tariff that is based on consumption.,annotation_or_structural_metadata
+ConsumptionBasedTariff,rdfs:label,Consumption-based tariff,annotation_or_structural_metadata
+ConsumptionBasedTariff,rdfs:subClassOf,Tariff,candidate
+Copper,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Copper,rdf:type,ChemicalProperty,controlled_vocabulary_membership_not_pilot_target
+Copper,rdfs:comment,Property of the water indicating its concentration of copper.,annotation_or_structural_metadata
+Copper,rdfs:label,Copper,annotation_or_structural_metadata
+Cyanide,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Cyanide,rdf:type,ChemicalProperty,controlled_vocabulary_membership_not_pilot_target
+Cyanide,rdfs:comment,Property of the water indicating its concentration of cyanide.,annotation_or_structural_metadata
+Cyanide,rdfs:label,Cyanide,annotation_or_structural_metadata
+DistributionSystem,rdf:type,owl:Class,candidate
+DistributionSystem,rdfs:comment,"A water distribution system is an infrastructure to carry potable water from a centralized treatment plant or wells to water consumers in order to adequately deliver water to satisfy residential, commercial, industrial and fire fighting requirements.",annotation_or_structural_metadata
+DistributionSystem,rdfs:label,Distribution system,annotation_or_structural_metadata
+DistributionSystem,rdfs:subClassOf,WaterInfrastructure,candidate
+Domestic,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Domestic,rdf:type,WaterUse,controlled_vocabulary_membership_not_pilot_target
+Domestic,rdfs:comment,Use of water for domestic purposes.,annotation_or_structural_metadata
+Domestic,rdfs:label,Domestic,annotation_or_structural_metadata
+DrinkingWater,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+DrinkingWater,rdf:type,WaterKind,controlled_vocabulary_membership_not_pilot_target
+DrinkingWater,rdfs:comment,Drinking water is water that is treated to comply with drinking water standards.,annotation_or_structural_metadata
+DrinkingWater,rdfs:label,Drinking water,annotation_or_structural_metadata
+DrinkingWater,rdfs:label,Potable water,annotation_or_structural_metadata
+Enterococci,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Enterococci,rdf:type,BacterialProperty,controlled_vocabulary_membership_not_pilot_target
+Enterococci,rdfs:comment,Property of the water indicating its concentration of enterococci.,annotation_or_structural_metadata
+Enterococci,rdfs:label,Enterococci,annotation_or_structural_metadata
+EnvironmentalProperty,rdf:type,owl:Class,candidate
+EnvironmentalProperty,rdfs:comment,Class to group those properties related to the environment.,annotation_or_structural_metadata
+EnvironmentalProperty,rdfs:label,Environmental property,annotation_or_structural_metadata
+EnvironmentalProperty,rdfs:subClassOf,saref:Property,candidate
+Epichlorohydrin,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Epichlorohydrin,rdf:type,ChemicalProperty,controlled_vocabulary_membership_not_pilot_target
+Epichlorohydrin,rdfs:comment,Property of the water indicating its concentration of epichlorohydrin.,annotation_or_structural_metadata
+Epichlorohydrin,rdfs:label,Epichlorohydrin,annotation_or_structural_metadata
+EscherichiaColi,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+EscherichiaColi,rdf:type,BacterialProperty,controlled_vocabulary_membership_not_pilot_target
+EscherichiaColi,rdfs:comment,Property of the water indicating its concentration of escherichia coli.,annotation_or_structural_metadata
+EscherichiaColi,rdfs:label,E. coli,annotation_or_structural_metadata
+EscherichiaColi,rdfs:label,Escherichia coli,annotation_or_structural_metadata
+Estuary,rdf:type,owl:Class,candidate
+Estuary,rdfs:comment,"An estuary is a partially enclosed coastal body of brackish water with one or more rivers or streams flowing into it, and with a free connection to the open sea.",annotation_or_structural_metadata
+Estuary,rdfs:label,Estuary,annotation_or_structural_metadata
+Estuary,rdfs:subClassOf,SinkAsset,candidate
+ExternalTemperature,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+ExternalTemperature,rdf:type,EnvironmentalProperty,controlled_vocabulary_membership_not_pilot_target
+ExternalTemperature,rdfs:comment,Property of the environment indicating the temperature.,annotation_or_structural_metadata
+ExternalTemperature,rdfs:label,External temperature,annotation_or_structural_metadata
+FireHydrant,rdf:type,owl:Class,candidate
+FireHydrant,rdfs:comment,A fire hydrant is a fitting in a street or other public place with a nozzle by which a fire hose may be attached to a water main.,annotation_or_structural_metadata
+FireHydrant,rdfs:label,Fire hydrant,annotation_or_structural_metadata
+FireHydrant,rdfs:subClassOf,WaterDevice,candidate
+FlowPressure,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+FlowPressure,rdf:type,WaterFlowProperty,controlled_vocabulary_membership_not_pilot_target
+FlowPressure,rdfs:comment,Property indicating the pressure of a water flow.,annotation_or_structural_metadata
+FlowPressure,rdfs:label,Flow pressure,annotation_or_structural_metadata
+FlowRate,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+FlowRate,rdf:type,WaterFlowProperty,controlled_vocabulary_membership_not_pilot_target
+FlowRate,rdfs:comment,Property indicating the rate of a water flow.,annotation_or_structural_metadata
+FlowRate,rdfs:label,Flow rate,annotation_or_structural_metadata
+FlowTemperature,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+FlowTemperature,rdf:type,WaterFlowProperty,controlled_vocabulary_membership_not_pilot_target
+FlowTemperature,rdfs:comment,Property indicating the temperature of a water flow.,annotation_or_structural_metadata
+FlowTemperature,rdfs:label,Flow temperature,annotation_or_structural_metadata
+FlowVolume,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+FlowVolume,rdf:type,WaterFlowProperty,controlled_vocabulary_membership_not_pilot_target
+FlowVolume,rdfs:comment,Property indicating the volume of a water flow.,annotation_or_structural_metadata
+FlowVolume,rdfs:label,Flow volume,annotation_or_structural_metadata
+Fluoride,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Fluoride,rdf:type,ChemicalProperty,controlled_vocabulary_membership_not_pilot_target
+Fluoride,rdfs:comment,Property of the water indicating its concentration of fluoride.,annotation_or_structural_metadata
+Fluoride,rdfs:label,Fluoride,annotation_or_structural_metadata
+GaugingStation,rdf:type,owl:Class,candidate
+GaugingStation,rdfs:comment,A gauging station is an infrastructure to monitor and test terrestrial bodies of water.,annotation_or_structural_metadata
+GaugingStation,rdfs:label,Gauging station,annotation_or_structural_metadata
+GaugingStation,rdfs:subClassOf,MonitoringInfrastructure,candidate
+Glacier,rdf:type,owl:Class,candidate
+Glacier,rdfs:comment,A glacier is a persistent body of dense ice that is constantly moving under its own weight.,annotation_or_structural_metadata
+Glacier,rdfs:label,Glacier,annotation_or_structural_metadata
+Glacier,rdfs:subClassOf,SourceAsset,candidate
+Hardness,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Hardness,rdf:type,AcceptabilityProperty,controlled_vocabulary_membership_not_pilot_target
+Hardness,rdfs:comment,Property of the water indicating its hardness.,annotation_or_structural_metadata
+Hardness,rdfs:label,Hardness,annotation_or_structural_metadata
+Humidity,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Humidity,rdf:type,EnvironmentalProperty,controlled_vocabulary_membership_not_pilot_target
+Humidity,rdfs:comment,Property of the environment indicating the humidity.,annotation_or_structural_metadata
+Humidity,rdfs:label,Humidity,annotation_or_structural_metadata
+HydroelectricPowerPlant,rdf:type,owl:Class,candidate
+HydroelectricPowerPlant,rdfs:comment,A hydroelectric power plant is an infrastructure to generate electricity by conversion of the energy of running water.,annotation_or_structural_metadata
+HydroelectricPowerPlant,rdfs:label,Hydroelectric power plant,annotation_or_structural_metadata
+HydroelectricPowerPlant,rdfs:subClassOf,WaterInfrastructure,candidate
+HydrogenIonConcentration,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+HydrogenIonConcentration,rdf:type,AcceptabilityProperty,controlled_vocabulary_membership_not_pilot_target
+HydrogenIonConcentration,rdfs:comment,Property of the water indicating its hydrogen ion concentration.,annotation_or_structural_metadata
+HydrogenIonConcentration,rdfs:label,Hydrogen ion concentration,annotation_or_structural_metadata
+HydrogenIonConcentration,rdfs:label,pH,annotation_or_structural_metadata
+Industry,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Industry,rdf:type,WaterUse,controlled_vocabulary_membership_not_pilot_target
+Industry,rdfs:comment,Use of water for industrial purposes.,annotation_or_structural_metadata
+Industry,rdfs:label,Industry,annotation_or_structural_metadata
+Intake,rdf:type,owl:Class,candidate
+Intake,rdfs:comment,"An intake is an installation for obtaining water from a source of supply (river, lake, reservoir, and so on).",annotation_or_structural_metadata
+Intake,rdfs:label,Intake,annotation_or_structural_metadata
+Intake,rdfs:subClassOf,TransportAsset,candidate
+Iron,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Iron,rdf:type,ChemicalProperty,controlled_vocabulary_membership_not_pilot_target
+Iron,rdfs:comment,Property of the water indicating its concentration of iron.,annotation_or_structural_metadata
+Iron,rdfs:label,Iron,annotation_or_structural_metadata
+Lagoon,rdf:type,owl:Class,candidate
+Lagoon,rdfs:comment,A lagoon is a shallow body of water separated from a larger body of water by barrier islands or reefs.,annotation_or_structural_metadata
+Lagoon,rdfs:label,Lagoon,annotation_or_structural_metadata
+Lagoon,rdfs:subClassOf,SourceAsset,candidate
+Lake,rdf:type,owl:Class,candidate
+Lake,rdfs:comment,"A lake is an area filled with water, localized in a basin, surrounded by land, apart from any river or other outlet that serves to feed or drain the lake.",annotation_or_structural_metadata
+Lake,rdfs:label,Lake,annotation_or_structural_metadata
+Lake,rdfs:subClassOf,SourceAsset,candidate
+Lead,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Lead,rdf:type,ChemicalProperty,controlled_vocabulary_membership_not_pilot_target
+Lead,rdfs:comment,Property of the water indicating its concentration of lead.,annotation_or_structural_metadata
+Lead,rdfs:label,Lead,annotation_or_structural_metadata
+Main,rdf:type,owl:Class,candidate
+Main,rdfs:comment,A main is a passage of water to flow through.,annotation_or_structural_metadata
+Main,rdfs:label,Main,annotation_or_structural_metadata
+Main,rdfs:subClassOf,TransportAsset,candidate
+Manganese,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Manganese,rdf:type,ChemicalProperty,controlled_vocabulary_membership_not_pilot_target
+Manganese,rdfs:comment,Property of the water indicating its concentration of manganese.,annotation_or_structural_metadata
+Manganese,rdfs:label,Manganese,annotation_or_structural_metadata
+Manhole,rdf:type,owl:Class,candidate
+Manhole,rdfs:comment,A maintenance hole is an enclosure that facilitates human access to and working space for equipment.,annotation_or_structural_metadata
+Manhole,rdfs:label,Maintenance hole,annotation_or_structural_metadata
+Manhole,rdfs:label,Manhole,annotation_or_structural_metadata
+Manhole,rdfs:subClassOf,TransportAsset,candidate
+Mercury,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Mercury,rdf:type,ChemicalProperty,controlled_vocabulary_membership_not_pilot_target
+Mercury,rdfs:comment,Property of the water indicating its concentration of mercury.,annotation_or_structural_metadata
+Mercury,rdfs:label,Mercury,annotation_or_structural_metadata
+MeterOnTime,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+MeterOnTime,rdf:type,WaterMeterProperty,controlled_vocabulary_membership_not_pilot_target
+MeterOnTime,rdfs:comment,The duration of the meter power up.,annotation_or_structural_metadata
+MeterOnTime,rdfs:label,Meter on time,annotation_or_structural_metadata
+MeterOperatingTime,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+MeterOperatingTime,rdf:type,WaterMeterProperty,controlled_vocabulary_membership_not_pilot_target
+MeterOperatingTime,rdfs:comment,The time for which the meter has been operating.,annotation_or_structural_metadata
+MeterOperatingTime,rdfs:label,Meter operating time,annotation_or_structural_metadata
+MicrobialProperty,rdf:type,owl:Class,candidate
+MicrobialProperty,rdfs:comment,A microbial property is a property of water that is related to microbes.,annotation_or_structural_metadata
+MicrobialProperty,rdfs:label,Microbial property,annotation_or_structural_metadata
+MicrobialProperty,rdfs:subClassOf,WaterProperty,candidate
+MonitoringInfrastructure,rdf:type,owl:Class,candidate
+MonitoringInfrastructure,rdfs:comment,A monitoring infrastructure is an infrastructure to monitor water.,annotation_or_structural_metadata
+MonitoringInfrastructure,rdfs:label,Monitoring infrastructure,annotation_or_structural_metadata
+MonitoringInfrastructure,rdfs:subClassOf,WaterInfrastructure,candidate
+Nickel,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Nickel,rdf:type,ChemicalProperty,controlled_vocabulary_membership_not_pilot_target
+Nickel,rdfs:comment,Property of the water indicating its concentration of nickel.,annotation_or_structural_metadata
+Nickel,rdfs:label,Nickel,annotation_or_structural_metadata
+Nitrate,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Nitrate,rdf:type,ChemicalProperty,controlled_vocabulary_membership_not_pilot_target
+Nitrate,rdfs:comment,Property of the water indicating its concentration of nitrate.,annotation_or_structural_metadata
+Nitrate,rdfs:label,Nitrate,annotation_or_structural_metadata
+Nitrite,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Nitrite,rdf:type,ChemicalProperty,controlled_vocabulary_membership_not_pilot_target
+Nitrite,rdfs:comment,Property of the water indicating its concentration of nitrite.,annotation_or_structural_metadata
+Nitrite,rdfs:label,Nitrite,annotation_or_structural_metadata
+Ocean,rdf:type,owl:Class,candidate
+Ocean,rdfs:comment,An ocean is a large body of salt water.,annotation_or_structural_metadata
+Ocean,rdfs:label,Ocean,annotation_or_structural_metadata
+Ocean,rdfs:subClassOf,SinkAsset,candidate
+Odour,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Odour,rdf:type,AcceptabilityProperty,controlled_vocabulary_membership_not_pilot_target
+Odour,rdfs:comment,Property of the water indicating its odour.,annotation_or_structural_metadata
+Odour,rdfs:label,Odour,annotation_or_structural_metadata
+Oxidisability,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Oxidisability,rdf:type,AcceptabilityProperty,controlled_vocabulary_membership_not_pilot_target
+Oxidisability,rdfs:comment,Property of the water indicating its oxidisability.,annotation_or_structural_metadata
+Oxidisability,rdfs:label,Oxidisability,annotation_or_structural_metadata
+Oxygen,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Oxygen,rdf:type,ChemicalProperty,controlled_vocabulary_membership_not_pilot_target
+Oxygen,rdfs:comment,Property of the water indicating its oxygen saturation.,annotation_or_structural_metadata
+Oxygen,rdfs:label,Dissolved oxygen,annotation_or_structural_metadata
+Oxygen,rdfs:label,Oxygen,annotation_or_structural_metadata
+Oxygen,rdfs:label,Oxygen saturation,annotation_or_structural_metadata
+Pipe,rdf:type,owl:Class,candidate
+Pipe,rdfs:comment,"A pipe is a passage of water flowing in a closed conduit (i.e., not subject to atmospheric pressure).",annotation_or_structural_metadata
+Pipe,rdfs:label,Pipe,annotation_or_structural_metadata
+Pipe,rdfs:subClassOf,Main,candidate
+Pit,rdf:type,owl:Class,candidate
+Pit,rdfs:comment,"A pit is a well or hole sunk in the ground to procure, store or drain water.",annotation_or_structural_metadata
+Pit,rdfs:label,Pit,annotation_or_structural_metadata
+Pit,rdfs:subClassOf,TransportAsset,candidate
+PolycyclicAromaticHydrocarbons,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+PolycyclicAromaticHydrocarbons,rdf:type,ChemicalProperty,controlled_vocabulary_membership_not_pilot_target
+PolycyclicAromaticHydrocarbons,rdfs:comment,Property of the water indicating its concentration of polycyclic aromatic hydrocarbons.,annotation_or_structural_metadata
+PolycyclicAromaticHydrocarbons,rdfs:label,Polycyclic aromatic hydrocarbons,annotation_or_structural_metadata
+Precipitation,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Precipitation,rdf:type,EnvironmentalProperty,controlled_vocabulary_membership_not_pilot_target
+Precipitation,rdfs:comment,Property of the environment indicating the precipitation.,annotation_or_structural_metadata
+Precipitation,rdfs:label,Precipitation,annotation_or_structural_metadata
+PseudomonasAeruginosa,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+PseudomonasAeruginosa,rdf:type,BacterialProperty,controlled_vocabulary_membership_not_pilot_target
+PseudomonasAeruginosa,rdfs:comment,Property of the water indicating its concentration of pseudomonas aeruginosa.,annotation_or_structural_metadata
+PseudomonasAeruginosa,rdfs:label,Pseudomonas aeruginosa,annotation_or_structural_metadata
+Pump,rdf:type,owl:Class,candidate
+Pump,rdfs:comment,A pump is a device for moving water by mechanical action.,annotation_or_structural_metadata
+Pump,rdfs:label,Pump,annotation_or_structural_metadata
+Pump,rdfs:subClassOf,saref:Actuator,candidate
+Pump,rdfs:subClassOf,WaterDevice,candidate
+RawWater,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+RawWater,rdf:type,WaterKind,controlled_vocabulary_membership_not_pilot_target
+RawWater,rdfs:comment,"Raw water is water found in the environment that has not been treated and does not have any of its minerals, ions, particles, bacteria, or parasites removed.",annotation_or_structural_metadata
+RawWater,rdfs:label,Raw water,annotation_or_structural_metadata
+Recreation,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Recreation,rdf:type,WaterUse,controlled_vocabulary_membership_not_pilot_target
+Recreation,rdfs:comment,Use of water for recreational purposes.,annotation_or_structural_metadata
+Recreation,rdfs:label,Recreation,annotation_or_structural_metadata
+Reservoir,rdf:type,owl:Class,candidate
+Reservoir,rdfs:comment,"A reservoir is an enlarged natural or artificial lake, pond or impoundment created using a dam or lock to store water.",annotation_or_structural_metadata
+Reservoir,rdfs:label,Reservoir,annotation_or_structural_metadata
+Reservoir,rdfs:subClassOf,StorageAsset,candidate
+River,rdf:type,owl:Class,candidate
+River,rdfs:comment,"A river is a natural flowing watercourse, usually freshwater, flowing towards an ocean, sea, lake or another river.",annotation_or_structural_metadata
+River,rdfs:label,River,annotation_or_structural_metadata
+River,rdfs:subClassOf,SinkAsset,candidate
+Sea,rdf:type,owl:Class,candidate
+Sea,rdfs:comment,A sea is a body of salt water partly or fully enclosed by land.,annotation_or_structural_metadata
+Sea,rdfs:label,Sea,annotation_or_structural_metadata
+Sea,rdfs:subClassOf,SinkAsset,candidate
+Selenium,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Selenium,rdf:type,ChemicalProperty,controlled_vocabulary_membership_not_pilot_target
+Selenium,rdfs:comment,Property of the water indicating its concentration of selenium.,annotation_or_structural_metadata
+Selenium,rdfs:label,Selenium,annotation_or_structural_metadata
+SinkAsset,rdf:type,owl:Class,candidate
+SinkAsset,rdfs:comment,A sink asset is a water asset where water sinks.,annotation_or_structural_metadata
+SinkAsset,rdfs:label,Sink asset,annotation_or_structural_metadata
+SinkAsset,rdfs:subClassOf,WaterAsset,candidate
+Sodium,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Sodium,rdf:type,ChemicalProperty,controlled_vocabulary_membership_not_pilot_target
+Sodium,rdfs:comment,Property of the water indicating its concentration of sodium.,annotation_or_structural_metadata
+Sodium,rdfs:label,Sodium,annotation_or_structural_metadata
+SourceAsset,rdf:type,owl:Class,candidate
+SourceAsset,rdfs:comment,A source asset is a water asset that is a natural source of water.,annotation_or_structural_metadata
+SourceAsset,rdfs:label,Source asset,annotation_or_structural_metadata
+SourceAsset,rdfs:subClassOf,WaterAsset,candidate
+StorageAsset,rdf:type,owl:Class,candidate
+StorageAsset,rdfs:comment,A storage asset is a water asset used to store water.,annotation_or_structural_metadata
+StorageAsset,rdfs:label,Storage asset,annotation_or_structural_metadata
+StorageAsset,rdfs:subClassOf,WaterAsset,candidate
+StorageInfrastructure,rdf:type,owl:Class,candidate
+StorageInfrastructure,rdfs:comment,"An storage infrastructure is an infrastructure to storage both potable water for consumption, and non potable water for use in agriculture.",annotation_or_structural_metadata
+StorageInfrastructure,rdfs:label,Storage infrastructure,annotation_or_structural_metadata
+StorageInfrastructure,rdfs:subClassOf,WaterInfrastructure,candidate
+Stormwater,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Stormwater,rdf:type,WaterKind,controlled_vocabulary_membership_not_pilot_target
+Stormwater,rdfs:comment,Stormwater is water that originates during precipitation events and snow/ice melt.,annotation_or_structural_metadata
+Stormwater,rdfs:label,Storm water,annotation_or_structural_metadata
+Sulphate,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Sulphate,rdf:type,ChemicalProperty,controlled_vocabulary_membership_not_pilot_target
+Sulphate,rdfs:comment,Property of the water indicating its concentration of sulphate.,annotation_or_structural_metadata
+Sulphate,rdfs:label,Sulphate,annotation_or_structural_metadata
+Tank,rdf:type,owl:Class,candidate
+Tank,rdfs:comment,A tank is a container for storing water.,annotation_or_structural_metadata
+Tank,rdfs:label,Tank,annotation_or_structural_metadata
+Tank,rdfs:subClassOf,StorageAsset,candidate
+Tariff,rdf:type,owl:Class,candidate
+Tariff,rdfs:comment,"A tariff is a schedule of rates or charges of a business or a public utility. Tariffs can be based on time, thresholds or consumption; however, combined tariffs may also exist that mix more than one of these types.",annotation_or_structural_metadata
+Tariff,rdfs:label,Tariff,annotation_or_structural_metadata
+Taste,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Taste,rdf:type,AcceptabilityProperty,controlled_vocabulary_membership_not_pilot_target
+Taste,rdfs:comment,Property of the water indicating its taste.,annotation_or_structural_metadata
+Taste,rdfs:label,Taste,annotation_or_structural_metadata
+Temperature,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Temperature,rdf:type,AcceptabilityProperty,controlled_vocabulary_membership_not_pilot_target
+Temperature,rdfs:comment,Property of the water indicating its temperature.,annotation_or_structural_metadata
+Temperature,rdfs:label,Temperature,annotation_or_structural_metadata
+Tetrachloroethene,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Tetrachloroethene,rdf:type,ChemicalProperty,controlled_vocabulary_membership_not_pilot_target
+Tetrachloroethene,rdfs:comment,Property of the water indicating its concentration of tetrachloroethene.,annotation_or_structural_metadata
+Tetrachloroethene,rdfs:label,Tetrachloroethene,annotation_or_structural_metadata
+ThresholdBasedTariff,rdf:type,owl:Class,candidate
+ThresholdBasedTariff,rdfs:comment,A threshold-based tariff is a tariff that is based on a threshold.,annotation_or_structural_metadata
+ThresholdBasedTariff,rdfs:label,Threshold-based tariff,annotation_or_structural_metadata
+ThresholdBasedTariff,rdfs:subClassOf,Tariff,candidate
+TimeBasedTariff,rdf:type,owl:Class,candidate
+TimeBasedTariff,rdfs:comment,A time-based tariff is a tariff that is based on time.,annotation_or_structural_metadata
+TimeBasedTariff,rdfs:label,Time-based tariff,annotation_or_structural_metadata
+TimeBasedTariff,rdfs:subClassOf,Tariff,candidate
+TotalDissolvedSolids,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+TotalDissolvedSolids,rdf:type,AcceptabilityProperty,controlled_vocabulary_membership_not_pilot_target
+TotalDissolvedSolids,rdfs:comment,Property of the water indicating the dissolved combined content of all inorganic and organic substances present in a sample of water.,annotation_or_structural_metadata
+TotalDissolvedSolids,rdfs:label,Total dissolved solids,annotation_or_structural_metadata
+TotalIndicativeDose,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+TotalIndicativeDose,rdf:type,AcceptabilityProperty,controlled_vocabulary_membership_not_pilot_target
+TotalIndicativeDose,rdfs:comment,Property of the water indicating its total indicative dose.,annotation_or_structural_metadata
+TotalIndicativeDose,rdfs:label,Total indicative dose,annotation_or_structural_metadata
+TotalOrganicCarbon,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+TotalOrganicCarbon,rdf:type,ChemicalProperty,controlled_vocabulary_membership_not_pilot_target
+TotalOrganicCarbon,rdfs:comment,Property of the water indicating its concentration of total organic carbon.,annotation_or_structural_metadata
+TotalOrganicCarbon,rdfs:label,TOC,annotation_or_structural_metadata
+TotalOrganicCarbon,rdfs:label,Total organic carbon,annotation_or_structural_metadata
+TotalSuspendedSolids,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+TotalSuspendedSolids,rdf:type,AcceptabilityProperty,controlled_vocabulary_membership_not_pilot_target
+TotalSuspendedSolids,rdfs:comment,"Property of the water indicating the dry-weight of suspended particles, that are not dissolved, in a sample of water.",annotation_or_structural_metadata
+TotalSuspendedSolids,rdfs:label,Total suspended solids,annotation_or_structural_metadata
+TransportAsset,rdf:type,owl:Class,candidate
+TransportAsset,rdfs:comment,A transport asset is a water asset used to enable and support the transport and distribution of water.,annotation_or_structural_metadata
+TransportAsset,rdfs:label,Transport asset,annotation_or_structural_metadata
+TransportAsset,rdfs:subClassOf,WaterAsset,candidate
+TreatmentPlant,rdf:type,owl:Class,candidate
+TreatmentPlant,rdfs:comment,A treatment plant is an infrastructure to improve the quality of water to make it more acceptable for a specific end-use.,annotation_or_structural_metadata
+TreatmentPlant,rdfs:label,Treatment plant,annotation_or_structural_metadata
+TreatmentPlant,rdfs:subClassOf,WaterInfrastructure,candidate
+Trichloroethene,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Trichloroethene,rdf:type,ChemicalProperty,controlled_vocabulary_membership_not_pilot_target
+Trichloroethene,rdfs:comment,Property of the water indicating its concentration of trichloroethene.,annotation_or_structural_metadata
+Trichloroethene,rdfs:label,Trichloroethene,annotation_or_structural_metadata
+Trihalomethanes,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Trihalomethanes,rdf:type,ChemicalProperty,controlled_vocabulary_membership_not_pilot_target
+Trihalomethanes,rdfs:comment,Property of the water indicating its concentration of trihalomethanes.,annotation_or_structural_metadata
+Trihalomethanes,rdfs:label,Trihalomethanes,annotation_or_structural_metadata
+Tritium,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Tritium,rdf:type,ChemicalProperty,controlled_vocabulary_membership_not_pilot_target
+Tritium,rdfs:comment,Property of the water indicating its concentration of tritium.,annotation_or_structural_metadata
+Tritium,rdfs:label,Tritium,annotation_or_structural_metadata
+Turbidity,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Turbidity,rdf:type,AcceptabilityProperty,controlled_vocabulary_membership_not_pilot_target
+Turbidity,rdfs:comment,Property of the water indicating its turbidity.,annotation_or_structural_metadata
+Turbidity,rdfs:label,Turbidity,annotation_or_structural_metadata
+Valve,rdf:type,owl:Class,candidate
+Valve,rdfs:comment,"A valve is a device designed to control water flow, pressure or volume.",annotation_or_structural_metadata
+Valve,rdfs:label,Valve,annotation_or_structural_metadata
+Valve,rdfs:subClassOf,saref:Actuator,candidate
+Valve,rdfs:subClassOf,WaterDevice,candidate
+Vent,rdf:type,owl:Class,candidate
+Vent,rdfs:comment,A vent is the part of a system that allows air to enter a plumbing system to maintain proper air pressure and sewer gases to escape to the outside.,annotation_or_structural_metadata
+Vent,rdfs:label,Vent,annotation_or_structural_metadata
+Vent,rdfs:subClassOf,TransportAsset,candidate
+VinylChloride,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+VinylChloride,rdf:type,ChemicalProperty,controlled_vocabulary_membership_not_pilot_target
+VinylChloride,rdfs:comment,Property of the water indicating its concentration of vinyl chloride.,annotation_or_structural_metadata
+VinylChloride,rdfs:label,Vinyl chloride,annotation_or_structural_metadata
+Wastewater,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+Wastewater,rdf:type,WaterKind,controlled_vocabulary_membership_not_pilot_target
+Wastewater,rdfs:comment,"Wastewater is water that has been used in the home, in a business, or as part of an industrial process.",annotation_or_structural_metadata
+Wastewater,rdfs:label,Waste water,annotation_or_structural_metadata
+Water,rdf:type,owl:Class,candidate
+Water,rdfs:comment,This class is used to define a particular quantity or body of water.,annotation_or_structural_metadata
+Water,rdfs:label,Water,annotation_or_structural_metadata
+Water,rdfs:subClassOf,_:cb23d562ca957611f47bf72703c58f4dd25e8b6fef198c2594f94450cc1303b4f6e,restriction_source
+Water,rdfs:subClassOf,saref:FeatureOfInterest,candidate
+WaterAsset,rdf:type,owl:Class,candidate
+WaterAsset,rdfs:comment,"A water asset is a physical entity used in the process of transporting, treating, storing and distributing water.",annotation_or_structural_metadata
+WaterAsset,rdfs:label,Water asset,annotation_or_structural_metadata
+WaterAsset,rdfs:subClassOf,geo:Feature,candidate
+WaterAsset,rdfs:subClassOf,saref:FeatureOfInterest,candidate
+WaterAsset,rdfs:subClassOf,s4syst:System,candidate
+WaterDevice,rdf:type,owl:Class,candidate
+WaterDevice,rdfs:comment,A water device is a device that is also a water asset.,annotation_or_structural_metadata
+WaterDevice,rdfs:label,Water device,annotation_or_structural_metadata
+WaterDevice,rdfs:subClassOf,saref:Device,candidate
+WaterDevice,rdfs:subClassOf,WaterAsset,candidate
+WaterFlowProperty,rdf:type,owl:Class,candidate
+WaterFlowProperty,rdfs:comment,Class to group those properties related to water flow.,annotation_or_structural_metadata
+WaterFlowProperty,rdfs:label,Water flow property,annotation_or_structural_metadata
+WaterFlowProperty,rdfs:subClassOf,saref:Property,candidate
+WaterInfrastructure,rdf:type,owl:Class,candidate
+WaterInfrastructure,rdfs:comment,"A water infrastructure is the set of facilities, services, and installations needed for water management.",annotation_or_structural_metadata
+WaterInfrastructure,rdfs:label,Water infrastructure,annotation_or_structural_metadata
+WaterInfrastructure,rdfs:subClassOf,_:cb13da9c338868ca6731f67c13a1b7e8bc0b70ca34ddf6061303f7fd3e4add8b90f,restriction_source
+WaterInfrastructure,rdfs:subClassOf,_:cb17fae46ba8c12b89097f0075998ae1e8e4d8429c676a7be3aaf54fe7fcf1348cf,restriction_source
+WaterInfrastructure,rdfs:subClassOf,geo:Feature,candidate
+WaterInfrastructure,rdfs:subClassOf,saref:FeatureOfInterest,candidate
+WaterInfrastructure,rdfs:subClassOf,s4syst:System,candidate
+WaterKind,rdf:type,owl:Class,candidate
+WaterKind,rdfs:comment,This class is used to define kinds of water features.,annotation_or_structural_metadata
+WaterKind,rdfs:label,Water kind,annotation_or_structural_metadata
+WaterKind,rdfs:subClassOf,saref:FeatureKind,candidate
+WaterMeter,rdf:type,owl:Class,candidate
+WaterMeter,rdfs:comment,"A water meter is an instrument intended to measure continuously, memorize, and display the volume of water passing through the meter.",annotation_or_structural_metadata
+WaterMeter,rdfs:label,Water meter,annotation_or_structural_metadata
+WaterMeter,rdfs:subClassOf,_:cb22403d07fbd33567ddb81edf5c622569530acf870b22745104011d031d666e8b0,restriction_source
+WaterMeter,rdfs:subClassOf,_:cb2299fb813f68145adf288c67d06995667a8afc4d226f84d3fa1283ba03e17fdfa,restriction_source
+WaterMeter,rdfs:subClassOf,_:cb2432c94427007599fbb3f82adea2c218f4733d5b35e05bc9cd9846009f9a91c0e,restriction_source
+WaterMeter,rdfs:subClassOf,_:cb260602ed966bb666709d4dab76cc853cf94474dd3b28b9c453bad17c3e00e7acc,restriction_source
+WaterMeter,rdfs:subClassOf,_:cb27a13a7e399699fa8add244f490f8933081d5f317e4a6643b36889f28c3f5123c,restriction_source
+WaterMeter,rdfs:subClassOf,saref:Meter,candidate
+WaterMeter,rdfs:subClassOf,WaterDevice,candidate
+WaterMeterProperty,rdf:type,owl:Class,candidate
+WaterMeterProperty,rdfs:comment,Class to group those properties related to water meters.,annotation_or_structural_metadata
+WaterMeterProperty,rdfs:label,Water meter property,annotation_or_structural_metadata
+WaterMeterProperty,rdfs:subClassOf,saref:Property,candidate
+WaterProperty,rdf:type,owl:Class,candidate
+WaterProperty,rdfs:comment,Class to group those properties related to the water.,annotation_or_structural_metadata
+WaterProperty,rdfs:label,Water property,annotation_or_structural_metadata
+WaterProperty,rdfs:subClassOf,saref:Property,candidate
+WaterUse,rdf:type,owl:Class,candidate
+WaterUse,rdfs:comment,This class is used to define the different uses of water.,annotation_or_structural_metadata
+WaterUse,rdfs:label,Water use,annotation_or_structural_metadata
+appliesTo,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+appliesTo,rdfs:comment,The water meter to which a tariff applies to.,annotation_or_structural_metadata
+appliesTo,rdfs:domain,Tariff,candidate
+appliesTo,rdfs:label,applies to,annotation_or_structural_metadata
+appliesTo,rdfs:range,WaterMeter,candidate
+forAbsoluteTimeAtDay,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+forAbsoluteTimeAtDay,rdfs:comment,"The time interval in each day for which a tariff is applied (e.g., 8:00 to 10:00).",annotation_or_structural_metadata
+forAbsoluteTimeAtDay,rdfs:domain,TimeBasedTariff,candidate
+forAbsoluteTimeAtDay,rdfs:label,for absolute time at day,annotation_or_structural_metadata
+forAbsoluteTimeAtDay,rdfs:range,time:Interval,candidate
+forDayInMonth,rdf:type,owl:DatatypeProperty,annotation_or_structural_metadata
+forDayInMonth,rdfs:comment,"The day of the month for which a tariff is applied (e.g., each 15).",annotation_or_structural_metadata
+forDayInMonth,rdfs:domain,TimeBasedTariff,candidate
+forDayInMonth,rdfs:label,for day in month,annotation_or_structural_metadata
+forDayInMonth,rdfs:range,xsd:gDay,candidate
+forFinancialConsumption,rdf:type,owl:DatatypeProperty,annotation_or_structural_metadata
+forFinancialConsumption,rdfs:comment,"The financial consumption related to a tariff (e.g., prepaid tariffs).",annotation_or_structural_metadata
+forFinancialConsumption,rdfs:domain,ConsumptionBasedTariff,candidate
+forFinancialConsumption,rdfs:label,for financial consumption,annotation_or_structural_metadata
+forVolumeConsumption,rdf:type,owl:DatatypeProperty,annotation_or_structural_metadata
+forVolumeConsumption,rdfs:comment,"The volume consumption related to a tariff (e.g., after consumption of 900 litres).",annotation_or_structural_metadata
+forVolumeConsumption,rdfs:domain,ConsumptionBasedTariff,candidate
+forVolumeConsumption,rdfs:label,for volume consumption,annotation_or_structural_metadata
+forVolumeFlow,rdf:type,owl:DatatypeProperty,annotation_or_structural_metadata
+forVolumeFlow,rdfs:comment,The volume flow related to a tariff.,annotation_or_structural_metadata
+forVolumeFlow,rdfs:domain,ThresholdBasedTariff,candidate
+forVolumeFlow,rdfs:label,for volume flow,annotation_or_structural_metadata
+forWeekDay,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+forWeekDay,rdfs:comment,"The day of the week for which a tariff is applied (e.g., each Saturday and Sunday).",annotation_or_structural_metadata
+forWeekDay,rdfs:domain,TimeBasedTariff,candidate
+forWeekDay,rdfs:label,for week day,annotation_or_structural_metadata
+forWeekDay,rdfs:range,time:DayOfWeek,candidate
+hasBillingDate,rdf:type,owl:DatatypeProperty,annotation_or_structural_metadata
+hasBillingDate,rdfs:comment,The billing date of a tariff.,annotation_or_structural_metadata
+hasBillingDate,rdfs:domain,Tariff,candidate
+hasBillingDate,rdfs:label,has billing date,annotation_or_structural_metadata
+hasBillingDate,rdfs:range,xsd:dateTime,candidate
+hasBillingPeriod,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+hasBillingPeriod,rdfs:comment,The billing period of a tariff.,annotation_or_structural_metadata
+hasBillingPeriod,rdfs:domain,Tariff,candidate
+hasBillingPeriod,rdfs:label,has billing period,annotation_or_structural_metadata
+hasBillingPeriod,rdfs:range,time:TemporalDuration,candidate
+hasDuration,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+hasDuration,rdfs:comment,The duration of a tariff.,annotation_or_structural_metadata
+hasDuration,rdfs:domain,Tariff,candidate
+hasDuration,rdfs:label,has duration,annotation_or_structural_metadata
+hasDuration,rdfs:range,time:TemporalDuration,candidate
+hasFabricationNumber,rdf:type,owl:DatatypeProperty,annotation_or_structural_metadata
+hasFabricationNumber,rdfs:comment,The fabrication number of a device.,annotation_or_structural_metadata
+hasFabricationNumber,rdfs:label,has fabrication number,annotation_or_structural_metadata
+hasFabricationNumber,rdfs:range,rdfs:Literal,candidate
+hasFabricationNumber,rdfs:subPropertyOf,saref:hasIdentifier,property_taxonomy_not_pilot_target
+hasFirmwareVersion,rdf:type,owl:DatatypeProperty,annotation_or_structural_metadata
+hasFirmwareVersion,rdfs:comment,The firmware version of a device.,annotation_or_structural_metadata
+hasFirmwareVersion,rdfs:label,has firmware version,annotation_or_structural_metadata
+hasFirmwareVersion,rdfs:range,rdfs:Literal,candidate
+hasFirmwareVersion,rdfs:subPropertyOf,saref:hasVersion,property_taxonomy_not_pilot_target
+hasHardwareVersion,rdf:type,owl:DatatypeProperty,annotation_or_structural_metadata
+hasHardwareVersion,rdfs:comment,The hardware version of a device.,annotation_or_structural_metadata
+hasHardwareVersion,rdfs:label,has hardware version,annotation_or_structural_metadata
+hasHardwareVersion,rdfs:range,rdfs:Literal,candidate
+hasHardwareVersion,rdfs:subPropertyOf,saref:hasVersion,property_taxonomy_not_pilot_target
+hasPeriod,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+hasPeriod,rdfs:comment,The period of a tariff.,annotation_or_structural_metadata
+hasPeriod,rdfs:domain,Tariff,candidate
+hasPeriod,rdfs:label,has period,annotation_or_structural_metadata
+hasPeriod,rdfs:range,time:TemporalDuration,candidate
+hasStartTimestamp,rdf:type,owl:DatatypeProperty,annotation_or_structural_metadata
+hasStartTimestamp,rdfs:comment,The start date and time of a tariff.,annotation_or_structural_metadata
+hasStartTimestamp,rdfs:domain,Tariff,candidate
+hasStartTimestamp,rdfs:label,has start timestamp,annotation_or_structural_metadata
+hasStartTimestamp,rdfs:range,xsd:dateTime,candidate
+isDesignedFor,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+isDesignedFor,rdfs:comment,The type of water for which an infrastructure is designed for.,annotation_or_structural_metadata
+isDesignedFor,rdfs:label,is designed for,annotation_or_structural_metadata
+isIntendedFor,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+isIntendedFor,rdfs:comment,The intended use of the infrastructure.,annotation_or_structural_metadata
+isIntendedFor,rdfs:label,is intended for,annotation_or_structural_metadata
+operatesAtRadioFrequency,rdf:type,owl:DatatypeProperty,annotation_or_structural_metadata
+operatesAtRadioFrequency,rdfs:comment,The radio frequency at which a device operates.,annotation_or_structural_metadata
+operatesAtRadioFrequency,rdfs:label,operates at radio frequency,annotation_or_structural_metadata
+requiresPower,rdf:type,owl:DatatypeProperty,annotation_or_structural_metadata
+requiresPower,rdfs:comment,The power required by a device.,annotation_or_structural_metadata
+requiresPower,rdfs:label,requires power,annotation_or_structural_metadata
+https://www.upm.es/,http://schema.org/name,Universidad Politécnica de Madrid,external_subject
+https://www.upm.es/,rdf:type,http://schema.org/Organization,external_subject

@@ -1,0 +1,52 @@
+{
+  "input_sha256": {
+    "saref4watr.ttl": "964044e750d829e118c9e9f25e19c4e6d152b89df912c3d4260db470ff1ec514",
+    "SAREF4WATR_ an extension of SAREF for the water domain.html": "20490585c623b5af24fa06051f53dd18c4212107a033a03131ac558970d094c9"
+  },
+  "rdf_statements": 706,
+  "native_classes": 49,
+  "native_properties": 19,
+  "deprecated_entities": 0,
+  "owl_restrictions": 8,
+  "restriction_projection_status": {
+    "conceptual_projection": 5,
+    "typed_possible_relation_not_existence": 3
+  },
+  "raw_disposition": {
+    "blank_node_restriction_or_structure": 24,
+    "external_subject": 77,
+    "annotation_or_structural_metadata": 390,
+    "controlled_vocabulary_membership_not_pilot_target": 76,
+    "candidate": 128,
+    "restriction_source": 8,
+    "property_taxonomy_not_pilot_target": 3
+  },
+  "projection_or_curated_exclusions": {
+    "missing_or_multiple_explicit_domain_range": 10
+  },
+  "full_pool": 226,
+  "full_pool_types": {
+    "subclass": 55,
+    "type": 49,
+    "domain_relation": 98,
+    "domain_range": 24
+  },
+  "pilot_count": 128,
+  "pilot_types": {
+    "domain_relation": 94,
+    "subclass": 12,
+    "type": 10,
+    "domain_range": 12
+  },
+  "held_out_count": 98,
+  "missing_context": 0,
+  "excluded_for_missing_context": 0,
+  "chunks": 17,
+  "words": 2792,
+  "narrative_words": 1997,
+  "definition_words": 795,
+  "retriever": "lsa",
+  "curated_prose_mappings": 84,
+  "curated_anchor_matches": 84,
+  "unique_pilot_contexts": 84
+}

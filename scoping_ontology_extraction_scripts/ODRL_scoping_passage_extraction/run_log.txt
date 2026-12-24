@@ -1,0 +1,46 @@
+{
+  "input_sha256": {
+    "ODRL22.ttl": "7895765e80d86d1d0349d945a28b8a2479f03169572345080a5b3e561ef31457",
+    "ODRL Information Model 2.2.html": "d7b24ccdccdc4a292519295b08721a369cbe8f52edec76198bea3dc0ec6aec2c",
+    "ODRL Vocabulary & Expression 2.2.html": "048ad1615d98816914857890e533dddb248395e5c4b81748089300a43a66d674"
+  },
+  "rdf_statements": 2157,
+  "deprecated_entities": 41,
+  "owl_restrictions": 0,
+  "raw_disposition": {
+    "external_or_blank_subject": 468,
+    "deprecated_term": 356,
+    "annotation_or_structural_metadata": 1081,
+    "candidate": 138,
+    "external_or_complex_superclass": 2,
+    "controlled_vocabulary_membership_not_class_declaration": 90,
+    "property_taxonomy_not_pilot_target": 22
+  },
+  "projection_or_curated_exclusions": {
+    "missing_or_multiple_explicit_domain_range": 16,
+    "abstract_property_not_projected": 4
+  },
+  "full_pool": 214,
+  "full_pool_types": {
+    "domain_relation": 76,
+    "type": 23,
+    "subclass": 12,
+    "action_relation": 40,
+    "domain_range": 63
+  },
+  "pilot_count": 115,
+  "pilot_types": {
+    "domain_relation": 69,
+    "type": 10,
+    "subclass": 12,
+    "domain_range": 12,
+    "action_relation": 12
+  },
+  "held_out_count": 99,
+  "missing_context": 0,
+  "excluded_for_missing_context": 0,
+  "chunks": 46,
+  "words": 7763,
+  "retriever": "lsa",
+  "curated_prose_mappings": 43
+}

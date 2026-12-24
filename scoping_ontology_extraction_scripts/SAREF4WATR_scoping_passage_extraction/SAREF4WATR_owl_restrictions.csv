@@ -1,0 +1,9 @@
+﻿subject,property,qualifier,filler_or_cardinality,axiom_provenance,provenance_url,projection_status
+Water,saref:hasProperty,owl:allValuesFrom,WaterProperty,Water subClassOf (saref:hasProperty owl:allValuesFrom WaterProperty),https://saref.etsi.org/saref4watr/v2.1.1/#s4watr-Water,conceptual_projection
+WaterInfrastructure,isDesignedFor,owl:someValuesFrom,WaterKind,WaterInfrastructure subClassOf (isDesignedFor owl:someValuesFrom WaterKind),https://saref.etsi.org/saref4watr/v2.1.1/#s4watr-WaterInfrastructure,conceptual_projection
+WaterInfrastructure,isIntendedFor,owl:someValuesFrom,WaterUse,WaterInfrastructure subClassOf (isIntendedFor owl:someValuesFrom WaterUse),https://saref.etsi.org/saref4watr/v2.1.1/#s4watr-WaterInfrastructure,conceptual_projection
+WaterMeter,hasHardwareVersion,owl:maxCardinality,1,WaterMeter subClassOf (hasHardwareVersion owl:maxCardinality 1),https://saref.etsi.org/saref4watr/v2.1.1/#s4watr-WaterMeter,typed_possible_relation_not_existence
+WaterMeter,saref:observes,owl:someValuesFrom,WaterFlowProperty,WaterMeter subClassOf (saref:observes owl:someValuesFrom WaterFlowProperty),https://saref.etsi.org/saref4watr/v2.1.1/#s4watr-WaterMeter,conceptual_projection
+WaterMeter,hasFabricationNumber,owl:maxCardinality,1,WaterMeter subClassOf (hasFabricationNumber owl:maxCardinality 1),https://saref.etsi.org/saref4watr/v2.1.1/#s4watr-WaterMeter,typed_possible_relation_not_existence
+WaterMeter,hasFirmwareVersion,owl:maxCardinality,1,WaterMeter subClassOf (hasFirmwareVersion owl:maxCardinality 1),https://saref.etsi.org/saref4watr/v2.1.1/#s4watr-WaterMeter,typed_possible_relation_not_existence
+WaterMeter,saref:hasProperty,owl:allValuesFrom,WaterMeterProperty,WaterMeter subClassOf (saref:hasProperty owl:allValuesFrom WaterMeterProperty),https://saref.etsi.org/saref4watr/v2.1.1/#s4watr-WaterMeter,conceptual_projection

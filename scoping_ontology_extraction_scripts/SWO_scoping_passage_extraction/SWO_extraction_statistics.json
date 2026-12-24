@@ -1,0 +1,68 @@
+{
+  "base_rdf_statements": 17820,
+  "chunks": 33,
+  "curated_anchor_matches": 44,
+  "curated_prose_mappings": 44,
+  "deprecated_or_obsolete_entities": 737,
+  "excluded_for_missing_context": 0,
+  "full_pool": 5080,
+  "full_pool_types": {
+    "domain_range": 38,
+    "domain_relation": 2871,
+    "subclass": 1089,
+    "type": 1082
+  },
+  "graph_restriction_nodes": 3414,
+  "held_out_count": 4950,
+  "input_sha256": {
+    "LicenceHierarchy.txt": "3ca302549ea36b232e53c90527d885266860423479e2a3121c25f186760d554c",
+    "README.txt": "e85ecc549c1aa6d6c6a1ca713d141ee5102e896a5efb332349ce2380b65052f4",
+    "The Software Ontology (SWO).html": "9fd260120a913e7996ee12546acb4a72a3e2dcb50afc76f857a05bfd8464e55d",
+    "swo-base.txt": "7a24e9fc4e4e36ed80615c2d78fd3c17999c6c1de1891746689885e030aa712a",
+    "swo-non-classified.txt": "18d53eddf04f35e6109db20d5dfe4f76f6b01436fe9204000e8da72bcd4193a2"
+  },
+  "missing_context": 0,
+  "native_active_labelled_classes": 1091,
+  "native_active_labelled_properties": 31,
+  "native_restriction_occurrences_audited": 2713,
+  "pilot_count": 130,
+  "pilot_formal_relations_selected": 52,
+  "pilot_types": {
+    "domain_range": 12,
+    "domain_relation": 96,
+    "subclass": 12,
+    "type": 10
+  },
+  "projection_or_curated_exclusions": {
+    "ambiguous_normalized_label_collision": 1,
+    "deprecated_filler": 1,
+    "deprecated_or_unlabelled_property": 1,
+    "literal_or_cardinality_review_only": 152,
+    "missing_multiple_or_complex_domain_range": 18,
+    "unsupported_qualifier_or_filler": 196
+  },
+  "raw_disposition": {
+    "annotation_or_structural_metadata": 3793,
+    "blank_node_structure": 16426,
+    "candidate": 2222,
+    "controlled_vocabulary_membership_not_pilot_target": 112,
+    "deprecated_term": 5157,
+    "external_subject": 5601,
+    "owl_expression_source": 2708,
+    "property_taxonomy_not_pilot_target": 9
+  },
+  "rdf_statements": 36028,
+  "restriction_projection_status": {
+    "ambiguous_normalized_label_collision": 1,
+    "deprecated_filler": 1,
+    "deprecated_or_unlabelled_property": 1,
+    "literal_or_cardinality_review_only": 152,
+    "projected_named_conjunct": 318,
+    "projected_named_conjunct; projected_nested_format": 296,
+    "projected_named_filler": 1748,
+    "unsupported_qualifier_or_filler": 196
+  },
+  "retriever": "lsa",
+  "unique_pilot_contexts": 84,
+  "words": 5480
+}

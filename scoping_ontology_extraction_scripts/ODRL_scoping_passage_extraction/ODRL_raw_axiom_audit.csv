@@ -1,0 +1,2158 @@
+﻿subject,predicate,object,disposition
+_:cb101fe9c769d5cec5f624975cb5d1742990431fa510b22af399f8c10e3ff93d34a,rdf:first,Party,external_or_blank_subject
+_:cb101fe9c769d5cec5f624975cb5d1742990431fa510b22af399f8c10e3ff93d34a,rdf:rest,_:cb11695bc011b2fd789f966ac408f523227dc25b487f06ed9227643b29ad831f105,external_or_blank_subject
+"unionOf(Constraint, LogicalConstraint)",rdf:type,owl:Class,external_or_blank_subject
+"unionOf(Constraint, LogicalConstraint)",owl:unionOf,_:cb1439a1d0b65c856ed67e207b5c5ea06dd3b6eaa7ff2b3cf139a8bbe053cf37a95,external_or_blank_subject
+_:cb10778b7bfb8f56998a943c3182b883196ba96b752aaf45c002ee06aa22bbef1ff,rdf:first,Rule,external_or_blank_subject
+_:cb10778b7bfb8f56998a943c3182b883196ba96b752aaf45c002ee06aa22bbef1ff,rdf:rest,_:cb101fe9c769d5cec5f624975cb5d1742990431fa510b22af399f8c10e3ff93d34a,external_or_blank_subject
+_:cb10a5ff75cb69b05d5d8f491125c38868354dcab45292c9bb6a99d3b4f25599e66,rdf:first,AssetCollection,external_or_blank_subject
+_:cb10a5ff75cb69b05d5d8f491125c38868354dcab45292c9bb6a99d3b4f25599e66,rdf:rest,_:cb1862825ed5ee8e464225bea38d0ce3e21c1b7c75219a9ff08281ba88c2dc6a31f,external_or_blank_subject
+"unionOf(AssetCollection, PartyCollection)",rdf:type,owl:Class,external_or_blank_subject
+"unionOf(AssetCollection, PartyCollection)",owl:unionOf,_:cb1a9b7f50576403d297a751bde963d644b4d602dcb949f8ebf3d2f9f2f8c52327c,external_or_blank_subject
+_:cb11439f768ba0409514cc4a20a6b665143a375a5610b3069d45208677c4ee42956,rdf:first,AssetCollection,external_or_blank_subject
+_:cb11439f768ba0409514cc4a20a6b665143a375a5610b3069d45208677c4ee42956,rdf:rest,_:cb20b23bce43dd3a3e2c33a8d478becf297f55842e1fe1b02c796b779184393e158,external_or_blank_subject
+_:cb11505a826e850c78e749b037e8eb89b424338d380b1130b442f7ecd2c16726c5d,rdf:first,Rule,external_or_blank_subject
+_:cb11505a826e850c78e749b037e8eb89b424338d380b1130b442f7ecd2c16726c5d,rdf:rest,_:cb17f10b6489794c6382c9a75d6c9581e89ef360c017e1a02b575f5d1558d9b2e3f,external_or_blank_subject
+_:cb11695bc011b2fd789f966ac408f523227dc25b487f06ed9227643b29ad831f105,rdf:first,Constraint,external_or_blank_subject
+_:cb11695bc011b2fd789f966ac408f523227dc25b487f06ed9227643b29ad831f105,rdf:rest,_:cb1eea08dfe09c2a9dce5dc0b5496d2b251539966a0d45435fdce61f4955bd4b8c1,external_or_blank_subject
+_:cb122167c876419ce0b9f8e9f5fa776b4ae988cd34df5e49cef5ed4897f4f4ee433,rdf:first,Policy,external_or_blank_subject
+_:cb122167c876419ce0b9f8e9f5fa776b4ae988cd34df5e49cef5ed4897f4f4ee433,rdf:rest,_:cb19426996ba7e66c7312ca1b5a9872d852515ae38fb0e98732d6a38d42c31c626d,external_or_blank_subject
+_:cb12516f50fe86cecaa812f8b6cf755e6bcb7262c57cdca7e0901774e5536afef1e,rdf:first,Policy,external_or_blank_subject
+_:cb12516f50fe86cecaa812f8b6cf755e6bcb7262c57cdca7e0901774e5536afef1e,rdf:rest,_:cb1673f94affff39107eafa3c9f5b0a7f54ab774b9d68056896750bd47d1bf81bf6,external_or_blank_subject
+_:cb12b529fdce644e0ac66b3bc23d69b5cffb631b00321061b0b14bae0f46c547fed,rdf:first,Policy,external_or_blank_subject
+_:cb12b529fdce644e0ac66b3bc23d69b5cffb631b00321061b0b14bae0f46c547fed,rdf:rest,rdf:nil,external_or_blank_subject
+_:cb130bda36ce2be35d8f645d6466b16ab12a3ed199f6c955640712b56b7b291a960,rdf:first,Rule,external_or_blank_subject
+_:cb130bda36ce2be35d8f645d6466b16ab12a3ed199f6c955640712b56b7b291a960,rdf:rest,_:cb21c14801239ee336a07dc7f56284bcbbd63aa85d137168e8dc999267b06bfbd34,external_or_blank_subject
+"unionOf(Policy, Rule)",rdf:type,owl:Class,external_or_blank_subject
+"unionOf(Policy, Rule)",owl:unionOf,_:cb15ab2b8d706cca19783bca52b0532f28bc38997a353d0a1d11b289c98ba1db9ac,external_or_blank_subject
+_:cb1439a1d0b65c856ed67e207b5c5ea06dd3b6eaa7ff2b3cf139a8bbe053cf37a95,rdf:first,Constraint,external_or_blank_subject
+_:cb1439a1d0b65c856ed67e207b5c5ea06dd3b6eaa7ff2b3cf139a8bbe053cf37a95,rdf:rest,_:cb20a44842f5668ccf5b0951e1575c561e1c6cce54e30a1ea0ffb441d76113187b4,external_or_blank_subject
+_:cb14db8e81b36313cd89066070b0ab5d21457b68d880b6f1d28d992fdff4b53fe82,rdf:first,Rule,external_or_blank_subject
+_:cb14db8e81b36313cd89066070b0ab5d21457b68d880b6f1d28d992fdff4b53fe82,rdf:rest,_:cb12b529fdce644e0ac66b3bc23d69b5cffb631b00321061b0b14bae0f46c547fed,external_or_blank_subject
+"unionOf(Asset, Party)",rdf:type,owl:Class,external_or_blank_subject
+"unionOf(Asset, Party)",owl:unionOf,_:cb2183763d5e039183c5c0f668e24e862a714dd016b8d4f769bc4d0205171cff801,external_or_blank_subject
+_:cb159424aa7acbba865ca323bae74449074ebd0902750d2a44d9f4dc9e51e4539bc,rdf:first,PartyCollection,external_or_blank_subject
+_:cb159424aa7acbba865ca323bae74449074ebd0902750d2a44d9f4dc9e51e4539bc,rdf:rest,rdf:nil,external_or_blank_subject
+_:cb15ab2b8d706cca19783bca52b0532f28bc38997a353d0a1d11b289c98ba1db9ac,rdf:first,Rule,external_or_blank_subject
+_:cb15ab2b8d706cca19783bca52b0532f28bc38997a353d0a1d11b289c98ba1db9ac,rdf:rest,_:cb173559be66fbcfb2a8a12d60af65957f2a9af876c89ebc4cb035e0ac04037869f,external_or_blank_subject
+"unionOf(Asset, Constraint, LogicalConstraint, Party, Policy, Rule)",rdf:type,owl:Class,external_or_blank_subject
+"unionOf(Asset, Constraint, LogicalConstraint, Party, Policy, Rule)",owl:unionOf,_:cb12516f50fe86cecaa812f8b6cf755e6bcb7262c57cdca7e0901774e5536afef1e,external_or_blank_subject
+_:cb16558429f16a5cbc76f26bd8dcd1cf9052a1caee679e173cf75a0a26ae1fd7c64,rdf:first,Party,external_or_blank_subject
+_:cb16558429f16a5cbc76f26bd8dcd1cf9052a1caee679e173cf75a0a26ae1fd7c64,rdf:rest,rdf:nil,external_or_blank_subject
+"unionOf(Constraint, LogicalConstraint)",rdf:type,owl:Class,external_or_blank_subject
+"unionOf(Constraint, LogicalConstraint)",owl:unionOf,_:cb9f421fd0ffa2dc0b1cd983699982f6d16485062994219c13db96113d3ae0a1f4,external_or_blank_subject
+_:cb1673f94affff39107eafa3c9f5b0a7f54ab774b9d68056896750bd47d1bf81bf6,rdf:first,Asset,external_or_blank_subject
+_:cb1673f94affff39107eafa3c9f5b0a7f54ab774b9d68056896750bd47d1bf81bf6,rdf:rest,_:cb10778b7bfb8f56998a943c3182b883196ba96b752aaf45c002ee06aa22bbef1ff,external_or_blank_subject
+_:cb173559be66fbcfb2a8a12d60af65957f2a9af876c89ebc4cb035e0ac04037869f,rdf:first,Policy,external_or_blank_subject
+_:cb173559be66fbcfb2a8a12d60af65957f2a9af876c89ebc4cb035e0ac04037869f,rdf:rest,rdf:nil,external_or_blank_subject
+_:cb1736def4966bb868752cac72643030c97a9d03e090590a7fd6568c44fc7fcd56d,rdf:first,Rule,external_or_blank_subject
+_:cb1736def4966bb868752cac72643030c97a9d03e090590a7fd6568c44fc7fcd56d,rdf:rest,_:cb22208cfec1a06fb0e4f92758fca33fbe6454319241869e615c462d1a7c9d5f783,external_or_blank_subject
+_:cb17f10b6489794c6382c9a75d6c9581e89ef360c017e1a02b575f5d1558d9b2e3f,rdf:first,Policy,external_or_blank_subject
+_:cb17f10b6489794c6382c9a75d6c9581e89ef360c017e1a02b575f5d1558d9b2e3f,rdf:rest,rdf:nil,external_or_blank_subject
+_:cb1862825ed5ee8e464225bea38d0ce3e21c1b7c75219a9ff08281ba88c2dc6a31f,rdf:first,PartyCollection,external_or_blank_subject
+_:cb1862825ed5ee8e464225bea38d0ce3e21c1b7c75219a9ff08281ba88c2dc6a31f,rdf:rest,rdf:nil,external_or_blank_subject
+"unionOf(AssetCollection, PartyCollection)",rdf:type,owl:Class,external_or_blank_subject
+"unionOf(AssetCollection, PartyCollection)",owl:unionOf,_:cb10a5ff75cb69b05d5d8f491125c38868354dcab45292c9bb6a99d3b4f25599e66,external_or_blank_subject
+_:cb189db52ab694c4596f9ebfcb03830745bf86c6e47e507b6529a7f2fe375ced2b3,rdf:first,Action,external_or_blank_subject
+_:cb189db52ab694c4596f9ebfcb03830745bf86c6e47e507b6529a7f2fe375ced2b3,rdf:rest,_:cb11439f768ba0409514cc4a20a6b665143a375a5610b3069d45208677c4ee42956,external_or_blank_subject
+"unionOf(Policy, Rule)",rdf:type,owl:Class,external_or_blank_subject
+"unionOf(Policy, Rule)",owl:unionOf,_:cb11505a826e850c78e749b037e8eb89b424338d380b1130b442f7ecd2c16726c5d,external_or_blank_subject
+_:cb18e255227c210b1971860189c26dfec789db9feb86a0ad721a15126140fb6d24d,rdf:first,http://xmlns.com/foaf/0.1/Organization,external_or_blank_subject
+_:cb18e255227c210b1971860189c26dfec789db9feb86a0ad721a15126140fb6d24d,rdf:rest,_:cb1900a1afede33c729765b306e36e802abf42a03a788596a054bfc94ea174f0a48,external_or_blank_subject
+"unionOf(Policy, Rule)",rdf:type,owl:Class,external_or_blank_subject
+"unionOf(Policy, Rule)",owl:unionOf,_:cb130bda36ce2be35d8f645d6466b16ab12a3ed199f6c955640712b56b7b291a960,external_or_blank_subject
+_:cb1900a1afede33c729765b306e36e802abf42a03a788596a054bfc94ea174f0a48,rdf:first,http://xmlns.com/foaf/0.1/Agent,external_or_blank_subject
+_:cb1900a1afede33c729765b306e36e802abf42a03a788596a054bfc94ea174f0a48,rdf:rest,_:cb256041b65ce15c3989b6c532e746e167b31afd1bccdbff46a20d4438bfbc76ff5,external_or_blank_subject
+_:cb19426996ba7e66c7312ca1b5a9872d852515ae38fb0e98732d6a38d42c31c626d,rdf:first,Rule,external_or_blank_subject
+_:cb19426996ba7e66c7312ca1b5a9872d852515ae38fb0e98732d6a38d42c31c626d,rdf:rest,rdf:nil,external_or_blank_subject
+"unionOf(http://www.w3.org/2006/vcard/ns#Agent, http://www.w3.org/2006/vcard/ns#Individual, http://www.w3.org/2006/vcard/ns#Organization, http://xmlns.com/foaf/0.1/Agent, http://xmlns.com/foaf/0.1/Organization, http://xmlns.com/foaf/0.1/Person, schema:Organization, schema:Person)",rdf:type,owl:Class,external_or_blank_subject
+"unionOf(http://www.w3.org/2006/vcard/ns#Agent, http://www.w3.org/2006/vcard/ns#Individual, http://www.w3.org/2006/vcard/ns#Organization, http://xmlns.com/foaf/0.1/Agent, http://xmlns.com/foaf/0.1/Organization, http://xmlns.com/foaf/0.1/Person, schema:Organization, schema:Person)",owl:unionOf,_:cb1edeaca458ab5c88b47813d6ac457a7b0c7ae1169c1f5798eae853c4fe68e4943,external_or_blank_subject
+_:cb1a9b7f50576403d297a751bde963d644b4d602dcb949f8ebf3d2f9f2f8c52327c,rdf:first,AssetCollection,external_or_blank_subject
+_:cb1a9b7f50576403d297a751bde963d644b4d602dcb949f8ebf3d2f9f2f8c52327c,rdf:rest,_:cb159424aa7acbba865ca323bae74449074ebd0902750d2a44d9f4dc9e51e4539bc,external_or_blank_subject
+_:cb1bb5685635b51f12584d8911c7ce42211a2aaaab30fbe3bdb4b2b3ca26a42f373,rdf:first,http://www.w3.org/2006/vcard/ns#Organization,external_or_blank_subject
+_:cb1bb5685635b51f12584d8911c7ce42211a2aaaab30fbe3bdb4b2b3ca26a42f373,rdf:rest,_:cb218f07d81d4fe85d0edfd8947704abbf73bb06e3586cb30d5ec1e4663154bc47d,external_or_blank_subject
+_:cb1c019a32fa2be6bf6805a87a17e21d6bd18d9446de145a34f9ba761586dc1e2a2,rdf:first,Policy,external_or_blank_subject
+_:cb1c019a32fa2be6bf6805a87a17e21d6bd18d9446de145a34f9ba761586dc1e2a2,rdf:rest,rdf:nil,external_or_blank_subject
+_:cb1e1d422a2ac1f3e479ade453b0a718d86a244fdf9ca3c76e890db5de8950bd913,rdf:first,rdfs:Literal,external_or_blank_subject
+_:cb1e1d422a2ac1f3e479ade453b0a718d86a244fdf9ca3c76e890db5de8950bd913,rdf:rest,_:cb1f119c6c6a84ac97fc41f6927130a6091837d9c3e98d73e5169df0f6ea3e2d526,external_or_blank_subject
+"unionOf(Policy, Rule)",rdf:type,owl:Class,external_or_blank_subject
+"unionOf(Policy, Rule)",owl:unionOf,_:cb122167c876419ce0b9f8e9f5fa776b4ae988cd34df5e49cef5ed4897f4f4ee433,external_or_blank_subject
+"unionOf(RightOperand, rdfs:Literal, xsd:anyURI)",rdf:type,owl:Class,external_or_blank_subject
+"unionOf(RightOperand, rdfs:Literal, xsd:anyURI)",owl:unionOf,_:cb6cd73fdf459e08316410dbe7e0752240b6db9311fcff19754c6c28e19822f0fa,external_or_blank_subject
+_:cb1edeaca458ab5c88b47813d6ac457a7b0c7ae1169c1f5798eae853c4fe68e4943,rdf:first,schema:Person,external_or_blank_subject
+_:cb1edeaca458ab5c88b47813d6ac457a7b0c7ae1169c1f5798eae853c4fe68e4943,rdf:rest,_:cbc5f7aafa2a9d908795b456345f4ccd51344971ba77922545fcea926f3b30679d,external_or_blank_subject
+_:cb1eea08dfe09c2a9dce5dc0b5496d2b251539966a0d45435fdce61f4955bd4b8c1,rdf:first,LogicalConstraint,external_or_blank_subject
+_:cb1eea08dfe09c2a9dce5dc0b5496d2b251539966a0d45435fdce61f4955bd4b8c1,rdf:rest,rdf:nil,external_or_blank_subject
+_:cb1f119c6c6a84ac97fc41f6927130a6091837d9c3e98d73e5169df0f6ea3e2d526,rdf:first,xsd:anyURI,external_or_blank_subject
+_:cb1f119c6c6a84ac97fc41f6927130a6091837d9c3e98d73e5169df0f6ea3e2d526,rdf:rest,rdf:nil,external_or_blank_subject
+_:cb1f1ce2eb23a151dcf6e592e1daa983318aa8d7258ec4f89d901b3b2750acb8ffc,rdf:first,Rule,external_or_blank_subject
+_:cb1f1ce2eb23a151dcf6e592e1daa983318aa8d7258ec4f89d901b3b2750acb8ffc,rdf:rest,_:cb1c019a32fa2be6bf6805a87a17e21d6bd18d9446de145a34f9ba761586dc1e2a2,external_or_blank_subject
+_:cb20a44842f5668ccf5b0951e1575c561e1c6cce54e30a1ea0ffb441d76113187b4,rdf:first,LogicalConstraint,external_or_blank_subject
+_:cb20a44842f5668ccf5b0951e1575c561e1c6cce54e30a1ea0ffb441d76113187b4,rdf:rest,rdf:nil,external_or_blank_subject
+_:cb20b23bce43dd3a3e2c33a8d478becf297f55842e1fe1b02c796b779184393e158,rdf:first,PartyCollection,external_or_blank_subject
+_:cb20b23bce43dd3a3e2c33a8d478becf297f55842e1fe1b02c796b779184393e158,rdf:rest,rdf:nil,external_or_blank_subject
+_:cb214220ec4d1000a47f6ca353589e464be291570386c6c09008e0ccbc188bf91b5,rdf:first,LogicalConstraint,external_or_blank_subject
+_:cb214220ec4d1000a47f6ca353589e464be291570386c6c09008e0ccbc188bf91b5,rdf:rest,rdf:nil,external_or_blank_subject
+_:cb2183763d5e039183c5c0f668e24e862a714dd016b8d4f769bc4d0205171cff801,rdf:first,Asset,external_or_blank_subject
+_:cb2183763d5e039183c5c0f668e24e862a714dd016b8d4f769bc4d0205171cff801,rdf:rest,_:cb16558429f16a5cbc76f26bd8dcd1cf9052a1caee679e173cf75a0a26ae1fd7c64,external_or_blank_subject
+_:cb218f07d81d4fe85d0edfd8947704abbf73bb06e3586cb30d5ec1e4663154bc47d,rdf:first,http://www.w3.org/2006/vcard/ns#Agent,external_or_blank_subject
+_:cb218f07d81d4fe85d0edfd8947704abbf73bb06e3586cb30d5ec1e4663154bc47d,rdf:rest,rdf:nil,external_or_blank_subject
+_:cb21c14801239ee336a07dc7f56284bcbbd63aa85d137168e8dc999267b06bfbd34,rdf:first,Policy,external_or_blank_subject
+_:cb21c14801239ee336a07dc7f56284bcbbd63aa85d137168e8dc999267b06bfbd34,rdf:rest,rdf:nil,external_or_blank_subject
+_:cb22208cfec1a06fb0e4f92758fca33fbe6454319241869e615c462d1a7c9d5f783,rdf:first,Policy,external_or_blank_subject
+_:cb22208cfec1a06fb0e4f92758fca33fbe6454319241869e615c462d1a7c9d5f783,rdf:rest,rdf:nil,external_or_blank_subject
+_:cb256041b65ce15c3989b6c532e746e167b31afd1bccdbff46a20d4438bfbc76ff5,rdf:first,http://www.w3.org/2006/vcard/ns#Individual,external_or_blank_subject
+_:cb256041b65ce15c3989b6c532e746e167b31afd1bccdbff46a20d4438bfbc76ff5,rdf:rest,_:cb1bb5685635b51f12584d8911c7ce42211a2aaaab30fbe3bdb4b2b3ca26a42f373,external_or_blank_subject
+_:cb6cd73fdf459e08316410dbe7e0752240b6db9311fcff19754c6c28e19822f0fa,rdf:first,RightOperand,external_or_blank_subject
+_:cb6cd73fdf459e08316410dbe7e0752240b6db9311fcff19754c6c28e19822f0fa,rdf:rest,_:cb1e1d422a2ac1f3e479ade453b0a718d86a244fdf9ca3c76e890db5de8950bd913,external_or_blank_subject
+"unionOf(Policy, Rule)",rdf:type,owl:Class,external_or_blank_subject
+"unionOf(Policy, Rule)",owl:unionOf,_:cb14db8e81b36313cd89066070b0ab5d21457b68d880b6f1d28d992fdff4b53fe82,external_or_blank_subject
+_:cb9f421fd0ffa2dc0b1cd983699982f6d16485062994219c13db96113d3ae0a1f4,rdf:first,Constraint,external_or_blank_subject
+_:cb9f421fd0ffa2dc0b1cd983699982f6d16485062994219c13db96113d3ae0a1f4,rdf:rest,_:cb214220ec4d1000a47f6ca353589e464be291570386c6c09008e0ccbc188bf91b5,external_or_blank_subject
+_:cbc5f7aafa2a9d908795b456345f4ccd51344971ba77922545fcea926f3b30679d,rdf:first,schema:Organization,external_or_blank_subject
+_:cbc5f7aafa2a9d908795b456345f4ccd51344971ba77922545fcea926f3b30679d,rdf:rest,_:cbc943f47b27faa7713bfa6fdff2ded1227240483cd346fe6697f49524b31b7c29,external_or_blank_subject
+_:cbc943f47b27faa7713bfa6fdff2ded1227240483cd346fe6697f49524b31b7c29,rdf:first,http://xmlns.com/foaf/0.1/Person,external_or_blank_subject
+_:cbc943f47b27faa7713bfa6fdff2ded1227240483cd346fe6697f49524b31b7c29,rdf:rest,_:cb18e255227c210b1971860189c26dfec789db9feb86a0ad721a15126140fb6d24d,external_or_blank_subject
+"unionOf(Action, AssetCollection, PartyCollection)",rdf:type,owl:Class,external_or_blank_subject
+"unionOf(Action, AssetCollection, PartyCollection)",owl:unionOf,_:cb189db52ab694c4596f9ebfcb03830745bf86c6e47e507b6529a7f2fe375ced2b3,external_or_blank_subject
+"unionOf(Policy, Rule)",rdf:type,owl:Class,external_or_blank_subject
+"unionOf(Policy, Rule)",owl:unionOf,_:cb1736def4966bb868752cac72643030c97a9d03e090590a7fd6568c44fc7fcd56d,external_or_blank_subject
+"unionOf(Policy, Rule)",rdf:type,owl:Class,external_or_blank_subject
+"unionOf(Policy, Rule)",owl:unionOf,_:cb1f1ce2eb23a151dcf6e592e1daa983318aa8d7258ec4f89d901b3b2750acb8ffc,external_or_blank_subject
+http://creativecommons.org/ns#Attribution,rdf:type,skos:Concept,external_or_blank_subject
+http://creativecommons.org/ns#Attribution,rdf:type,Action,external_or_blank_subject
+http://creativecommons.org/ns#Attribution,rdfs:isDefinedBy,,external_or_blank_subject
+http://creativecommons.org/ns#Attribution,rdfs:label,Attribution,external_or_blank_subject
+http://creativecommons.org/ns#Attribution,skos:definition,Credit be given to copyright holder and/or author.,external_or_blank_subject
+http://creativecommons.org/ns#Attribution,skos:note,This term is defined by Creative Commons.,external_or_blank_subject
+http://creativecommons.org/ns#Attribution,skos:scopeNote,Non-Normative,external_or_blank_subject
+http://creativecommons.org/ns#Attribution,includedIn,use,external_or_blank_subject
+http://creativecommons.org/ns#CommercialUse,rdf:type,skos:Concept,external_or_blank_subject
+http://creativecommons.org/ns#CommercialUse,rdf:type,Action,external_or_blank_subject
+http://creativecommons.org/ns#CommercialUse,rdfs:isDefinedBy,,external_or_blank_subject
+http://creativecommons.org/ns#CommercialUse,rdfs:label,Commercial Use,external_or_blank_subject
+http://creativecommons.org/ns#CommercialUse,skos:definition,Exercising rights for commercial purposes.,external_or_blank_subject
+http://creativecommons.org/ns#CommercialUse,skos:note,This term is defined by Creative Commons.,external_or_blank_subject
+http://creativecommons.org/ns#CommercialUse,skos:scopeNote,Non-Normative,external_or_blank_subject
+http://creativecommons.org/ns#CommercialUse,includedIn,use,external_or_blank_subject
+http://creativecommons.org/ns#DerivativeWorks,rdf:type,skos:Concept,external_or_blank_subject
+http://creativecommons.org/ns#DerivativeWorks,rdf:type,Action,external_or_blank_subject
+http://creativecommons.org/ns#DerivativeWorks,rdfs:isDefinedBy,,external_or_blank_subject
+http://creativecommons.org/ns#DerivativeWorks,rdfs:label,Derivative Works,external_or_blank_subject
+http://creativecommons.org/ns#DerivativeWorks,skos:definition,Distribution of derivative works.,external_or_blank_subject
+http://creativecommons.org/ns#DerivativeWorks,skos:note,This term is defined by Creative Commons.,external_or_blank_subject
+http://creativecommons.org/ns#DerivativeWorks,skos:scopeNote,Non-Normative,external_or_blank_subject
+http://creativecommons.org/ns#DerivativeWorks,includedIn,use,external_or_blank_subject
+http://creativecommons.org/ns#Distribution,rdf:type,skos:Concept,external_or_blank_subject
+http://creativecommons.org/ns#Distribution,rdf:type,Action,external_or_blank_subject
+http://creativecommons.org/ns#Distribution,rdfs:isDefinedBy,,external_or_blank_subject
+http://creativecommons.org/ns#Distribution,rdfs:label,Distribution,external_or_blank_subject
+http://creativecommons.org/ns#Distribution,skos:definition,"Distribution, public display, and publicly performance.",external_or_blank_subject
+http://creativecommons.org/ns#Distribution,skos:note,This term is defined by Creative Commons.,external_or_blank_subject
+http://creativecommons.org/ns#Distribution,skos:scopeNote,Non-Normative,external_or_blank_subject
+http://creativecommons.org/ns#Distribution,includedIn,use,external_or_blank_subject
+http://creativecommons.org/ns#Notice,rdf:type,skos:Concept,external_or_blank_subject
+http://creativecommons.org/ns#Notice,rdf:type,Action,external_or_blank_subject
+http://creativecommons.org/ns#Notice,rdfs:isDefinedBy,,external_or_blank_subject
+http://creativecommons.org/ns#Notice,rdfs:label,Notice,external_or_blank_subject
+http://creativecommons.org/ns#Notice,skos:definition,Copyright and license notices be kept intact.,external_or_blank_subject
+http://creativecommons.org/ns#Notice,skos:note,This term is defined by Creative Commons.,external_or_blank_subject
+http://creativecommons.org/ns#Notice,skos:scopeNote,Non-Normative,external_or_blank_subject
+http://creativecommons.org/ns#Notice,includedIn,use,external_or_blank_subject
+http://creativecommons.org/ns#Reproduction,rdf:type,skos:Concept,external_or_blank_subject
+http://creativecommons.org/ns#Reproduction,rdf:type,Action,external_or_blank_subject
+http://creativecommons.org/ns#Reproduction,rdfs:isDefinedBy,,external_or_blank_subject
+http://creativecommons.org/ns#Reproduction,rdfs:label,Reproduction,external_or_blank_subject
+http://creativecommons.org/ns#Reproduction,skos:definition,Making multiple copies.,external_or_blank_subject
+http://creativecommons.org/ns#Reproduction,skos:note,This term is defined by Creative Commons.,external_or_blank_subject
+http://creativecommons.org/ns#Reproduction,skos:scopeNote,Non-Normative,external_or_blank_subject
+http://creativecommons.org/ns#Reproduction,includedIn,use,external_or_blank_subject
+http://creativecommons.org/ns#ShareAlike,rdf:type,skos:Concept,external_or_blank_subject
+http://creativecommons.org/ns#ShareAlike,rdf:type,Action,external_or_blank_subject
+http://creativecommons.org/ns#ShareAlike,rdfs:isDefinedBy,,external_or_blank_subject
+http://creativecommons.org/ns#ShareAlike,rdfs:label,Share Alike,external_or_blank_subject
+http://creativecommons.org/ns#ShareAlike,skos:definition,Derivative works be licensed under the same terms or compatible terms as the original work.,external_or_blank_subject
+http://creativecommons.org/ns#ShareAlike,skos:note,This term is defined by Creative Commons.,external_or_blank_subject
+http://creativecommons.org/ns#ShareAlike,skos:scopeNote,Non-Normative,external_or_blank_subject
+http://creativecommons.org/ns#ShareAlike,includedIn,use,external_or_blank_subject
+http://creativecommons.org/ns#Sharing,rdf:type,skos:Concept,external_or_blank_subject
+http://creativecommons.org/ns#Sharing,rdf:type,Action,external_or_blank_subject
+http://creativecommons.org/ns#Sharing,rdfs:isDefinedBy,,external_or_blank_subject
+http://creativecommons.org/ns#Sharing,rdfs:label,Sharing,external_or_blank_subject
+http://creativecommons.org/ns#Sharing,skos:definition,"Permits commercial derivatives, but only non-commercial distribution.",external_or_blank_subject
+http://creativecommons.org/ns#Sharing,skos:note,This term is defined by Creative Commons.,external_or_blank_subject
+http://creativecommons.org/ns#Sharing,skos:scopeNote,Non-Normative,external_or_blank_subject
+http://creativecommons.org/ns#Sharing,includedIn,use,external_or_blank_subject
+http://creativecommons.org/ns#SourceCode,rdf:type,skos:Concept,external_or_blank_subject
+http://creativecommons.org/ns#SourceCode,rdf:type,Action,external_or_blank_subject
+http://creativecommons.org/ns#SourceCode,rdfs:isDefinedBy,,external_or_blank_subject
+http://creativecommons.org/ns#SourceCode,rdfs:label,Source Code,external_or_blank_subject
+http://creativecommons.org/ns#SourceCode,skos:definition,Source code (the preferred form for making modifications) must be provided when exercising some rights granted by the license.,external_or_blank_subject
+http://creativecommons.org/ns#SourceCode,skos:note,This term is defined by Creative Commons.,external_or_blank_subject
+http://creativecommons.org/ns#SourceCode,skos:scopeNote,Non-Normative,external_or_blank_subject
+http://creativecommons.org/ns#SourceCode,includedIn,use,external_or_blank_subject
+http://purl.org/dc/terms/contributor,rdf:type,owl:AnnotationProperty,external_or_blank_subject
+http://purl.org/dc/terms/creator,rdf:type,owl:AnnotationProperty,external_or_blank_subject
+http://purl.org/dc/terms/description,rdf:type,owl:AnnotationProperty,external_or_blank_subject
+http://purl.org/dc/terms/format,rdf:type,owl:AnnotationProperty,external_or_blank_subject
+http://purl.org/dc/terms/isVersionOf,rdf:type,owl:AnnotationProperty,external_or_blank_subject
+http://purl.org/dc/terms/issued,rdf:type,owl:AnnotationProperty,external_or_blank_subject
+http://purl.org/dc/terms/license,rdf:type,owl:AnnotationProperty,external_or_blank_subject
+http://purl.org/dc/terms/subject,rdf:type,owl:AnnotationProperty,external_or_blank_subject
+skos:Collection,rdf:type,owl:Class,external_or_blank_subject
+skos:Concept,rdf:type,owl:Class,external_or_blank_subject
+skos:ConceptScheme,rdf:type,owl:Class,external_or_blank_subject
+skos:broader,rdf:type,owl:AnnotationProperty,external_or_blank_subject
+skos:definition,rdf:type,owl:AnnotationProperty,external_or_blank_subject
+skos:hasTopConcept,rdf:type,owl:AnnotationProperty,external_or_blank_subject
+skos:member,rdf:type,owl:AnnotationProperty,external_or_blank_subject
+skos:note,rdf:type,owl:AnnotationProperty,external_or_blank_subject
+skos:prefLabel,rdf:type,owl:AnnotationProperty,external_or_blank_subject
+skos:scopeNote,rdf:type,owl:AnnotationProperty,external_or_blank_subject
+,http://purl.org/dc/terms/contributor,W3C Permissions & Obligations Expression Working Group,external_or_blank_subject
+,http://purl.org/dc/terms/creator,Michael Steidl,external_or_blank_subject
+,http://purl.org/dc/terms/creator,Renato Iannella,external_or_blank_subject
+,http://purl.org/dc/terms/creator,Stuart Myles,external_or_blank_subject
+,http://purl.org/dc/terms/creator,Víctor Rodríguez-Doncel,external_or_blank_subject
+,http://purl.org/dc/terms/description,The ODRL Vocabulary and Expression defines a set of concepts and terms (the vocabulary) and encoding mechanism (the expression) for permissions and obligations statements describing digital content usage based on the ODRL Information Model.,external_or_blank_subject
+,http://purl.org/dc/terms/license,https://www.w3.org/Consortium/Legal/2002/ipr-notice-20021231#Copyright/,external_or_blank_subject
+,rdf:type,owl:Ontology,external_or_blank_subject
+,rdfs:comment,This is the RDF ontology for ODRL Version 2.2.,external_or_blank_subject
+,rdfs:label,ODRL Version 2.2,external_or_blank_subject
+,owl:versionInfo,2.2,external_or_blank_subject
+#actionConcepts,rdf:type,skos:Collection,external_or_blank_subject
+#actionConcepts,skos:member,Action,external_or_blank_subject
+#actionConcepts,skos:member,action,external_or_blank_subject
+#actionConcepts,skos:member,implies,external_or_blank_subject
+#actionConcepts,skos:member,includedIn,external_or_blank_subject
+#actionConcepts,skos:prefLabel,Action,external_or_blank_subject
+#actionConcepts,skos:scopeNote,ODRL Core Vocabulary Terms,external_or_blank_subject
+#actions,rdf:type,skos:Collection,external_or_blank_subject
+#actions,skos:member,transfer,external_or_blank_subject
+#actions,skos:member,use,external_or_blank_subject
+#actions,skos:prefLabel,Actions for Rules,external_or_blank_subject
+#actions,skos:scopeNote,ODRL Core Vocabulary Terms,external_or_blank_subject
+#actionsCommon,rdf:type,skos:Collection,external_or_blank_subject
+#actionsCommon,skos:member,http://creativecommons.org/ns#Attribution,external_or_blank_subject
+#actionsCommon,skos:member,http://creativecommons.org/ns#CommercialUse,external_or_blank_subject
+#actionsCommon,skos:member,http://creativecommons.org/ns#DerivativeWorks,external_or_blank_subject
+#actionsCommon,skos:member,http://creativecommons.org/ns#Distribution,external_or_blank_subject
+#actionsCommon,skos:member,http://creativecommons.org/ns#Notice,external_or_blank_subject
+#actionsCommon,skos:member,http://creativecommons.org/ns#Reproduction,external_or_blank_subject
+#actionsCommon,skos:member,http://creativecommons.org/ns#ShareAlike,external_or_blank_subject
+#actionsCommon,skos:member,http://creativecommons.org/ns#Sharing,external_or_blank_subject
+#actionsCommon,skos:member,http://creativecommons.org/ns#SourceCode,external_or_blank_subject
+#actionsCommon,skos:member,acceptTracking,external_or_blank_subject
+#actionsCommon,skos:member,aggregate,external_or_blank_subject
+#actionsCommon,skos:member,annotate,external_or_blank_subject
+#actionsCommon,skos:member,anonymize,external_or_blank_subject
+#actionsCommon,skos:member,archive,external_or_blank_subject
+#actionsCommon,skos:member,attribute,external_or_blank_subject
+#actionsCommon,skos:member,compensate,external_or_blank_subject
+#actionsCommon,skos:member,concurrentUse,external_or_blank_subject
+#actionsCommon,skos:member,delete,external_or_blank_subject
+#actionsCommon,skos:member,derive,external_or_blank_subject
+#actionsCommon,skos:member,digitize,external_or_blank_subject
+#actionsCommon,skos:member,display,external_or_blank_subject
+#actionsCommon,skos:member,distribute,external_or_blank_subject
+#actionsCommon,skos:member,ensureExclusivity,external_or_blank_subject
+#actionsCommon,skos:member,execute,external_or_blank_subject
+#actionsCommon,skos:member,extract,external_or_blank_subject
+#actionsCommon,skos:member,give,external_or_blank_subject
+#actionsCommon,skos:member,grantUse,external_or_blank_subject
+#actionsCommon,skos:member,include,external_or_blank_subject
+#actionsCommon,skos:member,index,external_or_blank_subject
+#actionsCommon,skos:member,inform,external_or_blank_subject
+#actionsCommon,skos:member,install,external_or_blank_subject
+#actionsCommon,skos:member,modify,external_or_blank_subject
+#actionsCommon,skos:member,move,external_or_blank_subject
+#actionsCommon,skos:member,nextPolicy,external_or_blank_subject
+#actionsCommon,skos:member,obtainConsent,external_or_blank_subject
+#actionsCommon,skos:member,play,external_or_blank_subject
+#actionsCommon,skos:member,present,external_or_blank_subject
+#actionsCommon,skos:member,print,external_or_blank_subject
+#actionsCommon,skos:member,read,external_or_blank_subject
+#actionsCommon,skos:member,reproduce,external_or_blank_subject
+#actionsCommon,skos:member,reviewPolicy,external_or_blank_subject
+#actionsCommon,skos:member,sell,external_or_blank_subject
+#actionsCommon,skos:member,stream,external_or_blank_subject
+#actionsCommon,skos:member,synchronize,external_or_blank_subject
+#actionsCommon,skos:member,textToSpeech,external_or_blank_subject
+#actionsCommon,skos:member,transform,external_or_blank_subject
+#actionsCommon,skos:member,translate,external_or_blank_subject
+#actionsCommon,skos:member,uninstall,external_or_blank_subject
+#actionsCommon,skos:member,watermark,external_or_blank_subject
+#actionsCommon,skos:prefLabel,Actions for Rules,external_or_blank_subject
+#actionsCommon,skos:scopeNote,ODRL Common Vocabulary Terms,external_or_blank_subject
+#assetConcepts,rdf:type,skos:Collection,external_or_blank_subject
+#assetConcepts,skos:member,Asset,external_or_blank_subject
+#assetConcepts,skos:member,AssetCollection,external_or_blank_subject
+#assetConcepts,skos:prefLabel,Asset,external_or_blank_subject
+#assetConcepts,skos:scopeNote,ODRL Core Vocabulary Terms,external_or_blank_subject
+#assetParty,rdf:type,skos:Collection,external_or_blank_subject
+#assetParty,skos:member,partOf,external_or_blank_subject
+#assetParty,skos:member,source,external_or_blank_subject
+#assetParty,skos:prefLabel,Asset and Party,external_or_blank_subject
+#assetParty,skos:scopeNote,ODRL Core Vocabulary Terms,external_or_blank_subject
+#assetRelations,rdf:type,skos:Collection,external_or_blank_subject
+#assetRelations,skos:member,hasPolicy,external_or_blank_subject
+#assetRelations,skos:member,target,external_or_blank_subject
+#assetRelations,skos:prefLabel,Asset Relations,external_or_blank_subject
+#assetRelations,skos:scopeNote,ODRL Core Vocabulary Terms,external_or_blank_subject
+#assetRelationsCommon,rdf:type,skos:Collection,external_or_blank_subject
+#assetRelationsCommon,skos:member,output,external_or_blank_subject
+#assetRelationsCommon,skos:prefLabel,Asset Relations,external_or_blank_subject
+#assetRelationsCommon,skos:scopeNote,ODRL Common Vocabulary Terms,external_or_blank_subject
+#conflictConcepts,rdf:type,skos:Collection,external_or_blank_subject
+#conflictConcepts,skos:member,ConflictTerm,external_or_blank_subject
+#conflictConcepts,skos:member,conflict,external_or_blank_subject
+#conflictConcepts,skos:member,invalid,external_or_blank_subject
+#conflictConcepts,skos:member,perm,external_or_blank_subject
+#conflictConcepts,skos:member,prohibit,external_or_blank_subject
+#conflictConcepts,skos:prefLabel,Policy Conflict Strategy,external_or_blank_subject
+#conflictConcepts,skos:scopeNote,ODRL Core Vocabulary Terms,external_or_blank_subject
+#constraintLeftOperandCommon,rdf:type,skos:Collection,external_or_blank_subject
+#constraintLeftOperandCommon,skos:member,absolutePosition,external_or_blank_subject
+#constraintLeftOperandCommon,skos:member,absoluteSize,external_or_blank_subject
+#constraintLeftOperandCommon,skos:member,absoluteSpatialPosition,external_or_blank_subject
+#constraintLeftOperandCommon,skos:member,absoluteTemporalPosition,external_or_blank_subject
+#constraintLeftOperandCommon,skos:member,count,external_or_blank_subject
+#constraintLeftOperandCommon,skos:member,dateTime,external_or_blank_subject
+#constraintLeftOperandCommon,skos:member,delayPeriod,external_or_blank_subject
+#constraintLeftOperandCommon,skos:member,deliveryChannel,external_or_blank_subject
+#constraintLeftOperandCommon,skos:member,elapsedTime,external_or_blank_subject
+#constraintLeftOperandCommon,skos:member,event,external_or_blank_subject
+#constraintLeftOperandCommon,skos:member,fileFormat,external_or_blank_subject
+#constraintLeftOperandCommon,skos:member,industry,external_or_blank_subject
+#constraintLeftOperandCommon,skos:member,language,external_or_blank_subject
+#constraintLeftOperandCommon,skos:member,media,external_or_blank_subject
+#constraintLeftOperandCommon,skos:member,meteredTime,external_or_blank_subject
+#constraintLeftOperandCommon,skos:member,payAmount,external_or_blank_subject
+#constraintLeftOperandCommon,skos:member,percentage,external_or_blank_subject
+#constraintLeftOperandCommon,skos:member,product,external_or_blank_subject
+#constraintLeftOperandCommon,skos:member,purpose,external_or_blank_subject
+#constraintLeftOperandCommon,skos:member,recipient,external_or_blank_subject
+#constraintLeftOperandCommon,skos:member,relativePosition,external_or_blank_subject
+#constraintLeftOperandCommon,skos:member,relativeSize,external_or_blank_subject
+#constraintLeftOperandCommon,skos:member,relativeSpatialPosition,external_or_blank_subject
+#constraintLeftOperandCommon,skos:member,relativeTemporalPosition,external_or_blank_subject
+#constraintLeftOperandCommon,skos:member,resolution,external_or_blank_subject
+#constraintLeftOperandCommon,skos:member,spatial,external_or_blank_subject
+#constraintLeftOperandCommon,skos:member,spatialCoordinates,external_or_blank_subject
+#constraintLeftOperandCommon,skos:member,systemDevice,external_or_blank_subject
+#constraintLeftOperandCommon,skos:member,timeInterval,external_or_blank_subject
+#constraintLeftOperandCommon,skos:member,unitOfCount,external_or_blank_subject
+#constraintLeftOperandCommon,skos:member,version,external_or_blank_subject
+#constraintLeftOperandCommon,skos:member,virtualLocation,external_or_blank_subject
+#constraintLeftOperandCommon,skos:prefLabel,Constraint Left Operands,external_or_blank_subject
+#constraintLeftOperandCommon,skos:scopeNote,ODRL Common Vocabulary Terms,external_or_blank_subject
+#constraintLogicalOperands,rdf:type,skos:Collection,external_or_blank_subject
+#constraintLogicalOperands,skos:member,and,external_or_blank_subject
+#constraintLogicalOperands,skos:member,andSequence,external_or_blank_subject
+#constraintLogicalOperands,skos:member,or,external_or_blank_subject
+#constraintLogicalOperands,skos:member,xone,external_or_blank_subject
+#constraintLogicalOperands,skos:prefLabel,Logical Constraint Operands,external_or_blank_subject
+#constraintLogicalOperands,skos:scopeNote,ODRL Core Vocabulary Terms,external_or_blank_subject
+#constraintRelationalOperators,rdf:type,skos:Collection,external_or_blank_subject
+#constraintRelationalOperators,skos:member,eq,external_or_blank_subject
+#constraintRelationalOperators,skos:member,gt,external_or_blank_subject
+#constraintRelationalOperators,skos:member,gteq,external_or_blank_subject
+#constraintRelationalOperators,skos:member,hasPart,external_or_blank_subject
+#constraintRelationalOperators,skos:member,isA,external_or_blank_subject
+#constraintRelationalOperators,skos:member,isAllOf,external_or_blank_subject
+#constraintRelationalOperators,skos:member,isAnyOf,external_or_blank_subject
+#constraintRelationalOperators,skos:member,isNoneOf,external_or_blank_subject
+#constraintRelationalOperators,skos:member,isPartOf,external_or_blank_subject
+#constraintRelationalOperators,skos:member,lt,external_or_blank_subject
+#constraintRelationalOperators,skos:member,lteq,external_or_blank_subject
+#constraintRelationalOperators,skos:member,neq,external_or_blank_subject
+#constraintRelationalOperators,skos:prefLabel,Constraint Operators,external_or_blank_subject
+#constraintRelationalOperators,skos:scopeNote,ODRL Core Vocabulary Terms,external_or_blank_subject
+#constraintRightOpCommon,rdf:type,skos:Collection,external_or_blank_subject
+#constraintRightOpCommon,skos:member,policyUsage,external_or_blank_subject
+#constraintRightOpCommon,skos:prefLabel,Constraint Right Operands,external_or_blank_subject
+#constraintRightOpCommon,skos:scopeNote,ODRL Common Vocabulary Terms,external_or_blank_subject
+#constraints,rdf:type,skos:Collection,external_or_blank_subject
+#constraints,skos:member,Constraint,external_or_blank_subject
+#constraints,skos:member,LeftOperand,external_or_blank_subject
+#constraints,skos:member,Operator,external_or_blank_subject
+#constraints,skos:member,RightOperand,external_or_blank_subject
+#constraints,skos:member,constraint,external_or_blank_subject
+#constraints,skos:member,dataType,external_or_blank_subject
+#constraints,skos:member,leftOperand,external_or_blank_subject
+#constraints,skos:member,operator,external_or_blank_subject
+#constraints,skos:member,refinement,external_or_blank_subject
+#constraints,skos:member,rightOperand,external_or_blank_subject
+#constraints,skos:member,rightOperandReference,external_or_blank_subject
+#constraints,skos:member,status,external_or_blank_subject
+#constraints,skos:member,unit,external_or_blank_subject
+#constraints,skos:prefLabel,Constraint,external_or_blank_subject
+#constraints,skos:scopeNote,ODRL Core Vocabulary Terms,external_or_blank_subject
+#deprecatedTerms,rdf:type,skos:Collection,external_or_blank_subject
+#deprecatedTerms,skos:member,All,deprecated_term
+#deprecatedTerms,skos:member,All2ndConnections,deprecated_term
+#deprecatedTerms,skos:member,AllConnections,deprecated_term
+#deprecatedTerms,skos:member,AllGroups,deprecated_term
+#deprecatedTerms,skos:member,AssetScope,deprecated_term
+#deprecatedTerms,skos:member,Group,deprecated_term
+#deprecatedTerms,skos:member,Individual,deprecated_term
+#deprecatedTerms,skos:member,PartyScope,deprecated_term
+#deprecatedTerms,skos:member,UndefinedTerm,deprecated_term
+#deprecatedTerms,skos:member,adHocShare,deprecated_term
+#deprecatedTerms,skos:member,append,deprecated_term
+#deprecatedTerms,skos:member,appendTo,deprecated_term
+#deprecatedTerms,skos:member,attachPolicy,deprecated_term
+#deprecatedTerms,skos:member,attachSource,deprecated_term
+#deprecatedTerms,skos:member,commercialize,deprecated_term
+#deprecatedTerms,skos:member,copy,deprecated_term
+#deprecatedTerms,skos:member,device,deprecated_term
+#deprecatedTerms,skos:member,export,deprecated_term
+#deprecatedTerms,skos:member,extractChar,deprecated_term
+#deprecatedTerms,skos:member,extractPage,deprecated_term
+#deprecatedTerms,skos:member,extractWord,deprecated_term
+#deprecatedTerms,skos:member,ignore,deprecated_term
+#deprecatedTerms,skos:member,inheritAllowed,deprecated_term
+#deprecatedTerms,skos:member,inheritRelation,deprecated_term
+#deprecatedTerms,skos:member,lease,deprecated_term
+#deprecatedTerms,skos:member,lend,deprecated_term
+#deprecatedTerms,skos:member,license,deprecated_term
+#deprecatedTerms,skos:member,pay,deprecated_term
+#deprecatedTerms,skos:member,payeeParty,deprecated_term
+#deprecatedTerms,skos:member,preview,deprecated_term
+#deprecatedTerms,skos:member,proximity,deprecated_term
+#deprecatedTerms,skos:member,scope,deprecated_term
+#deprecatedTerms,skos:member,secondaryUse,deprecated_term
+#deprecatedTerms,skos:member,share,deprecated_term
+#deprecatedTerms,skos:member,shareAlike,deprecated_term
+#deprecatedTerms,skos:member,support,deprecated_term
+#deprecatedTerms,skos:member,system,deprecated_term
+#deprecatedTerms,skos:member,timedCount,deprecated_term
+#deprecatedTerms,skos:member,undefined,deprecated_term
+#deprecatedTerms,skos:member,write,deprecated_term
+#deprecatedTerms,skos:member,writeTo,deprecated_term
+#deprecatedTerms,skos:prefLabel,Deprecated Terms,external_or_blank_subject
+#duties,rdf:type,skos:Collection,external_or_blank_subject
+#duties,skos:member,Duty,external_or_blank_subject
+#duties,skos:member,consequence,external_or_blank_subject
+#duties,skos:member,duty,external_or_blank_subject
+#duties,skos:member,obligation,external_or_blank_subject
+#duties,skos:member,remedy,external_or_blank_subject
+#duties,skos:prefLabel,Duty,external_or_blank_subject
+#duties,skos:scopeNote,ODRL Core Vocabulary Terms,external_or_blank_subject
+#logicalConstraints,rdf:type,skos:Collection,external_or_blank_subject
+#logicalConstraints,skos:member,LogicalConstraint,external_or_blank_subject
+#logicalConstraints,skos:member,operand,external_or_blank_subject
+#logicalConstraints,skos:prefLabel,Logical Constraint,external_or_blank_subject
+#logicalConstraints,skos:scopeNote,ODRL Core Vocabulary Terms,external_or_blank_subject
+#partyConcepts,rdf:type,skos:Collection,external_or_blank_subject
+#partyConcepts,skos:member,Party,external_or_blank_subject
+#partyConcepts,skos:member,PartyCollection,external_or_blank_subject
+#partyConcepts,skos:prefLabel,Party,external_or_blank_subject
+#partyConcepts,skos:scopeNote,ODRL Core Vocabulary Terms,external_or_blank_subject
+#partyRoles,rdf:type,skos:Collection,external_or_blank_subject
+#partyRoles,skos:member,assignee,external_or_blank_subject
+#partyRoles,skos:member,assigneeOf,external_or_blank_subject
+#partyRoles,skos:member,assigner,external_or_blank_subject
+#partyRoles,skos:member,assignerOf,external_or_blank_subject
+#partyRoles,skos:prefLabel,Party Functions,external_or_blank_subject
+#partyRoles,skos:scopeNote,ODRL Core Vocabulary Terms,external_or_blank_subject
+#partyRolesCommon,rdf:type,skos:Collection,external_or_blank_subject
+#partyRolesCommon,skos:member,attributedParty,external_or_blank_subject
+#partyRolesCommon,skos:member,attributingParty,external_or_blank_subject
+#partyRolesCommon,skos:member,compensatedParty,external_or_blank_subject
+#partyRolesCommon,skos:member,compensatingParty,external_or_blank_subject
+#partyRolesCommon,skos:member,consentedParty,external_or_blank_subject
+#partyRolesCommon,skos:member,consentingParty,external_or_blank_subject
+#partyRolesCommon,skos:member,contractedParty,external_or_blank_subject
+#partyRolesCommon,skos:member,contractingParty,external_or_blank_subject
+#partyRolesCommon,skos:member,informedParty,external_or_blank_subject
+#partyRolesCommon,skos:member,informingParty,external_or_blank_subject
+#partyRolesCommon,skos:member,trackedParty,external_or_blank_subject
+#partyRolesCommon,skos:member,trackingParty,external_or_blank_subject
+#partyRolesCommon,skos:prefLabel,Party Functions,external_or_blank_subject
+#partyRolesCommon,skos:scopeNote,ODRL Common Vocabulary Terms,external_or_blank_subject
+#permissions,rdf:type,skos:Collection,external_or_blank_subject
+#permissions,skos:member,Permission,external_or_blank_subject
+#permissions,skos:member,permission,external_or_blank_subject
+#permissions,skos:prefLabel,Permission,external_or_blank_subject
+#permissions,skos:scopeNote,ODRL Core Vocabulary Terms,external_or_blank_subject
+#policyConcepts,rdf:type,skos:Collection,external_or_blank_subject
+#policyConcepts,skos:member,Policy,external_or_blank_subject
+#policyConcepts,skos:member,inheritFrom,external_or_blank_subject
+#policyConcepts,skos:member,profile,external_or_blank_subject
+#policyConcepts,skos:member,uid,external_or_blank_subject
+#policyConcepts,skos:prefLabel,Policy,external_or_blank_subject
+#policyConcepts,skos:scopeNote,ODRL Core Vocabulary Terms,external_or_blank_subject
+#policySubClasses,rdf:type,skos:Collection,external_or_blank_subject
+#policySubClasses,skos:member,Agreement,external_or_blank_subject
+#policySubClasses,skos:member,Offer,external_or_blank_subject
+#policySubClasses,skos:member,Set,external_or_blank_subject
+#policySubClasses,skos:prefLabel,Policy Subclasses,external_or_blank_subject
+#policySubClasses,skos:scopeNote,ODRL Core Vocabulary Terms,external_or_blank_subject
+#policySubClassesCommon,rdf:type,skos:Collection,external_or_blank_subject
+#policySubClassesCommon,skos:member,Assertion,external_or_blank_subject
+#policySubClassesCommon,skos:member,Privacy,external_or_blank_subject
+#policySubClassesCommon,skos:member,Request,external_or_blank_subject
+#policySubClassesCommon,skos:member,Ticket,external_or_blank_subject
+#policySubClassesCommon,skos:prefLabel,Policy Subclasses,external_or_blank_subject
+#policySubClassesCommon,skos:scopeNote,ODRL Common Vocabulary Terms,external_or_blank_subject
+#prohibitions,rdf:type,skos:Collection,external_or_blank_subject
+#prohibitions,skos:member,Prohibition,external_or_blank_subject
+#prohibitions,skos:member,prohibition,external_or_blank_subject
+#prohibitions,skos:prefLabel,Prohibition,external_or_blank_subject
+#prohibitions,skos:scopeNote,ODRL Core Vocabulary Terms,external_or_blank_subject
+#ruleConcepts,rdf:type,skos:Collection,external_or_blank_subject
+#ruleConcepts,skos:member,Rule,external_or_blank_subject
+#ruleConcepts,skos:member,failure,external_or_blank_subject
+#ruleConcepts,skos:member,function,external_or_blank_subject
+#ruleConcepts,skos:member,relation,external_or_blank_subject
+#ruleConcepts,skos:prefLabel,Rule,external_or_blank_subject
+#ruleConcepts,skos:scopeNote,ODRL Core Vocabulary Terms,external_or_blank_subject
+Action,rdf:type,rdfs:Class,annotation_or_structural_metadata
+Action,rdf:type,owl:Class,candidate
+Action,rdf:type,skos:Concept,annotation_or_structural_metadata
+Action,rdfs:isDefinedBy,,annotation_or_structural_metadata
+Action,rdfs:label,Action,annotation_or_structural_metadata
+Action,rdfs:subClassOf,schema:Action,external_or_complex_superclass
+Action,skos:definition,An operation on an Asset.,annotation_or_structural_metadata
+Action,skos:note,"Actions may be allowed by Permissions, disallowed by Prohibitions, or made mandatory by Duties.",annotation_or_structural_metadata
+Agreement,rdf:type,rdfs:Class,annotation_or_structural_metadata
+Agreement,rdf:type,owl:Class,candidate
+Agreement,rdf:type,skos:Concept,annotation_or_structural_metadata
+Agreement,rdfs:isDefinedBy,,annotation_or_structural_metadata
+Agreement,rdfs:label,Agreement,annotation_or_structural_metadata
+Agreement,rdfs:subClassOf,Policy,candidate
+Agreement,owl:disjointWith,Assertion,annotation_or_structural_metadata
+Agreement,owl:disjointWith,Offer,annotation_or_structural_metadata
+Agreement,owl:disjointWith,Privacy,annotation_or_structural_metadata
+Agreement,owl:disjointWith,Request,annotation_or_structural_metadata
+Agreement,owl:disjointWith,Ticket,annotation_or_structural_metadata
+Agreement,skos:definition,A Policy that grants the assignee a Rule over an Asset from an assigner.,annotation_or_structural_metadata
+Agreement,skos:note,"An Agreement Policy MUST contain at least one Permission or Prohibition rule, a Party with Assigner function, and a Party with Assignee function (in the same Permission or Prohibition). The Agreement Policy will grant the terms of the Policy from the Assigner to the Assignee.",annotation_or_structural_metadata
+All,rdf:type,owl:NamedIndividual,deprecated_term
+All,rdf:type,skos:Concept,deprecated_term
+All,rdf:type,PartyScope,deprecated_term
+All,rdfs:isDefinedBy,,deprecated_term
+All,rdfs:label,All,deprecated_term
+All,owl:deprecated,true,deprecated_term
+All,skos:definition,Specifies that the scope of the relationship is all of the collective individuals within a context.,deprecated_term
+All,skos:note,"For example, may be used to indicate all the users of a specific social network the party is a member of. Note that “group” scope is also assumed.",deprecated_term
+All,skos:scopeNote,Non-Normative,deprecated_term
+All2ndConnections,rdf:type,owl:NamedIndividual,deprecated_term
+All2ndConnections,rdf:type,skos:Concept,deprecated_term
+All2ndConnections,rdf:type,PartyScope,deprecated_term
+All2ndConnections,rdfs:isDefinedBy,,deprecated_term
+All2ndConnections,rdfs:label,All Second-level Connections,deprecated_term
+All2ndConnections,owl:deprecated,true,deprecated_term
+All2ndConnections,skos:definition,Specifies that the scope of the relationship is all of the second-level connections to the Party.,deprecated_term
+All2ndConnections,skos:note,"For example, may be used to indicate all “friends of friends” of the Party. Note that “group” scope is also assumed.",deprecated_term
+All2ndConnections,skos:scopeNote,Non-Normative,deprecated_term
+AllConnections,rdf:type,owl:NamedIndividual,deprecated_term
+AllConnections,rdf:type,skos:Concept,deprecated_term
+AllConnections,rdf:type,PartyScope,deprecated_term
+AllConnections,rdfs:isDefinedBy,,deprecated_term
+AllConnections,rdfs:label,All First-Level Connections,deprecated_term
+AllConnections,owl:deprecated,true,deprecated_term
+AllConnections,skos:definition,Specifies that the scope of the relationship is all of the first-level connections of the Party.,deprecated_term
+AllConnections,skos:note,"For example, may be used to indicate all “friends” of the Party. Note that “group” scope is also assumed.",deprecated_term
+AllConnections,skos:scopeNote,Non-Normative,deprecated_term
+AllGroups,rdf:type,owl:NamedIndividual,deprecated_term
+AllGroups,rdf:type,skos:Concept,deprecated_term
+AllGroups,rdf:type,PartyScope,deprecated_term
+AllGroups,rdfs:isDefinedBy,,deprecated_term
+AllGroups,rdfs:label,All Group Connections,deprecated_term
+AllGroups,owl:deprecated,true,deprecated_term
+AllGroups,skos:definition,Specifies that the scope of the relationship is all of the group connections of the Party.,deprecated_term
+AllGroups,skos:note,"For example, may be used to indicate all groups that the Party is a member of. Note that “group” scope is also assumed.",deprecated_term
+AllGroups,skos:scopeNote,Non-Normative,deprecated_term
+Assertion,rdf:type,rdfs:Class,annotation_or_structural_metadata
+Assertion,rdf:type,owl:Class,candidate
+Assertion,rdf:type,skos:Concept,annotation_or_structural_metadata
+Assertion,rdfs:isDefinedBy,,annotation_or_structural_metadata
+Assertion,rdfs:label,Assertion,annotation_or_structural_metadata
+Assertion,rdfs:subClassOf,Policy,candidate
+Assertion,owl:disjointWith,Offer,annotation_or_structural_metadata
+Assertion,owl:disjointWith,Privacy,annotation_or_structural_metadata
+Assertion,owl:disjointWith,Request,annotation_or_structural_metadata
+Assertion,owl:disjointWith,Ticket,annotation_or_structural_metadata
+Assertion,skos:definition,A Policy that asserts a Rule over an Asset from parties.,annotation_or_structural_metadata
+Assertion,skos:note,"For example, a party (an assignee or assigner) can claim what terms they have over an Asset. An Assertion Policy does not grant such permissions/prohibitions but only asserts the parties claims. An Assetion Policy  MUST contain a target Asset, a Party with any functional role, and at least one of a Permission or Prohibition rule.",annotation_or_structural_metadata
+Assertion,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+Asset,rdf:type,rdfs:Class,annotation_or_structural_metadata
+Asset,rdf:type,owl:Class,candidate
+Asset,rdf:type,skos:Concept,annotation_or_structural_metadata
+Asset,rdfs:isDefinedBy,,annotation_or_structural_metadata
+Asset,rdfs:label,Asset,annotation_or_structural_metadata
+Asset,skos:definition,A resource or a collection of resources that are the subject of a Rule.,annotation_or_structural_metadata
+Asset,skos:note,"The Asset entity can be any form of identifiable resource, such as data/information, content/media, applications, or services. Furthermore, it can be used to represent other Asset entities that are needed to undertake the Policy expression, such as with the Duty entity. To describe more details about the Asset, it is recommended to use Dublin Core [[dcterms]] elements or other content metadata.",annotation_or_structural_metadata
+AssetCollection,rdf:type,rdfs:Class,annotation_or_structural_metadata
+AssetCollection,rdf:type,owl:Class,candidate
+AssetCollection,rdf:type,skos:Concept,annotation_or_structural_metadata
+AssetCollection,rdfs:isDefinedBy,,annotation_or_structural_metadata
+AssetCollection,rdfs:label,Asset Collection,annotation_or_structural_metadata
+AssetCollection,rdfs:subClassOf,Asset,candidate
+AssetCollection,skos:definition,An Asset that is collection of individual resources,annotation_or_structural_metadata
+AssetScope,rdf:type,rdfs:Class,deprecated_term
+AssetScope,rdf:type,owl:Class,deprecated_term
+AssetScope,rdf:type,skos:Concept,deprecated_term
+AssetScope,rdfs:isDefinedBy,,deprecated_term
+AssetScope,rdfs:label,Asset Scope,deprecated_term
+AssetScope,owl:deprecated,true,deprecated_term
+AssetScope,skos:definition,Scopes for Asset Scope expressions.,deprecated_term
+AssetScope,skos:note,Instances of the AssetScope class represent the terms for the scope property of Assets.,deprecated_term
+ConflictTerm,rdf:type,rdfs:Class,annotation_or_structural_metadata
+ConflictTerm,rdf:type,owl:Class,candidate
+ConflictTerm,rdf:type,skos:Concept,annotation_or_structural_metadata
+ConflictTerm,rdfs:isDefinedBy,,annotation_or_structural_metadata
+ConflictTerm,rdfs:label,Conflict Strategy Preference,annotation_or_structural_metadata
+ConflictTerm,skos:definition,Used to establish strategies to resolve conflicts that arise from the merging of Policies or conflicts between Permissions and Prohibitions in the same Policy.,annotation_or_structural_metadata
+ConflictTerm,skos:note,Instances of ConflictTerm describe strategies for resolving conflicts.,annotation_or_structural_metadata
+Constraint,rdf:type,rdfs:Class,annotation_or_structural_metadata
+Constraint,rdf:type,owl:Class,candidate
+Constraint,rdf:type,skos:Concept,annotation_or_structural_metadata
+Constraint,rdfs:isDefinedBy,,annotation_or_structural_metadata
+Constraint,rdfs:label,Constraint,annotation_or_structural_metadata
+Constraint,skos:definition,A boolean expression that refines the semantics of an Action and Party/Asset Collection or declare the conditions applicable to a Rule.,annotation_or_structural_metadata
+Duty,rdf:type,rdfs:Class,annotation_or_structural_metadata
+Duty,rdf:type,owl:Class,candidate
+Duty,rdf:type,skos:Concept,annotation_or_structural_metadata
+Duty,rdfs:isDefinedBy,,annotation_or_structural_metadata
+Duty,rdfs:label,Duty,annotation_or_structural_metadata
+Duty,rdfs:subClassOf,Rule,candidate
+Duty,owl:disjointWith,Permission,annotation_or_structural_metadata
+Duty,owl:disjointWith,Prohibition,annotation_or_structural_metadata
+Duty,skos:definition,The obligation to perform an Action,annotation_or_structural_metadata
+Group,rdf:type,owl:NamedIndividual,deprecated_term
+Group,rdf:type,skos:Concept,deprecated_term
+Group,rdf:type,PartyScope,deprecated_term
+Group,rdfs:isDefinedBy,,deprecated_term
+Group,rdfs:label,Group,deprecated_term
+Group,owl:deprecated,true,deprecated_term
+Group,skos:definition,Specifies that the scope of the relationship is the defined group with multiple individual members.,deprecated_term
+Group,skos:scopeNote,Non-Normative,deprecated_term
+Individual,rdf:type,owl:NamedIndividual,deprecated_term
+Individual,rdf:type,skos:Concept,deprecated_term
+Individual,rdf:type,PartyScope,deprecated_term
+Individual,rdfs:isDefinedBy,,deprecated_term
+Individual,rdfs:label,Individual,deprecated_term
+Individual,owl:deprecated,true,deprecated_term
+Individual,skos:definition,Specifies that the scope of the relationship is the single Party individual.,deprecated_term
+LeftOperand,rdf:type,rdfs:Class,annotation_or_structural_metadata
+LeftOperand,rdf:type,owl:Class,candidate
+LeftOperand,rdf:type,skos:Concept,annotation_or_structural_metadata
+LeftOperand,rdfs:isDefinedBy,,annotation_or_structural_metadata
+LeftOperand,rdfs:label,Left Operand,annotation_or_structural_metadata
+LeftOperand,skos:definition,Left operand for a constraint expression.,annotation_or_structural_metadata
+LeftOperand,skos:note,Instances of the LeftOperand class are used as the leftOperand of a Constraint.,annotation_or_structural_metadata
+LogicalConstraint,rdf:type,rdfs:Class,annotation_or_structural_metadata
+LogicalConstraint,rdf:type,owl:Class,candidate
+LogicalConstraint,rdf:type,skos:Concept,annotation_or_structural_metadata
+LogicalConstraint,rdfs:isDefinedBy,,annotation_or_structural_metadata
+LogicalConstraint,rdfs:label,Logical Constraint,annotation_or_structural_metadata
+LogicalConstraint,skos:definition,A logical expression that refines the semantics of an Action and Party/Asset Collection or declare the conditions applicable to a Rule.,annotation_or_structural_metadata
+Offer,rdf:type,rdfs:Class,annotation_or_structural_metadata
+Offer,rdf:type,owl:Class,candidate
+Offer,rdf:type,skos:Concept,annotation_or_structural_metadata
+Offer,rdfs:isDefinedBy,,annotation_or_structural_metadata
+Offer,rdfs:label,Offer,annotation_or_structural_metadata
+Offer,rdfs:subClassOf,Policy,candidate
+Offer,owl:disjointWith,Agreement,annotation_or_structural_metadata
+Offer,owl:disjointWith,Assertion,annotation_or_structural_metadata
+Offer,owl:disjointWith,Privacy,annotation_or_structural_metadata
+Offer,owl:disjointWith,Request,annotation_or_structural_metadata
+Offer,owl:disjointWith,Ticket,annotation_or_structural_metadata
+Offer,skos:definition,A Policy that proposes a Rule over an Asset from an assigner.,annotation_or_structural_metadata
+Offer,skos:note,"An Offer Policy MUST contain at least one Permission or Prohibition rule and a Party with Assigner function (in the same Permission or Prohibition). The Offer Policy MAY contain a Party with Assignee function, but MUST not grant any privileges to that Party.",annotation_or_structural_metadata
+Operator,rdf:type,rdfs:Class,annotation_or_structural_metadata
+Operator,rdf:type,owl:Class,candidate
+Operator,rdf:type,skos:Concept,annotation_or_structural_metadata
+Operator,rdfs:isDefinedBy,,annotation_or_structural_metadata
+Operator,rdfs:label,Operator,annotation_or_structural_metadata
+Operator,skos:definition,Operator for constraint expression.,annotation_or_structural_metadata
+Operator,skos:note,Instances of the Operator class representing relational operators.,annotation_or_structural_metadata
+Party,rdf:type,rdfs:Class,annotation_or_structural_metadata
+Party,rdf:type,owl:Class,candidate
+Party,rdf:type,skos:Concept,annotation_or_structural_metadata
+Party,rdfs:isDefinedBy,,annotation_or_structural_metadata
+Party,rdfs:label,Party,annotation_or_structural_metadata
+Party,rdfs:subClassOf,"unionOf(http://www.w3.org/2006/vcard/ns#Agent, http://www.w3.org/2006/vcard/ns#Individual, http://www.w3.org/2006/vcard/ns#Organization, http://xmlns.com/foaf/0.1/Agent, http://xmlns.com/foaf/0.1/Organization, http://xmlns.com/foaf/0.1/Person, schema:Organization, schema:Person)",external_or_complex_superclass
+Party,skos:definition,An entity or a collection of entities that undertake Roles in a Rule.,annotation_or_structural_metadata
+Party,skos:note,"The Party entity could be a person, group of people, organisation, or agent. An agent is a person or thing that takes an active role or produces a specified effect. To describe more details about the Party, it is recommended to use W3C vCard Ontology [[vcard-rdf]] or FOAF Vocabulary [[foaf]].",annotation_or_structural_metadata
+PartyCollection,rdf:type,rdfs:Class,annotation_or_structural_metadata
+PartyCollection,rdf:type,owl:Class,candidate
+PartyCollection,rdf:type,skos:Concept,annotation_or_structural_metadata
+PartyCollection,rdfs:isDefinedBy,,annotation_or_structural_metadata
+PartyCollection,rdfs:label,Party Collection,annotation_or_structural_metadata
+PartyCollection,rdfs:subClassOf,Party,candidate
+PartyCollection,skos:definition,A Party that is a group of individual entities,annotation_or_structural_metadata
+PartyScope,rdf:type,rdfs:Class,deprecated_term
+PartyScope,rdf:type,owl:Class,deprecated_term
+PartyScope,rdf:type,skos:Concept,deprecated_term
+PartyScope,rdfs:isDefinedBy,,deprecated_term
+PartyScope,rdfs:label,Party Scope,deprecated_term
+PartyScope,owl:deprecated,true,deprecated_term
+PartyScope,skos:definition,Scopes for Party Scope expressions.,deprecated_term
+PartyScope,skos:note,Instances of the PartyScope class represent the terms for the scope property of Parties.,deprecated_term
+Permission,rdf:type,rdfs:Class,annotation_or_structural_metadata
+Permission,rdf:type,owl:Class,candidate
+Permission,rdf:type,skos:Concept,annotation_or_structural_metadata
+Permission,rdfs:isDefinedBy,,annotation_or_structural_metadata
+Permission,rdfs:label,Permission,annotation_or_structural_metadata
+Permission,rdfs:subClassOf,Rule,candidate
+Permission,owl:disjointWith,Duty,annotation_or_structural_metadata
+Permission,owl:disjointWith,Prohibition,annotation_or_structural_metadata
+Permission,skos:definition,The ability to perform an Action over an Asset.,annotation_or_structural_metadata
+Policy,rdf:type,rdfs:Class,annotation_or_structural_metadata
+Policy,rdf:type,owl:Class,candidate
+Policy,rdf:type,skos:Concept,annotation_or_structural_metadata
+Policy,rdfs:isDefinedBy,,annotation_or_structural_metadata
+Policy,rdfs:label,Policy,annotation_or_structural_metadata
+Policy,skos:definition,A non-empty group of Permissions and/or Prohibitions.,annotation_or_structural_metadata
+Policy,skos:note,A Policy may contain multiple Rules.,annotation_or_structural_metadata
+Privacy,rdf:type,rdfs:Class,annotation_or_structural_metadata
+Privacy,rdf:type,owl:Class,candidate
+Privacy,rdf:type,skos:Concept,annotation_or_structural_metadata
+Privacy,rdfs:isDefinedBy,,annotation_or_structural_metadata
+Privacy,rdfs:label,Privacy Policy,annotation_or_structural_metadata
+Privacy,rdfs:subClassOf,Policy,candidate
+Privacy,owl:disjointWith,Agreement,annotation_or_structural_metadata
+Privacy,owl:disjointWith,Assertion,annotation_or_structural_metadata
+Privacy,owl:disjointWith,Offer,annotation_or_structural_metadata
+Privacy,owl:disjointWith,Request,annotation_or_structural_metadata
+Privacy,owl:disjointWith,Ticket,annotation_or_structural_metadata
+Privacy,skos:definition,A Policy that expresses a Rule over an Asset containing personal information.,annotation_or_structural_metadata
+Privacy,skos:note,"A Privacy Policy  MUST contain a target Asset, a Party with Assigner  is, a Party with Assignee function, and at least one of a Permission or Prohibition rule that MUST include a Duty. The target Asset SHOULD contain or relate to personal information about the Assignee. The Duty MUST describe obligations on the Assigner about managing the Asset. The Assignee is being granted the terms of the Privacy policy from the Assigner.",annotation_or_structural_metadata
+Privacy,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+Prohibition,rdf:type,rdfs:Class,annotation_or_structural_metadata
+Prohibition,rdf:type,owl:Class,candidate
+Prohibition,rdf:type,skos:Concept,annotation_or_structural_metadata
+Prohibition,rdfs:isDefinedBy,,annotation_or_structural_metadata
+Prohibition,rdfs:label,Prohibition,annotation_or_structural_metadata
+Prohibition,rdfs:subClassOf,Rule,candidate
+Prohibition,owl:disjointWith,Duty,annotation_or_structural_metadata
+Prohibition,owl:disjointWith,Permission,annotation_or_structural_metadata
+Prohibition,skos:definition,The inability to perform an Action over an Asset.,annotation_or_structural_metadata
+Request,rdf:type,rdfs:Class,annotation_or_structural_metadata
+Request,rdf:type,owl:Class,candidate
+Request,rdf:type,skos:Concept,annotation_or_structural_metadata
+Request,rdfs:isDefinedBy,,annotation_or_structural_metadata
+Request,rdfs:label,Request,annotation_or_structural_metadata
+Request,rdfs:subClassOf,Policy,candidate
+Request,owl:disjointWith,Agreement,annotation_or_structural_metadata
+Request,owl:disjointWith,Assertion,annotation_or_structural_metadata
+Request,owl:disjointWith,Offer,annotation_or_structural_metadata
+Request,owl:disjointWith,Privacy,annotation_or_structural_metadata
+Request,owl:disjointWith,Ticket,annotation_or_structural_metadata
+Request,skos:definition,A Policy that proposes a Rule over an Asset from an assignee.,annotation_or_structural_metadata
+Request,skos:note,"A Request Policy  MUST contain a target Asset, a Party with Assignee function, and at least one of a Permission or Prohibition rule. The Request MAY also contain the Party with Assigner function if this is known. No privileges are granted to any Party.",annotation_or_structural_metadata
+Request,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+RightOperand,rdf:type,rdfs:Class,annotation_or_structural_metadata
+RightOperand,rdf:type,owl:Class,candidate
+RightOperand,rdf:type,skos:Concept,annotation_or_structural_metadata
+RightOperand,rdfs:isDefinedBy,,annotation_or_structural_metadata
+RightOperand,rdfs:label,Right Operand,annotation_or_structural_metadata
+RightOperand,skos:definition,Right operand for constraint expression.,annotation_or_structural_metadata
+RightOperand,skos:note,Instances of the RightOperand class are used as the rightOperand of a Constraint.,annotation_or_structural_metadata
+Rule,rdf:type,rdfs:Class,annotation_or_structural_metadata
+Rule,rdf:type,owl:Class,candidate
+Rule,rdf:type,skos:Concept,annotation_or_structural_metadata
+Rule,rdfs:isDefinedBy,,annotation_or_structural_metadata
+Rule,rdfs:label,Rule,annotation_or_structural_metadata
+Rule,skos:definition,"An abstract concept that represents the common characteristics of Permissions, Prohibitions, and Duties.",annotation_or_structural_metadata
+Rule,skos:note,Rule is an abstract concept.,annotation_or_structural_metadata
+Set,rdf:type,rdfs:Class,annotation_or_structural_metadata
+Set,rdf:type,owl:Class,candidate
+Set,rdf:type,skos:Concept,annotation_or_structural_metadata
+Set,rdfs:isDefinedBy,,annotation_or_structural_metadata
+Set,rdfs:label,Set,annotation_or_structural_metadata
+Set,rdfs:subClassOf,Policy,candidate
+Set,owl:disjointWith,Agreement,annotation_or_structural_metadata
+Set,owl:disjointWith,Assertion,annotation_or_structural_metadata
+Set,owl:disjointWith,Offer,annotation_or_structural_metadata
+Set,owl:disjointWith,Privacy,annotation_or_structural_metadata
+Set,owl:disjointWith,Request,annotation_or_structural_metadata
+Set,owl:disjointWith,Ticket,annotation_or_structural_metadata
+Set,skos:definition,A Policy that expresses a Rule over an Asset.,annotation_or_structural_metadata
+Set,skos:note,"A Set Policy MUST contain a target Asset, and at least one Rule. A Set Policy is the default Policy subclass. The Set is aimed at scenarios where there is an open criteria for the semantics of the policy expressions and typically refined by other systems/profiles that process the information at a later time. No privileges are granted to any Party (if defined).",annotation_or_structural_metadata
+Ticket,rdf:type,rdfs:Class,annotation_or_structural_metadata
+Ticket,rdf:type,owl:Class,candidate
+Ticket,rdf:type,skos:Concept,annotation_or_structural_metadata
+Ticket,rdfs:isDefinedBy,,annotation_or_structural_metadata
+Ticket,rdfs:label,Ticket,annotation_or_structural_metadata
+Ticket,rdfs:subClassOf,Policy,candidate
+Ticket,owl:disjointWith,Agreement,annotation_or_structural_metadata
+Ticket,owl:disjointWith,Assertion,annotation_or_structural_metadata
+Ticket,owl:disjointWith,Offer,annotation_or_structural_metadata
+Ticket,owl:disjointWith,Privacy,annotation_or_structural_metadata
+Ticket,owl:disjointWith,Request,annotation_or_structural_metadata
+Ticket,skos:definition,A Policy that grants the holder a Rule over an Asset from an assigner.,annotation_or_structural_metadata
+Ticket,skos:note,A Ticket Policy MUST contain a target Asset and at least one of a Permission or Prohibition rule.  The Ticket MAY contain the Party with Assigner function and MUST NOT contain an Assignee. The Ticket Policy will grant the terms of the Policy to the holder of that Ticket. The holder of the Ticket MAY remain unknown or MAY have to be identified at some later stage.,annotation_or_structural_metadata
+Ticket,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+UndefinedTerm,rdf:type,rdfs:Class,deprecated_term
+UndefinedTerm,rdf:type,owl:Class,deprecated_term
+UndefinedTerm,rdf:type,skos:Concept,deprecated_term
+UndefinedTerm,rdfs:isDefinedBy,,deprecated_term
+UndefinedTerm,rdfs:label,Undefined Term,deprecated_term
+UndefinedTerm,owl:deprecated,true,deprecated_term
+UndefinedTerm,skos:definition,Is used to indicate how to support Actions that are not part of any vocabulary or profile in the policy expression system.,deprecated_term
+UndefinedTerm,skos:note,Instances of UndefinedTerm describe strategies for processing unsupported actions.,deprecated_term
+absolutePosition,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+absolutePosition,rdf:type,skos:Concept,annotation_or_structural_metadata
+absolutePosition,rdf:type,LeftOperand,controlled_vocabulary_membership_not_class_declaration
+absolutePosition,rdfs:isDefinedBy,,annotation_or_structural_metadata
+absolutePosition,rdfs:label,Absolute Asset Position,annotation_or_structural_metadata
+absolutePosition,skos:definition,A point in space or time defined with absolute coordinates for the positioning of the target Asset.,annotation_or_structural_metadata
+absolutePosition,skos:note,Example: The upper left corner of a picture may be constrained to a specific position of the canvas rendering it.,annotation_or_structural_metadata
+absolutePosition,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+absoluteSize,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+absoluteSize,rdf:type,skos:Concept,annotation_or_structural_metadata
+absoluteSize,rdf:type,LeftOperand,controlled_vocabulary_membership_not_class_declaration
+absoluteSize,rdfs:isDefinedBy,,annotation_or_structural_metadata
+absoluteSize,rdfs:label,Absolute Asset Size,annotation_or_structural_metadata
+absoluteSize,skos:definition,Measure(s) of one or two axes for 2D-objects or measure(s) of one to tree axes for 3D-objects of the target Asset.,annotation_or_structural_metadata
+absoluteSize,skos:note,Example: The image can be resized in width to a maximum of 1000px.,annotation_or_structural_metadata
+absoluteSize,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+absoluteSpatialPosition,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+absoluteSpatialPosition,rdf:type,skos:Concept,annotation_or_structural_metadata
+absoluteSpatialPosition,rdf:type,LeftOperand,controlled_vocabulary_membership_not_class_declaration
+absoluteSpatialPosition,rdfs:isDefinedBy,,annotation_or_structural_metadata
+absoluteSpatialPosition,rdfs:label,Absolute Spatial Asset Position,annotation_or_structural_metadata
+absoluteSpatialPosition,skos:broader,absolutePosition,annotation_or_structural_metadata
+absoluteSpatialPosition,skos:definition,The absolute spatial positions of four corners of a rectangle on a 2D-canvas or the eight corners of a cuboid in a 3D-space for the target Asset to fit.,annotation_or_structural_metadata
+absoluteSpatialPosition,skos:note,Example: The upper left corner of a picture may be constrained to a specific position of the canvas rendering it. Note: see also the Left Operand Relative Spatial Asset Position. ,annotation_or_structural_metadata
+absoluteSpatialPosition,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+absoluteTemporalPosition,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+absoluteTemporalPosition,rdf:type,skos:Concept,annotation_or_structural_metadata
+absoluteTemporalPosition,rdf:type,LeftOperand,controlled_vocabulary_membership_not_class_declaration
+absoluteTemporalPosition,rdfs:isDefinedBy,,annotation_or_structural_metadata
+absoluteTemporalPosition,rdfs:label,Absolute Temporal Asset Position,annotation_or_structural_metadata
+absoluteTemporalPosition,skos:broader,absolutePosition,annotation_or_structural_metadata
+absoluteTemporalPosition,skos:definition,The absolute temporal positions in a media stream the target Asset has to fit.,annotation_or_structural_metadata
+absoluteTemporalPosition,skos:note,Use with Actions including the target Asset in a larger media stream. The fragment part of a Media Fragment URI (https://www.w3.org/TR/media-frags/) may be used for the right operand. See the Left Operand realativeTemporalPosition. <br />Example: The MP3 music file must be positioned between second 192 and 250 of the temporal length of a stream.,annotation_or_structural_metadata
+absoluteTemporalPosition,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+acceptTracking,rdf:type,skos:Concept,annotation_or_structural_metadata
+acceptTracking,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+acceptTracking,rdfs:isDefinedBy,,annotation_or_structural_metadata
+acceptTracking,rdfs:label,Accept Tracking,annotation_or_structural_metadata
+acceptTracking,skos:definition,To accept that the use of the Asset may be tracked.,annotation_or_structural_metadata
+acceptTracking,skos:note,"The collected information may be tracked by the Assigner, or may link to a Party with the role 'trackingParty' function.",annotation_or_structural_metadata
+acceptTracking,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+acceptTracking,includedIn,use,candidate
+action,rdf:type,rdf:Property,annotation_or_structural_metadata
+action,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+action,rdf:type,skos:Concept,annotation_or_structural_metadata
+action,rdfs:domain,"unionOf(Policy, Rule)",candidate
+action,rdfs:isDefinedBy,,annotation_or_structural_metadata
+action,rdfs:label,Has Action,annotation_or_structural_metadata
+action,rdfs:range,Action,candidate
+action,skos:definition,The operation relating to the Asset for which the Rule is being subjected.,annotation_or_structural_metadata
+adHocShare,rdf:type,skos:Concept,deprecated_term
+adHocShare,rdf:type,Action,deprecated_term
+adHocShare,rdfs:isDefinedBy,,deprecated_term
+adHocShare,rdfs:label,Ad-hoc sharing,deprecated_term
+adHocShare,owl:deprecated,true,deprecated_term
+adHocShare,skos:definition,The act of sharing the asset to parties in close proximity to the owner.,deprecated_term
+adHocShare,skos:note,This original term and URI from the OMA specification should be used: http://www.openmobilealliance.com/oma-dd/adhoc-share .,deprecated_term
+aggregate,rdf:type,skos:Concept,annotation_or_structural_metadata
+aggregate,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+aggregate,rdfs:isDefinedBy,,annotation_or_structural_metadata
+aggregate,rdfs:label,Aggregate,annotation_or_structural_metadata
+aggregate,skos:definition,To use the Asset or parts of it as part of a composite collection.,annotation_or_structural_metadata
+aggregate,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+aggregate,includedIn,use,candidate
+and,rdf:type,rdf:Property,annotation_or_structural_metadata
+and,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+and,rdf:type,skos:Concept,annotation_or_structural_metadata
+and,rdfs:isDefinedBy,,annotation_or_structural_metadata
+and,rdfs:label,And,annotation_or_structural_metadata
+and,rdfs:subPropertyOf,operand,property_taxonomy_not_pilot_target
+and,skos:definition,The relation is satisfied when all of the Constraints are satisfied.,annotation_or_structural_metadata
+and,skos:note,"This property MUST only be used for Logical Constraints, and the list of operand values MUST be Constraint instances.",annotation_or_structural_metadata
+andSequence,rdf:type,rdf:Property,annotation_or_structural_metadata
+andSequence,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+andSequence,rdf:type,skos:Concept,annotation_or_structural_metadata
+andSequence,rdfs:isDefinedBy,,annotation_or_structural_metadata
+andSequence,rdfs:label,And Sequence,annotation_or_structural_metadata
+andSequence,rdfs:subPropertyOf,operand,property_taxonomy_not_pilot_target
+andSequence,skos:definition,The relation is satisfied when each of the Constraints are satisfied in the order specified.,annotation_or_structural_metadata
+andSequence,skos:note,"This property MUST only be used for Logical Constraints, and the list of operand values MUST be Constraint instances. The order of the list MUST be preserved. The andSequence operator is an example where there may be temporal conditional requirements between the operands. This may lead to situations where the outcome is unresolvable, such as deadlock if one of the Constraints is unable to be satisfied. ODRL Processing systems SHOULD plan for these scenarios and implement mechanisms to resolve them.",annotation_or_structural_metadata
+annotate,rdf:type,skos:Concept,annotation_or_structural_metadata
+annotate,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+annotate,rdfs:isDefinedBy,,annotation_or_structural_metadata
+annotate,rdfs:label,Annotate,annotation_or_structural_metadata
+annotate,skos:definition,To add explanatory notations/commentaries to the Asset without modifying the Asset in any other way.,annotation_or_structural_metadata
+annotate,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+annotate,includedIn,use,candidate
+anonymize,rdf:type,skos:Concept,annotation_or_structural_metadata
+anonymize,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+anonymize,rdfs:isDefinedBy,,annotation_or_structural_metadata
+anonymize,rdfs:label,Anonymize,annotation_or_structural_metadata
+anonymize,skos:definition,To anonymize all or parts of the Asset.,annotation_or_structural_metadata
+anonymize,skos:note,"For example, to remove identifying particulars for statistical or for other comparable purposes, or to use the Asset without stating the author/source.",annotation_or_structural_metadata
+anonymize,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+anonymize,includedIn,use,candidate
+append,rdf:type,skos:Concept,deprecated_term
+append,rdf:type,Action,deprecated_term
+append,rdfs:isDefinedBy,,deprecated_term
+append,rdfs:label,Append,deprecated_term
+append,owl:deprecated,true,deprecated_term
+append,skos:definition,The act of adding to the end of an asset.,deprecated_term
+append,skos:exactMatch,modify,deprecated_term
+appendTo,rdf:type,skos:Concept,deprecated_term
+appendTo,rdf:type,Action,deprecated_term
+appendTo,rdfs:isDefinedBy,,deprecated_term
+appendTo,rdfs:label,Append To,deprecated_term
+appendTo,owl:deprecated,true,deprecated_term
+appendTo,skos:definition,The act of appending data to the Asset without modifying the Asset in any other way.,deprecated_term
+appendTo,skos:exactMatch,modify,deprecated_term
+archive,rdf:type,skos:Concept,annotation_or_structural_metadata
+archive,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+archive,rdfs:isDefinedBy,,annotation_or_structural_metadata
+archive,rdfs:label,Archive,annotation_or_structural_metadata
+archive,skos:definition,To store the Asset (in a non-transient form).,annotation_or_structural_metadata
+archive,skos:note,Temporal constraints may be used for temporal conditions.,annotation_or_structural_metadata
+archive,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+archive,includedIn,use,candidate
+assignee,rdf:type,rdf:Property,annotation_or_structural_metadata
+assignee,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+assignee,rdf:type,skos:Concept,annotation_or_structural_metadata
+assignee,rdfs:domain,"unionOf(Policy, Rule)",candidate
+assignee,rdfs:isDefinedBy,,annotation_or_structural_metadata
+assignee,rdfs:label,Assignee,annotation_or_structural_metadata
+assignee,rdfs:range,Party,candidate
+assignee,rdfs:subPropertyOf,function,property_taxonomy_not_pilot_target
+assignee,skos:definition,The Party is the recipient of the Rule.,annotation_or_structural_metadata
+assigneeOf,rdf:type,rdf:Property,annotation_or_structural_metadata
+assigneeOf,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+assigneeOf,rdf:type,skos:Concept,annotation_or_structural_metadata
+assigneeOf,rdfs:domain,Party,candidate
+assigneeOf,rdfs:isDefinedBy,,annotation_or_structural_metadata
+assigneeOf,rdfs:label,Assignee Of,annotation_or_structural_metadata
+assigneeOf,rdfs:range,Policy,candidate
+assigneeOf,skos:definition,Identifies an ODRL Policy for which the identified Party undertakes the assignee functional role.,annotation_or_structural_metadata
+assigneeOf,skos:note,"When assigneeOf has been asserted between a metadata expression and an ODRL Policy, the Party being identified MUST be inferred to undertake the assignee functional role of all the Rules of that Policy.",annotation_or_structural_metadata
+assigner,rdf:type,rdf:Property,annotation_or_structural_metadata
+assigner,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+assigner,rdf:type,skos:Concept,annotation_or_structural_metadata
+assigner,rdfs:domain,"unionOf(Policy, Rule)",candidate
+assigner,rdfs:isDefinedBy,,annotation_or_structural_metadata
+assigner,rdfs:label,Assigner,annotation_or_structural_metadata
+assigner,rdfs:range,Party,candidate
+assigner,rdfs:subPropertyOf,function,property_taxonomy_not_pilot_target
+assigner,skos:definition,The Party is the issuer of the Rule.,annotation_or_structural_metadata
+assignerOf,rdf:type,rdf:Property,annotation_or_structural_metadata
+assignerOf,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+assignerOf,rdf:type,skos:Concept,annotation_or_structural_metadata
+assignerOf,rdfs:domain,Party,candidate
+assignerOf,rdfs:isDefinedBy,,annotation_or_structural_metadata
+assignerOf,rdfs:label,Assigner Of,annotation_or_structural_metadata
+assignerOf,rdfs:range,Policy,candidate
+assignerOf,skos:definition,Identifies an ODRL Policy for which the identified Party undertakes the assigner functional role.,annotation_or_structural_metadata
+assignerOf,skos:note,"When assignerOf has been asserted between a metadata expression and an ODRL Policy, the Party being identified MUST be inferred to undertake the assigner functional role of all the Rules of that Policy.",annotation_or_structural_metadata
+attachPolicy,rdf:type,skos:Concept,deprecated_term
+attachPolicy,rdf:type,Action,deprecated_term
+attachPolicy,rdfs:isDefinedBy,,deprecated_term
+attachPolicy,rdfs:label,Attach policy,deprecated_term
+attachPolicy,owl:deprecated,true,deprecated_term
+attachPolicy,skos:definition,The act of keeping the policy notice with the asset.,deprecated_term
+attachPolicy,skos:exactMatch,http://creativecommons.org/ns#Notice,deprecated_term
+attachSource,rdf:type,skos:Concept,deprecated_term
+attachSource,rdf:type,Action,deprecated_term
+attachSource,rdfs:isDefinedBy,,deprecated_term
+attachSource,rdfs:label,Attach source,deprecated_term
+attachSource,owl:deprecated,true,deprecated_term
+attachSource,skos:definition,The act of attaching the source of the asset and its derivatives.,deprecated_term
+attachSource,skos:exactMatch,http://creativecommons.org/ns#SourceCode,deprecated_term
+attribute,rdf:type,skos:Concept,annotation_or_structural_metadata
+attribute,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+attribute,rdfs:isDefinedBy,,annotation_or_structural_metadata
+attribute,rdfs:label,Attribute,annotation_or_structural_metadata
+attribute,skos:definition,To attribute the use of the Asset.,annotation_or_structural_metadata
+attribute,skos:note,May link to an Asset with the attribution information. May link to a Party with the  role “attributedParty” function.,annotation_or_structural_metadata
+attribute,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+attribute,includedIn,use,candidate
+attributedParty,rdf:type,rdf:Property,annotation_or_structural_metadata
+attributedParty,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+attributedParty,rdf:type,skos:Concept,annotation_or_structural_metadata
+attributedParty,rdfs:isDefinedBy,,annotation_or_structural_metadata
+attributedParty,rdfs:label,Attributed Party,annotation_or_structural_metadata
+attributedParty,rdfs:subPropertyOf,function,property_taxonomy_not_pilot_target
+attributedParty,skos:definition,The Party to be attributed.,annotation_or_structural_metadata
+attributedParty,skos:note,Maybe specified as part of the attribute action.,annotation_or_structural_metadata
+attributedParty,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+attributingParty,rdf:type,rdf:Property,annotation_or_structural_metadata
+attributingParty,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+attributingParty,rdf:type,skos:Concept,annotation_or_structural_metadata
+attributingParty,rdfs:isDefinedBy,,annotation_or_structural_metadata
+attributingParty,rdfs:label,Attributing Party,annotation_or_structural_metadata
+attributingParty,rdfs:subPropertyOf,function,property_taxonomy_not_pilot_target
+attributingParty,skos:definition,The Party who undertakes the attribution.,annotation_or_structural_metadata
+attributingParty,skos:note,Maybe specified as part of the attribute action.,annotation_or_structural_metadata
+attributingParty,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+commercialize,rdf:type,skos:Concept,deprecated_term
+commercialize,rdf:type,Action,deprecated_term
+commercialize,rdfs:isDefinedBy,,deprecated_term
+commercialize,rdfs:label,Commercialize,deprecated_term
+commercialize,owl:deprecated,true,deprecated_term
+commercialize,skos:definition,The act of using the asset in a business environment.,deprecated_term
+commercialize,skos:exactMatch,http://creativecommons.org/ns#CommercialUse,deprecated_term
+compensate,rdf:type,skos:Concept,annotation_or_structural_metadata
+compensate,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+compensate,rdfs:isDefinedBy,,annotation_or_structural_metadata
+compensate,rdfs:label,Compensate,annotation_or_structural_metadata
+compensate,skos:definition,"To compensate by transfer of some amount of value, if defined, for using or selling the Asset.",annotation_or_structural_metadata
+compensate,skos:note,"The compensation may use different types of things with a value: (i) the thing is expressed by the value (term) of the Constraint name; (b) the value is expressed by operator, rightOperand, dataType and unit. Typically the assignee will compensate the assigner, but other compensation party roles may be used.",annotation_or_structural_metadata
+compensate,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+compensate,includedIn,use,candidate
+compensatedParty,rdf:type,rdf:Property,annotation_or_structural_metadata
+compensatedParty,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+compensatedParty,rdf:type,skos:Concept,annotation_or_structural_metadata
+compensatedParty,rdfs:isDefinedBy,,annotation_or_structural_metadata
+compensatedParty,rdfs:label,Compensated Party,annotation_or_structural_metadata
+compensatedParty,rdfs:subPropertyOf,function,property_taxonomy_not_pilot_target
+compensatedParty,skos:definition,The Party is the recipient of the compensation.,annotation_or_structural_metadata
+compensatedParty,skos:note,Maybe specified as part of the compensate duty action.,annotation_or_structural_metadata
+compensatedParty,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+compensatingParty,rdf:type,rdf:Property,annotation_or_structural_metadata
+compensatingParty,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+compensatingParty,rdf:type,skos:Concept,annotation_or_structural_metadata
+compensatingParty,rdfs:isDefinedBy,,annotation_or_structural_metadata
+compensatingParty,rdfs:label,Compensating Party,annotation_or_structural_metadata
+compensatingParty,rdfs:subPropertyOf,function,property_taxonomy_not_pilot_target
+compensatingParty,skos:definition,The Party that is the provider of the compensation.,annotation_or_structural_metadata
+compensatingParty,skos:note,Maybe specified as part of the compensate duty action.,annotation_or_structural_metadata
+compensatingParty,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+concurrentUse,rdf:type,skos:Concept,annotation_or_structural_metadata
+concurrentUse,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+concurrentUse,rdfs:isDefinedBy,,annotation_or_structural_metadata
+concurrentUse,rdfs:label,Concurrent Use,annotation_or_structural_metadata
+concurrentUse,skos:definition,To create multiple copies of the Asset that are being concurrently used.,annotation_or_structural_metadata
+concurrentUse,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+concurrentUse,includedIn,use,candidate
+conflict,rdf:type,rdf:Property,annotation_or_structural_metadata
+conflict,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+conflict,rdf:type,skos:Concept,annotation_or_structural_metadata
+conflict,rdfs:domain,Policy,candidate
+conflict,rdfs:isDefinedBy,,annotation_or_structural_metadata
+conflict,rdfs:label,Handle Policy Conflicts,annotation_or_structural_metadata
+conflict,rdfs:range,ConflictTerm,candidate
+conflict,skos:definition,The conflict-resolution strategy for a Policy.,annotation_or_structural_metadata
+conflict,skos:note,"If no strategy is specified, the default is invalid.",annotation_or_structural_metadata
+consentedParty,rdf:type,rdf:Property,annotation_or_structural_metadata
+consentedParty,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+consentedParty,rdf:type,skos:Concept,annotation_or_structural_metadata
+consentedParty,rdfs:isDefinedBy,,annotation_or_structural_metadata
+consentedParty,rdfs:label,Consented Party,annotation_or_structural_metadata
+consentedParty,rdfs:subPropertyOf,function,property_taxonomy_not_pilot_target
+consentedParty,skos:definition,The Party who obtains the consent.,annotation_or_structural_metadata
+consentedParty,skos:note,Maybe specified as part of the obtainConsent action.,annotation_or_structural_metadata
+consentedParty,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+consentingParty,rdf:type,rdf:Property,annotation_or_structural_metadata
+consentingParty,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+consentingParty,rdf:type,skos:Concept,annotation_or_structural_metadata
+consentingParty,rdfs:isDefinedBy,,annotation_or_structural_metadata
+consentingParty,rdfs:label,Consenting Party,annotation_or_structural_metadata
+consentingParty,rdfs:subPropertyOf,function,property_taxonomy_not_pilot_target
+consentingParty,skos:definition,The Party to obtain consent from.,annotation_or_structural_metadata
+consentingParty,skos:note,Maybe specified as part of the obtainConsent action.,annotation_or_structural_metadata
+consentingParty,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+consequence,rdf:type,rdf:Property,annotation_or_structural_metadata
+consequence,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+consequence,rdf:type,skos:Concept,annotation_or_structural_metadata
+consequence,rdfs:domain,Duty,candidate
+consequence,rdfs:isDefinedBy,,annotation_or_structural_metadata
+consequence,rdfs:label,Consequence,annotation_or_structural_metadata
+consequence,rdfs:range,Duty,candidate
+consequence,rdfs:subPropertyOf,failure,property_taxonomy_not_pilot_target
+consequence,skos:definition,"Relates a Duty to another Duty, the latter being a consequence of not fulfilling the former.",annotation_or_structural_metadata
+consequence,skos:note,"The consequence property is utilised to express the repercussions of not fulfilling an agreed Policy obligation or duty for a Permission. If either of these fails to be fulfilled, then this will result in the consequence Duty also becoming a new requirement, meaning that the original obligation or duty, as well as the consequence Duty must all be fulfilled",annotation_or_structural_metadata
+constraint,rdf:type,rdf:Property,annotation_or_structural_metadata
+constraint,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+constraint,rdf:type,skos:Concept,annotation_or_structural_metadata
+constraint,rdfs:domain,"unionOf(Policy, Rule)",candidate
+constraint,rdfs:isDefinedBy,,annotation_or_structural_metadata
+constraint,rdfs:label,Has Constraint,annotation_or_structural_metadata
+constraint,rdfs:range,"unionOf(Constraint, LogicalConstraint)",candidate
+constraint,skos:definition,Constraint applied to a Rule,annotation_or_structural_metadata
+constraint,skos:note,Constraints on Rules are used to determine if a rule is Active or not. Example: the Permission rule is only active during the year 2018.,annotation_or_structural_metadata
+contractedParty,rdf:type,rdf:Property,annotation_or_structural_metadata
+contractedParty,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+contractedParty,rdf:type,skos:Concept,annotation_or_structural_metadata
+contractedParty,rdfs:isDefinedBy,,annotation_or_structural_metadata
+contractedParty,rdfs:label,Contracted Party,annotation_or_structural_metadata
+contractedParty,rdfs:subPropertyOf,function,property_taxonomy_not_pilot_target
+contractedParty,skos:definition,The Party who is being contracted.,annotation_or_structural_metadata
+contractedParty,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+contractingParty,rdf:type,rdf:Property,annotation_or_structural_metadata
+contractingParty,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+contractingParty,rdf:type,skos:Concept,annotation_or_structural_metadata
+contractingParty,rdfs:isDefinedBy,,annotation_or_structural_metadata
+contractingParty,rdfs:label,Contracting Party,annotation_or_structural_metadata
+contractingParty,rdfs:subPropertyOf,function,property_taxonomy_not_pilot_target
+contractingParty,skos:definition,The Party who is offering the contract.,annotation_or_structural_metadata
+contractingParty,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+copy,rdf:type,skos:Concept,deprecated_term
+copy,rdf:type,Action,deprecated_term
+copy,rdfs:isDefinedBy,,deprecated_term
+copy,rdfs:label,Copy,deprecated_term
+copy,owl:deprecated,true,deprecated_term
+copy,owl:sameAs,reproduce,deprecated_term
+copy,skos:definition,The act of making an exact reproduction of the asset.,deprecated_term
+copy,skos:exactMatch,reproduce,deprecated_term
+core,rdf:type,owl:Thing,annotation_or_structural_metadata
+core,rdf:type,skos:Concept,annotation_or_structural_metadata
+core,rdfs:isDefinedBy,,annotation_or_structural_metadata
+core,rdfs:label,ODRL Core Profile,annotation_or_structural_metadata
+core,skos:definition,Identifier for the ODRL Core Profile,annotation_or_structural_metadata
+count,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+count,rdf:type,skos:Concept,annotation_or_structural_metadata
+count,rdf:type,LeftOperand,controlled_vocabulary_membership_not_class_declaration
+count,rdfs:isDefinedBy,,annotation_or_structural_metadata
+count,rdfs:label,Count,annotation_or_structural_metadata
+count,skos:definition,Numeric count of executions of the action of the Rule.,annotation_or_structural_metadata
+count,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+dataType,rdf:type,rdf:Property,annotation_or_structural_metadata
+dataType,rdf:type,skos:Concept,annotation_or_structural_metadata
+dataType,rdfs:domain,Constraint,candidate
+dataType,rdfs:isDefinedBy,,annotation_or_structural_metadata
+dataType,rdfs:label,Datatype,annotation_or_structural_metadata
+dataType,rdfs:range,rdfs:Datatype,candidate
+dataType,skos:definition,The datatype of the value of the rightOperand or rightOperandReference of a Constraint.,annotation_or_structural_metadata
+dataType,skos:note,"In RDF encodings, use of the rdf:datatype MUST be used. In JSON-LD encoding, the use of @type MUST be used.",annotation_or_structural_metadata
+dateTime,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+dateTime,rdf:type,skos:Concept,annotation_or_structural_metadata
+dateTime,rdf:type,LeftOperand,controlled_vocabulary_membership_not_class_declaration
+dateTime,rdfs:isDefinedBy,,annotation_or_structural_metadata
+dateTime,rdfs:label,Datetime,annotation_or_structural_metadata
+dateTime,skos:definition,The date (and optional time and timezone) of exercising the action of the Rule. Right operand value MUST be an xsd:date or xsd:dateTime as defined by [[xmlschema11-2]].,annotation_or_structural_metadata
+dateTime,skos:note,The use of Timezone information is strongly recommended. The Rule may be exercised before (with operator lt/lteq) or after (with operator gt/gteq) the date(time) defined by the Right operand. <br />Example: <code>dateTime gteq 2017-12-31T06:00Z</code> means the Rule can only be exercised after (and including) 6:00AM on the 31st Decemeber 2017 UTC time.,annotation_or_structural_metadata
+dateTime,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+delayPeriod,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+delayPeriod,rdf:type,skos:Concept,annotation_or_structural_metadata
+delayPeriod,rdf:type,LeftOperand,controlled_vocabulary_membership_not_class_declaration
+delayPeriod,rdfs:isDefinedBy,,annotation_or_structural_metadata
+delayPeriod,rdfs:label,Delay Period,annotation_or_structural_metadata
+delayPeriod,skos:definition,A time delay period prior to exercising the action of the Rule. The point in time triggering this period MAY be defined by another temporal Constraint combined by a Logical Constraint (utilising the odrl:andSequence operand). Right operand value MUST be an xsd:duration as defined by [[xmlschema11-2]].,annotation_or_structural_metadata
+delayPeriod,skos:note,"Only the eq, gt, gteq operators SHOULD be used. <br />Example: <code>delayPeriod eq P60M</code> indicates a delay of 60 Minutes before exercising the action.",annotation_or_structural_metadata
+delayPeriod,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+delete,rdf:type,skos:Concept,annotation_or_structural_metadata
+delete,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+delete,rdfs:isDefinedBy,,annotation_or_structural_metadata
+delete,rdfs:label,Delete,annotation_or_structural_metadata
+delete,skos:definition,To permanently remove all copies of the Asset after it has been used.,annotation_or_structural_metadata
+delete,skos:note,Use a constraint to define under which conditions the Asset must be deleted.,annotation_or_structural_metadata
+delete,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+delete,includedIn,use,candidate
+deliveryChannel,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+deliveryChannel,rdf:type,skos:Concept,annotation_or_structural_metadata
+deliveryChannel,rdf:type,LeftOperand,controlled_vocabulary_membership_not_class_declaration
+deliveryChannel,rdfs:isDefinedBy,,annotation_or_structural_metadata
+deliveryChannel,rdfs:label,Delivery Channel,annotation_or_structural_metadata
+deliveryChannel,skos:definition,The delivery channel used for exercising the action of the Rule.,annotation_or_structural_metadata
+deliveryChannel,skos:note,Example: the asset may be distributed only on mobile networks.,annotation_or_structural_metadata
+deliveryChannel,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+derive,rdf:type,skos:Concept,annotation_or_structural_metadata
+derive,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+derive,rdfs:isDefinedBy,,annotation_or_structural_metadata
+derive,rdfs:label,Derive,annotation_or_structural_metadata
+derive,skos:definition,To create a new derivative Asset from this Asset and to edit or modify the derivative.,annotation_or_structural_metadata
+derive,skos:note,A new asset is created and may have significant overlaps with the original Asset. (Note that the notion of whether or not the change is significant enough to qualify as a new asset is subjective). To the derived Asset a next policy may be applied.,annotation_or_structural_metadata
+derive,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+derive,includedIn,use,candidate
+device,rdf:type,owl:NamedIndividual,deprecated_term
+device,rdf:type,skos:Concept,deprecated_term
+device,rdf:type,LeftOperand,deprecated_term
+device,rdfs:isDefinedBy,,deprecated_term
+device,rdfs:label,Device,deprecated_term
+device,owl:deprecated,true,deprecated_term
+device,skos:definition,An identified device used for exercising the action of the Rule.,deprecated_term
+device,skos:exactMatch,systemDevice,deprecated_term
+device,skos:note,See System Device.,deprecated_term
+digitize,rdf:type,skos:Concept,annotation_or_structural_metadata
+digitize,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+digitize,rdfs:isDefinedBy,,annotation_or_structural_metadata
+digitize,rdfs:label,Digitize,annotation_or_structural_metadata
+digitize,skos:definition,To produce a digital copy of (or otherwise digitize) the Asset from its analogue form.,annotation_or_structural_metadata
+digitize,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+digitize,includedIn,use,candidate
+display,rdf:type,skos:Concept,annotation_or_structural_metadata
+display,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+display,rdfs:isDefinedBy,,annotation_or_structural_metadata
+display,rdfs:label,Display,annotation_or_structural_metadata
+display,skos:definition,To create a static and transient rendition of an Asset.,annotation_or_structural_metadata
+display,skos:note,"For example, displaying an image on a screen. If the action is to be performed to a wider audience than just the Assignees, then the Recipient constraint is recommended to be used.",annotation_or_structural_metadata
+display,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+display,includedIn,play,candidate
+distribute,rdf:type,skos:Concept,annotation_or_structural_metadata
+distribute,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+distribute,rdfs:isDefinedBy,,annotation_or_structural_metadata
+distribute,rdfs:label,Distribute,annotation_or_structural_metadata
+distribute,skos:definition,To supply the Asset to third-parties.,annotation_or_structural_metadata
+distribute,skos:note,It is recommended to use nextPolicy to express the allowable usages by third-parties.,annotation_or_structural_metadata
+distribute,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+distribute,includedIn,use,candidate
+duty,rdf:type,rdf:Property,annotation_or_structural_metadata
+duty,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+duty,rdf:type,skos:Concept,annotation_or_structural_metadata
+duty,rdfs:domain,Permission,candidate
+duty,rdfs:isDefinedBy,,annotation_or_structural_metadata
+duty,rdfs:label,Has Duty,annotation_or_structural_metadata
+duty,rdfs:range,Duty,candidate
+duty,skos:definition,Relates an individual Duty to a Permission.,annotation_or_structural_metadata
+duty,skos:note,A Duty is a pre-condition which must be fulfilled in order to receive the Permission.,annotation_or_structural_metadata
+elapsedTime,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+elapsedTime,rdf:type,skos:Concept,annotation_or_structural_metadata
+elapsedTime,rdf:type,LeftOperand,controlled_vocabulary_membership_not_class_declaration
+elapsedTime,rdfs:isDefinedBy,,annotation_or_structural_metadata
+elapsedTime,rdfs:label,Elapsed Time,annotation_or_structural_metadata
+elapsedTime,skos:definition,A continuous elapsed time period which may be used for exercising of the action of the Rule. Right operand value MUST be an xsd:duration as defined by [[xmlschema11-2]].,annotation_or_structural_metadata
+elapsedTime,skos:note,"Only the eq, lt, lteq operators SHOULD be used. See also Metered Time. <br />Example: <code>elpasedTime eq P60M</code> indicates a total elapsed time of 60 Minutes.",annotation_or_structural_metadata
+elapsedTime,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+ensureExclusivity,rdf:type,skos:Concept,annotation_or_structural_metadata
+ensureExclusivity,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+ensureExclusivity,rdfs:isDefinedBy,,annotation_or_structural_metadata
+ensureExclusivity,rdfs:label,Ensure Exclusivity,annotation_or_structural_metadata
+ensureExclusivity,skos:definition,To ensure that the Rule on the Asset is exclusive.,annotation_or_structural_metadata
+ensureExclusivity,skos:note,"If used as a Duty, the assignee should be explicitly indicated as the party that is ensuring the exclusivity of the Rule.",annotation_or_structural_metadata
+ensureExclusivity,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+ensureExclusivity,includedIn,use,candidate
+eq,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+eq,rdf:type,skos:Concept,annotation_or_structural_metadata
+eq,rdf:type,Operator,controlled_vocabulary_membership_not_class_declaration
+eq,rdfs:isDefinedBy,,annotation_or_structural_metadata
+eq,rdfs:label,Equal to,annotation_or_structural_metadata
+eq,skos:definition,Indicating that a given value equals the right operand of the Constraint.,annotation_or_structural_metadata
+event,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+event,rdf:type,skos:Concept,annotation_or_structural_metadata
+event,rdf:type,LeftOperand,controlled_vocabulary_membership_not_class_declaration
+event,rdfs:isDefinedBy,,annotation_or_structural_metadata
+event,rdfs:label,Event,annotation_or_structural_metadata
+event,skos:definition,An identified event setting a context for exercising the action of the Rule.,annotation_or_structural_metadata
+event,skos:note,"Events are temporal periods of time, and operators can be used to signal before (lt), during (eq) or after (gt) the event. <br />Example: May be taken during the “FIFA World Cup 2020” only.",annotation_or_structural_metadata
+event,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+execute,rdf:type,skos:Concept,annotation_or_structural_metadata
+execute,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+execute,rdfs:isDefinedBy,,annotation_or_structural_metadata
+execute,rdfs:label,Execute,annotation_or_structural_metadata
+execute,skos:definition,To run the computer program Asset.,annotation_or_structural_metadata
+execute,skos:note,"For example, machine executable code or Java such as a game or application.",annotation_or_structural_metadata
+execute,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+execute,includedIn,use,candidate
+export,rdf:type,skos:Concept,deprecated_term
+export,rdf:type,Action,deprecated_term
+export,rdfs:isDefinedBy,,deprecated_term
+export,rdfs:label,Export,deprecated_term
+export,owl:deprecated,true,deprecated_term
+export,skos:definition,The act of transforming the asset into a new form.,deprecated_term
+export,skos:exactMatch,transform,deprecated_term
+extract,rdf:type,skos:Concept,annotation_or_structural_metadata
+extract,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+extract,rdfs:isDefinedBy,,annotation_or_structural_metadata
+extract,rdfs:label,Extract,annotation_or_structural_metadata
+extract,skos:definition,To extract parts of the Asset and to use it as a new Asset.,annotation_or_structural_metadata
+extract,skos:note,A new asset is created and may have very little in common with the original Asset. (Note that the notion of whether or not the change is significant enough to qualify as a new asset is subjective). To the extracted Asset a next policy may be applied.,annotation_or_structural_metadata
+extract,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+extract,includedIn,reproduce,candidate
+extractChar,rdf:type,skos:Concept,deprecated_term
+extractChar,rdf:type,Action,deprecated_term
+extractChar,rdfs:isDefinedBy,,deprecated_term
+extractChar,rdfs:label,Extract character,deprecated_term
+extractChar,owl:deprecated,true,deprecated_term
+extractChar,skos:definition,The act of extracting (replicating) unchanged characters from the asset.,deprecated_term
+extractChar,skos:note,This original term and URI from the ONIX specification should be used: http://www.editeur.org/onix-pl/extract-char .,deprecated_term
+extractPage,rdf:type,skos:Concept,deprecated_term
+extractPage,rdf:type,Action,deprecated_term
+extractPage,rdfs:isDefinedBy,,deprecated_term
+extractPage,rdfs:label,Extract page,deprecated_term
+extractPage,owl:deprecated,true,deprecated_term
+extractPage,skos:definition,The act of extracting (replicating) unchanged pages from the asset.,deprecated_term
+extractPage,skos:note,This original term and URI from the ONIX specification should be used: http://www.editeur.org/onix-pl/extract-page .,deprecated_term
+extractWord,rdf:type,skos:Concept,deprecated_term
+extractWord,rdf:type,Action,deprecated_term
+extractWord,rdfs:isDefinedBy,,deprecated_term
+extractWord,rdfs:label,Extract word,deprecated_term
+extractWord,owl:deprecated,true,deprecated_term
+extractWord,skos:definition,The act of extracting (replicating) unchanged words from the asset.,deprecated_term
+extractWord,skos:note,This original term and URI from the ONIX specification should be used: http://www.editeur.org/onix-pl/extract-word .,deprecated_term
+failure,rdf:type,rdf:Property,annotation_or_structural_metadata
+failure,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+failure,rdf:type,skos:Concept,annotation_or_structural_metadata
+failure,rdfs:domain,Rule,candidate
+failure,rdfs:isDefinedBy,,annotation_or_structural_metadata
+failure,rdfs:label,Failure,annotation_or_structural_metadata
+failure,rdfs:range,Rule,candidate
+failure,skos:definition,Failure is an abstract property that defines the violation (or unmet) relationship between Rules.,annotation_or_structural_metadata
+failure,skos:note,The parent property to sub-properties that express explicit failure contexts.,annotation_or_structural_metadata
+fileFormat,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+fileFormat,rdf:type,skos:Concept,annotation_or_structural_metadata
+fileFormat,rdf:type,LeftOperand,controlled_vocabulary_membership_not_class_declaration
+fileFormat,rdfs:isDefinedBy,,annotation_or_structural_metadata
+fileFormat,rdfs:label,File Format,annotation_or_structural_metadata
+fileFormat,skos:definition,A transformed file format of the target Asset.,annotation_or_structural_metadata
+fileFormat,skos:note,Example: An asset may be transformed into JPEG format.,annotation_or_structural_metadata
+fileFormat,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+function,rdf:type,rdf:Property,annotation_or_structural_metadata
+function,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+function,rdf:type,skos:Concept,annotation_or_structural_metadata
+function,rdfs:domain,"unionOf(Policy, Rule)",candidate
+function,rdfs:isDefinedBy,,annotation_or_structural_metadata
+function,rdfs:label,Function,annotation_or_structural_metadata
+function,rdfs:range,Party,candidate
+function,skos:definition,Function is an abstract property whose sub-properties define the functional roles which may be fulfilled by a party in relation to a Rule.,annotation_or_structural_metadata
+give,rdf:type,skos:Concept,annotation_or_structural_metadata
+give,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+give,rdfs:isDefinedBy,,annotation_or_structural_metadata
+give,rdfs:label,Give,annotation_or_structural_metadata
+give,skos:definition,To transfer the ownership of the Asset to a third party without compensation and while deleting the original asset.,annotation_or_structural_metadata
+give,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+give,includedIn,transfer,candidate
+grantUse,rdf:type,skos:Concept,annotation_or_structural_metadata
+grantUse,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+grantUse,rdfs:isDefinedBy,,annotation_or_structural_metadata
+grantUse,rdfs:label,Grant Use,annotation_or_structural_metadata
+grantUse,skos:definition,To grant the use of the Asset to third parties.,annotation_or_structural_metadata
+grantUse,skos:note,This action enables the assignee to create policies for the use of the Asset for third parties. The nextPolicy is recommended to be agreed with the third party. Use of temporal constraints is recommended.,annotation_or_structural_metadata
+grantUse,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+grantUse,includedIn,use,candidate
+gt,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+gt,rdf:type,skos:Concept,annotation_or_structural_metadata
+gt,rdf:type,Operator,controlled_vocabulary_membership_not_class_declaration
+gt,rdfs:isDefinedBy,,annotation_or_structural_metadata
+gt,rdfs:label,Greater than,annotation_or_structural_metadata
+gt,skos:definition,Indicating that a given value is greater than the right operand of the Constraint.,annotation_or_structural_metadata
+gteq,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+gteq,rdf:type,skos:Concept,annotation_or_structural_metadata
+gteq,rdf:type,Operator,controlled_vocabulary_membership_not_class_declaration
+gteq,rdfs:isDefinedBy,,annotation_or_structural_metadata
+gteq,rdfs:label,Greater than or equal to,annotation_or_structural_metadata
+gteq,skos:definition,Indicating that a given value is greater than or equal to the right operand of the Constraint.,annotation_or_structural_metadata
+hasPart,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+hasPart,rdf:type,skos:Concept,annotation_or_structural_metadata
+hasPart,rdf:type,Operator,controlled_vocabulary_membership_not_class_declaration
+hasPart,rdfs:isDefinedBy,,annotation_or_structural_metadata
+hasPart,rdfs:label,Has part,annotation_or_structural_metadata
+hasPart,skos:definition,A set-based operator indicating that a given value contains the right operand of the Constraint.,annotation_or_structural_metadata
+hasPolicy,rdf:type,rdf:Property,annotation_or_structural_metadata
+hasPolicy,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+hasPolicy,rdf:type,skos:Concept,annotation_or_structural_metadata
+hasPolicy,rdfs:domain,Asset,candidate
+hasPolicy,rdfs:isDefinedBy,,annotation_or_structural_metadata
+hasPolicy,rdfs:label,Target Policy,annotation_or_structural_metadata
+hasPolicy,rdfs:range,Policy,candidate
+hasPolicy,skos:definition,Identifies an ODRL Policy for which the identified Asset is the target Asset to all the Rules.,annotation_or_structural_metadata
+hasPolicy,skos:note,The Asset being identified MUST be inferred to be the target Asset of all of the Rules of the Policy.,annotation_or_structural_metadata
+ignore,rdf:type,owl:NamedIndividual,deprecated_term
+ignore,rdf:type,skos:Concept,deprecated_term
+ignore,rdf:type,UndefinedTerm,deprecated_term
+ignore,rdfs:isDefinedBy,,deprecated_term
+ignore,rdfs:label,Ignore Undefined Actions,deprecated_term
+ignore,owl:deprecated,true,deprecated_term
+ignore,skos:definition,The Action is to be ignored and is not part of the policy – and the policy remains valid.,deprecated_term
+ignore,skos:note,Used to support actions not known to the policy system.,deprecated_term
+implies,rdf:type,rdf:Property,annotation_or_structural_metadata
+implies,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+implies,rdf:type,skos:Concept,annotation_or_structural_metadata
+implies,rdfs:domain,Action,candidate
+implies,rdfs:isDefinedBy,,annotation_or_structural_metadata
+implies,rdfs:label,Implies,annotation_or_structural_metadata
+implies,rdfs:range,Action,candidate
+implies,skos:definition,An Action asserts that another Action is not prohibited to enable its operational semantics.,annotation_or_structural_metadata
+implies,skos:note,The property asserts that an instance of Action entails that the other instance of Action is not prohibited.,annotation_or_structural_metadata
+include,rdf:type,skos:Concept,annotation_or_structural_metadata
+include,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+include,rdfs:isDefinedBy,,annotation_or_structural_metadata
+include,rdfs:label,Include,annotation_or_structural_metadata
+include,skos:definition,To include other related assets in the Asset.,annotation_or_structural_metadata
+include,skos:note,For example: bio picture must be included in the attribution. Use of a relation sub-property is required for the related assets.,annotation_or_structural_metadata
+include,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+include,includedIn,use,candidate
+includedIn,rdf:type,rdf:Property,annotation_or_structural_metadata
+includedIn,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+includedIn,rdf:type,owl:TransitiveProperty,annotation_or_structural_metadata
+includedIn,rdf:type,skos:Concept,annotation_or_structural_metadata
+includedIn,rdfs:domain,Action,candidate
+includedIn,rdfs:isDefinedBy,,annotation_or_structural_metadata
+includedIn,rdfs:label,Included In,annotation_or_structural_metadata
+includedIn,rdfs:range,Action,candidate
+includedIn,skos:definition,An Action transitively asserts that another Action that encompasses its operational semantics.,annotation_or_structural_metadata
+includedIn,skos:note,"The purpose is to explicitly assert that the semantics of the referenced instance of an other Action encompasses (includes) the semantics of this instance of Action. The includedIn property is transitive, and as such, the Actions form ancestor relationships.",annotation_or_structural_metadata
+index,rdf:type,skos:Concept,annotation_or_structural_metadata
+index,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+index,rdfs:isDefinedBy,,annotation_or_structural_metadata
+index,rdfs:label,Index,annotation_or_structural_metadata
+index,skos:definition,To record the Asset in an index.,annotation_or_structural_metadata
+index,skos:note,"For example, to include a link to the Asset in a search engine database.",annotation_or_structural_metadata
+index,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+index,includedIn,use,candidate
+industry,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+industry,rdf:type,skos:Concept,annotation_or_structural_metadata
+industry,rdf:type,LeftOperand,controlled_vocabulary_membership_not_class_declaration
+industry,rdfs:isDefinedBy,,annotation_or_structural_metadata
+industry,rdfs:label,Industry Context,annotation_or_structural_metadata
+industry,skos:definition,A defined industry sector setting a context for exercising the action of the Rule.,annotation_or_structural_metadata
+industry,skos:note,Example: publishing or financial industry.,annotation_or_structural_metadata
+industry,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+inform,rdf:type,skos:Concept,annotation_or_structural_metadata
+inform,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+inform,rdfs:isDefinedBy,,annotation_or_structural_metadata
+inform,rdfs:label,Inform,annotation_or_structural_metadata
+inform,skos:definition,To inform that an action has been performed on or in relation to the Asset.,annotation_or_structural_metadata
+inform,skos:note,May link to a Party with the role 'informedParty' function.,annotation_or_structural_metadata
+inform,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+inform,includedIn,use,candidate
+informedParty,rdf:type,rdf:Property,annotation_or_structural_metadata
+informedParty,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+informedParty,rdf:type,skos:Concept,annotation_or_structural_metadata
+informedParty,rdfs:isDefinedBy,,annotation_or_structural_metadata
+informedParty,rdfs:label,Informed Party,annotation_or_structural_metadata
+informedParty,rdfs:subPropertyOf,function,property_taxonomy_not_pilot_target
+informedParty,skos:definition,The Party to be informed of all uses.,annotation_or_structural_metadata
+informedParty,skos:note,Maybe specified as part of the inform action.,annotation_or_structural_metadata
+informedParty,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+informingParty,rdf:type,rdf:Property,annotation_or_structural_metadata
+informingParty,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+informingParty,rdf:type,skos:Concept,annotation_or_structural_metadata
+informingParty,rdfs:isDefinedBy,,annotation_or_structural_metadata
+informingParty,rdfs:label,Informing Party,annotation_or_structural_metadata
+informingParty,rdfs:subPropertyOf,function,property_taxonomy_not_pilot_target
+informingParty,skos:definition,The Party who provides the inform use data.,annotation_or_structural_metadata
+informingParty,skos:note,Maybe specified as part of the inform action.,annotation_or_structural_metadata
+informingParty,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+inheritAllowed,rdf:type,rdf:Property,deprecated_term
+inheritAllowed,rdf:type,owl:DatatypeProperty,deprecated_term
+inheritAllowed,rdf:type,skos:Concept,deprecated_term
+inheritAllowed,rdfs:isDefinedBy,,deprecated_term
+inheritAllowed,rdfs:label,Inheritance Allowed,deprecated_term
+inheritAllowed,owl:deprecated,true,deprecated_term
+inheritAllowed,skos:definition,Indicates if the Policy entity can be inherited.,deprecated_term
+inheritAllowed,skos:note,A boolean value.,deprecated_term
+inheritFrom,rdf:type,rdf:Property,annotation_or_structural_metadata
+inheritFrom,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+inheritFrom,rdf:type,skos:Concept,annotation_or_structural_metadata
+inheritFrom,rdfs:domain,Policy,candidate
+inheritFrom,rdfs:isDefinedBy,,annotation_or_structural_metadata
+inheritFrom,rdfs:label,Inherits From,annotation_or_structural_metadata
+inheritFrom,rdfs:range,Policy,candidate
+inheritFrom,skos:definition,Relates a (child) policy to another (parent) policy from which terms are inherited.,annotation_or_structural_metadata
+inheritFrom,skos:note,The child policy will inherit Rules from the parent policy,annotation_or_structural_metadata
+inheritRelation,rdf:type,rdf:Property,deprecated_term
+inheritRelation,rdf:type,owl:ObjectProperty,deprecated_term
+inheritRelation,rdf:type,skos:Concept,deprecated_term
+inheritRelation,rdfs:isDefinedBy,,deprecated_term
+inheritRelation,rdfs:label,Inherit Relation,deprecated_term
+inheritRelation,owl:deprecated,true,deprecated_term
+inheritRelation,skos:definition,Indentifies the type of inheritance.,deprecated_term
+inheritRelation,skos:note,"For example, this may indicate the business scenario, such as subscription, or prior arrangements between the parties (that are not machine representable).",deprecated_term
+install,rdf:type,skos:Concept,annotation_or_structural_metadata
+install,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+install,rdfs:isDefinedBy,,annotation_or_structural_metadata
+install,rdfs:label,Install,annotation_or_structural_metadata
+install,skos:definition,To load the computer program Asset onto a storage device which allows operating or running the Asset.,annotation_or_structural_metadata
+install,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+install,includedIn,use,candidate
+invalid,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+invalid,rdf:type,skos:Concept,annotation_or_structural_metadata
+invalid,rdf:type,ConflictTerm,controlled_vocabulary_membership_not_class_declaration
+invalid,rdfs:isDefinedBy,,annotation_or_structural_metadata
+invalid,rdfs:label,Void Policy,annotation_or_structural_metadata
+invalid,skos:definition,The policy is void.,annotation_or_structural_metadata
+invalid,skos:note,Used to indicate the policy is void for Conflict Strategy.,annotation_or_structural_metadata
+invalid,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+isA,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+isA,rdf:type,skos:Concept,annotation_or_structural_metadata
+isA,rdf:type,Operator,controlled_vocabulary_membership_not_class_declaration
+isA,rdfs:isDefinedBy,,annotation_or_structural_metadata
+isA,rdfs:label,Is a,annotation_or_structural_metadata
+isA,skos:definition,A set-based operator indicating that a given value is an instance of the right operand of the Constraint.,annotation_or_structural_metadata
+isAllOf,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+isAllOf,rdf:type,skos:Concept,annotation_or_structural_metadata
+isAllOf,rdf:type,Operator,controlled_vocabulary_membership_not_class_declaration
+isAllOf,rdfs:isDefinedBy,,annotation_or_structural_metadata
+isAllOf,rdfs:label,Is all of,annotation_or_structural_metadata
+isAllOf,skos:definition,A set-based operator indicating that a given value is all of the right operand of the Constraint.,annotation_or_structural_metadata
+isAnyOf,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+isAnyOf,rdf:type,skos:Concept,annotation_or_structural_metadata
+isAnyOf,rdf:type,Operator,controlled_vocabulary_membership_not_class_declaration
+isAnyOf,rdfs:isDefinedBy,,annotation_or_structural_metadata
+isAnyOf,rdfs:label,Is any of,annotation_or_structural_metadata
+isAnyOf,skos:definition,A set-based operator indicating that a given value is any of the right operand of the Constraint.,annotation_or_structural_metadata
+isNoneOf,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+isNoneOf,rdf:type,skos:Concept,annotation_or_structural_metadata
+isNoneOf,rdf:type,Operator,controlled_vocabulary_membership_not_class_declaration
+isNoneOf,rdfs:isDefinedBy,,annotation_or_structural_metadata
+isNoneOf,rdfs:label,Is none of,annotation_or_structural_metadata
+isNoneOf,skos:definition,A set-based operator indicating that a given value is none of the right operand of the Constraint.,annotation_or_structural_metadata
+isPartOf,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+isPartOf,rdf:type,skos:Concept,annotation_or_structural_metadata
+isPartOf,rdf:type,Operator,controlled_vocabulary_membership_not_class_declaration
+isPartOf,rdfs:isDefinedBy,,annotation_or_structural_metadata
+isPartOf,rdfs:label,Is part of,annotation_or_structural_metadata
+isPartOf,skos:definition,A set-based operator indicating that a given value is contained by the right operand of the Constraint.,annotation_or_structural_metadata
+language,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+language,rdf:type,skos:Concept,annotation_or_structural_metadata
+language,rdf:type,LeftOperand,controlled_vocabulary_membership_not_class_declaration
+language,rdfs:isDefinedBy,,annotation_or_structural_metadata
+language,rdfs:label,Language,annotation_or_structural_metadata
+language,skos:definition,A natural language used by the target Asset.,annotation_or_structural_metadata
+language,skos:note,Example: the asset can only be translated into Greek. Must use [[bcp47]] codes for language values.,annotation_or_structural_metadata
+language,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+lease,rdf:type,skos:Concept,deprecated_term
+lease,rdf:type,Action,deprecated_term
+lease,rdfs:isDefinedBy,,deprecated_term
+lease,rdfs:label,Lease,deprecated_term
+lease,owl:deprecated,true,deprecated_term
+lease,skos:definition,The act of making available the asset to a third-party for a fixed period of time with exchange of value.,deprecated_term
+leftOperand,rdf:type,rdf:Property,annotation_or_structural_metadata
+leftOperand,rdf:type,skos:Concept,annotation_or_structural_metadata
+leftOperand,rdfs:domain,Constraint,candidate
+leftOperand,rdfs:isDefinedBy,,annotation_or_structural_metadata
+leftOperand,rdfs:label,Has Left Operand,annotation_or_structural_metadata
+leftOperand,rdfs:range,LeftOperand,candidate
+leftOperand,skos:definition,The left operand in a constraint expression.,annotation_or_structural_metadata
+lend,rdf:type,skos:Concept,deprecated_term
+lend,rdf:type,Action,deprecated_term
+lend,rdfs:isDefinedBy,,deprecated_term
+lend,rdfs:label,Lend,deprecated_term
+lend,owl:deprecated,true,deprecated_term
+lend,skos:definition,The act of making available the asset to a third-party for a fixed period of time without exchange of value.,deprecated_term
+license,rdf:type,skos:Concept,deprecated_term
+license,rdf:type,Action,deprecated_term
+license,rdfs:isDefinedBy,,deprecated_term
+license,rdfs:label,License,deprecated_term
+license,owl:deprecated,true,deprecated_term
+license,skos:definition,The act of granting the right to use the asset to a third-party.,deprecated_term
+license,skos:exactMatch,grantUse,deprecated_term
+lt,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+lt,rdf:type,skos:Concept,annotation_or_structural_metadata
+lt,rdf:type,Operator,controlled_vocabulary_membership_not_class_declaration
+lt,rdfs:isDefinedBy,,annotation_or_structural_metadata
+lt,rdfs:label,Less than,annotation_or_structural_metadata
+lt,skos:definition,Indicating that a given value is less than the right operand of the Constraint.,annotation_or_structural_metadata
+lteq,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+lteq,rdf:type,skos:Concept,annotation_or_structural_metadata
+lteq,rdf:type,Operator,controlled_vocabulary_membership_not_class_declaration
+lteq,rdfs:isDefinedBy,,annotation_or_structural_metadata
+lteq,rdfs:label,Less than or equal to,annotation_or_structural_metadata
+lteq,skos:definition,Indicating that a given value is less than or equal to the right operand of the Constraint.,annotation_or_structural_metadata
+media,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+media,rdf:type,skos:Concept,annotation_or_structural_metadata
+media,rdf:type,LeftOperand,controlled_vocabulary_membership_not_class_declaration
+media,rdfs:isDefinedBy,,annotation_or_structural_metadata
+media,rdfs:label,Media Context,annotation_or_structural_metadata
+media,skos:definition,Category of a media asset setting a context for exercising the action of the Rule.,annotation_or_structural_metadata
+media,skos:note,"Example media types: electronic, print, advertising, marketing. Note: The used type should not be an IANA MediaType as they are focused on technical characteristics. ",annotation_or_structural_metadata
+media,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+meteredTime,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+meteredTime,rdf:type,skos:Concept,annotation_or_structural_metadata
+meteredTime,rdf:type,LeftOperand,controlled_vocabulary_membership_not_class_declaration
+meteredTime,rdfs:isDefinedBy,,annotation_or_structural_metadata
+meteredTime,rdfs:label,Metered Time,annotation_or_structural_metadata
+meteredTime,skos:definition,An accumulated amount of one to many metered time periods which were used for exercising the action of the Rule. Right operand value MUST be an xsd:duration as defined by [[xmlschema11-2]].,annotation_or_structural_metadata
+meteredTime,skos:note,"Only the eq, lt, lteq operators SHOULD be used. See also Elapsed Time. <br />Example: <code>meteredTime lteq P60M</code> indicates an accumulated period of 60 Minutes or less.",annotation_or_structural_metadata
+meteredTime,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+modify,rdf:type,skos:Concept,annotation_or_structural_metadata
+modify,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+modify,rdfs:isDefinedBy,,annotation_or_structural_metadata
+modify,rdfs:label,Modify,annotation_or_structural_metadata
+modify,skos:definition,To change existing content of the Asset. A new asset is not created by this action.,annotation_or_structural_metadata
+modify,skos:note,This action will modify an asset which is typically updated from time to time without creating a new asset. If the result from modifying the asset should be a new asset the actions derive or extract should be used. (Note that the notion of whether or not the change is significant enough to qualify as a new asset is subjective).,annotation_or_structural_metadata
+modify,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+modify,includedIn,use,candidate
+move,rdf:type,skos:Concept,annotation_or_structural_metadata
+move,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+move,rdfs:isDefinedBy,,annotation_or_structural_metadata
+move,rdfs:label,Move,annotation_or_structural_metadata
+move,skos:definition,To move the Asset from one digital location to another including deleting the original copy.,annotation_or_structural_metadata
+move,skos:note,"After the Asset has been moved, the original copy must be deleted.",annotation_or_structural_metadata
+move,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+move,includedIn,use,candidate
+neq,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+neq,rdf:type,skos:Concept,annotation_or_structural_metadata
+neq,rdf:type,Operator,controlled_vocabulary_membership_not_class_declaration
+neq,rdfs:isDefinedBy,,annotation_or_structural_metadata
+neq,rdfs:label,Not equal to,annotation_or_structural_metadata
+neq,skos:definition,Indicating that a given value is not equal to the right operand of the Constraint.,annotation_or_structural_metadata
+nextPolicy,rdf:type,skos:Concept,annotation_or_structural_metadata
+nextPolicy,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+nextPolicy,rdfs:isDefinedBy,,annotation_or_structural_metadata
+nextPolicy,rdfs:label,Next Policy,annotation_or_structural_metadata
+nextPolicy,skos:definition,To grant the specified Policy to a third party for their use of the Asset.,annotation_or_structural_metadata
+nextPolicy,skos:note,Useful for downstream policies.,annotation_or_structural_metadata
+nextPolicy,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+nextPolicy,includedIn,use,candidate
+obligation,rdf:type,rdf:Property,annotation_or_structural_metadata
+obligation,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+obligation,rdf:type,skos:Concept,annotation_or_structural_metadata
+obligation,rdfs:domain,Policy,candidate
+obligation,rdfs:isDefinedBy,,annotation_or_structural_metadata
+obligation,rdfs:label,Obligation,annotation_or_structural_metadata
+obligation,rdfs:range,Duty,candidate
+obligation,skos:definition,Relates an individual Duty to a Policy.,annotation_or_structural_metadata
+obligation,skos:note,The Duty is a requirement which must be fulfilled.,annotation_or_structural_metadata
+obtainConsent,rdf:type,skos:Concept,annotation_or_structural_metadata
+obtainConsent,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+obtainConsent,rdfs:isDefinedBy,,annotation_or_structural_metadata
+obtainConsent,rdfs:label,Obtain Consent,annotation_or_structural_metadata
+obtainConsent,skos:definition,To obtain verifiable consent to perform the requested action in relation to the Asset.,annotation_or_structural_metadata
+obtainConsent,skos:note,May be used as a Duty to ensure that the Assigner or a Party is authorized to approve such actions on a case-by-case basis. May link to a Party with the role “consentingParty” function.,annotation_or_structural_metadata
+obtainConsent,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+obtainConsent,includedIn,use,candidate
+operand,rdf:type,rdf:Property,annotation_or_structural_metadata
+operand,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+operand,rdf:type,skos:Concept,annotation_or_structural_metadata
+operand,rdfs:domain,LogicalConstraint,candidate
+operand,rdfs:isDefinedBy,,annotation_or_structural_metadata
+operand,rdfs:label,Operand,annotation_or_structural_metadata
+operand,skos:definition,Operand is an abstract property for a logical relationship.,annotation_or_structural_metadata
+operand,skos:note,Sub-properties of operand are used for Logical Constraints.,annotation_or_structural_metadata
+operator,rdf:type,rdf:Property,annotation_or_structural_metadata
+operator,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+operator,rdf:type,skos:Concept,annotation_or_structural_metadata
+operator,rdfs:domain,Constraint,candidate
+operator,rdfs:isDefinedBy,,annotation_or_structural_metadata
+operator,rdfs:label,Has Operator,annotation_or_structural_metadata
+operator,rdfs:range,Operator,candidate
+operator,skos:definition,The operator function applied to operands of a Constraint,annotation_or_structural_metadata
+or,rdf:type,rdf:Property,annotation_or_structural_metadata
+or,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+or,rdf:type,skos:Concept,annotation_or_structural_metadata
+or,rdfs:isDefinedBy,,annotation_or_structural_metadata
+or,rdfs:label,Or,annotation_or_structural_metadata
+or,rdfs:subPropertyOf,operand,property_taxonomy_not_pilot_target
+or,skos:definition,The relation is satisfied when at least one of the Constraints is satisfied.,annotation_or_structural_metadata
+or,skos:note,"This property MUST only be used for Logical Constraints, and the list of operand values MUST be Constraint instances.",annotation_or_structural_metadata
+output,rdf:type,rdf:Property,annotation_or_structural_metadata
+output,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+output,rdf:type,skos:Concept,annotation_or_structural_metadata
+output,rdfs:domain,Rule,candidate
+output,rdfs:isDefinedBy,,annotation_or_structural_metadata
+output,rdfs:label,Output,annotation_or_structural_metadata
+output,rdfs:range,Asset,candidate
+output,rdfs:subPropertyOf,relation,property_taxonomy_not_pilot_target
+output,skos:definition,The output property specifies the Asset which is created from the output of the Action.,annotation_or_structural_metadata
+output,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+partOf,rdf:type,rdf:Property,annotation_or_structural_metadata
+partOf,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+partOf,rdf:type,skos:Concept,annotation_or_structural_metadata
+partOf,rdfs:domain,"unionOf(Asset, Party)",candidate
+partOf,rdfs:isDefinedBy,,annotation_or_structural_metadata
+partOf,rdfs:label,Part Of,annotation_or_structural_metadata
+partOf,rdfs:range,"unionOf(AssetCollection, PartyCollection)",candidate
+partOf,skos:definition,Identifies an Asset/PartyCollection that the Asset/Party is a member of.,annotation_or_structural_metadata
+pay,rdf:type,skos:Concept,deprecated_term
+pay,rdf:type,Action,deprecated_term
+pay,rdfs:isDefinedBy,,deprecated_term
+pay,rdfs:label,Pay,deprecated_term
+pay,owl:deprecated,true,deprecated_term
+pay,skos:definition,The act of paying a financial amount to a party for use of the asset.,deprecated_term
+pay,skos:exactMatch,compensate,deprecated_term
+payAmount,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+payAmount,rdf:type,skos:Concept,annotation_or_structural_metadata
+payAmount,rdf:type,LeftOperand,controlled_vocabulary_membership_not_class_declaration
+payAmount,rdfs:isDefinedBy,,annotation_or_structural_metadata
+payAmount,rdfs:label,Payment Amount,annotation_or_structural_metadata
+payAmount,skos:definition,The amount of a financial payment. Right operand value MUST be an xsd:decimal. ,annotation_or_structural_metadata
+payAmount,skos:note,Can be used for compensation duties with the unit property indicating the currency of the payment.,annotation_or_structural_metadata
+payAmount,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+payeeParty,rdf:type,rdf:Property,deprecated_term
+payeeParty,rdf:type,owl:ObjectProperty,deprecated_term
+payeeParty,rdf:type,skos:Concept,deprecated_term
+payeeParty,rdfs:isDefinedBy,,deprecated_term
+payeeParty,rdfs:label,Payee Party,deprecated_term
+payeeParty,owl:deprecated,true,deprecated_term
+payeeParty,skos:definition,The Party is the recipient of the payment.,deprecated_term
+payeeParty,skos:exactMatch,compensatedParty,deprecated_term
+payeeParty,skos:scopeNote,Non-Normative,deprecated_term
+percentage,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+percentage,rdf:type,skos:Concept,annotation_or_structural_metadata
+percentage,rdf:type,LeftOperand,controlled_vocabulary_membership_not_class_declaration
+percentage,rdfs:isDefinedBy,,annotation_or_structural_metadata
+percentage,rdfs:label,Asset Percentage,annotation_or_structural_metadata
+percentage,skos:definition,A percentage amount of the target Asset relevant for exercising the action of the Rule. Right operand value MUST be an xsd:decimal from 0 to 100.,annotation_or_structural_metadata
+percentage,skos:note,Example: Extract less than or equal to 50%.,annotation_or_structural_metadata
+percentage,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+perm,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+perm,rdf:type,skos:Concept,annotation_or_structural_metadata
+perm,rdf:type,ConflictTerm,controlled_vocabulary_membership_not_class_declaration
+perm,rdfs:isDefinedBy,,annotation_or_structural_metadata
+perm,rdfs:label,Prefer Permissions,annotation_or_structural_metadata
+perm,skos:definition,Permissions take preference over prohibitions.,annotation_or_structural_metadata
+perm,skos:note,Used to determine policy conflict outcomes.,annotation_or_structural_metadata
+permission,rdf:type,rdf:Property,annotation_or_structural_metadata
+permission,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+permission,rdf:type,skos:Concept,annotation_or_structural_metadata
+permission,rdfs:domain,Policy,candidate
+permission,rdfs:isDefinedBy,,annotation_or_structural_metadata
+permission,rdfs:label,Has Permission,annotation_or_structural_metadata
+permission,rdfs:range,Permission,candidate
+permission,skos:definition,Relates an individual Permission to a Policy.,annotation_or_structural_metadata
+play,rdf:type,skos:Concept,annotation_or_structural_metadata
+play,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+play,rdfs:isDefinedBy,,annotation_or_structural_metadata
+play,rdfs:label,Play,annotation_or_structural_metadata
+play,skos:definition,To create a sequential and transient rendition of an Asset.,annotation_or_structural_metadata
+play,skos:note,"For example, to play a video or audio track. If the action is to be performed to a wider audience than just the Assignees, then the Recipient constraint is recommended to be used.",annotation_or_structural_metadata
+play,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+play,includedIn,use,candidate
+policyUsage,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+policyUsage,rdf:type,skos:Concept,annotation_or_structural_metadata
+policyUsage,rdf:type,RightOperand,controlled_vocabulary_membership_not_class_declaration
+policyUsage,rdfs:isDefinedBy,,annotation_or_structural_metadata
+policyUsage,rdfs:label,Policy Rule Usage,annotation_or_structural_metadata
+policyUsage,skos:definition,Indicates the actual datetime the action of the Rule was exercised.,annotation_or_structural_metadata
+policyUsage,skos:note,"This can be used to express constraints with a LeftOperand relative to the time the rule is exercised. Operators indicate before (lt, lteq), during (eq) or after (gt, gteq) the usage of the rule. <br />Example: <code>event lt policyUsage</code> expresses that the identified event must have happened before the action of the rule is exercised.",annotation_or_structural_metadata
+policyUsage,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+present,rdf:type,skos:Concept,annotation_or_structural_metadata
+present,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+present,rdfs:isDefinedBy,,annotation_or_structural_metadata
+present,rdfs:label,Present,annotation_or_structural_metadata
+present,skos:definition,To publicly perform the Asset.,annotation_or_structural_metadata
+present,skos:note,The asset can be performed (or communicated) in public.,annotation_or_structural_metadata
+present,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+present,includedIn,use,candidate
+preview,rdf:type,skos:Concept,deprecated_term
+preview,rdf:type,Action,deprecated_term
+preview,rdfs:isDefinedBy,,deprecated_term
+preview,rdfs:label,Preview,deprecated_term
+preview,owl:deprecated,true,deprecated_term
+preview,skos:definition,The act of providing a short preview of the asset.,deprecated_term
+preview,skos:note,Use a time constraint with the appropriate action.,deprecated_term
+print,rdf:type,skos:Concept,annotation_or_structural_metadata
+print,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+print,rdfs:isDefinedBy,,annotation_or_structural_metadata
+print,rdfs:label,Print,annotation_or_structural_metadata
+print,skos:definition,To create a tangible and permanent rendition of an Asset.,annotation_or_structural_metadata
+print,skos:note,"For example, creating a permanent, fixed (static), and directly perceivable representation of the Asset, such as printing onto paper.",annotation_or_structural_metadata
+print,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+print,includedIn,use,candidate
+product,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+product,rdf:type,skos:Concept,annotation_or_structural_metadata
+product,rdf:type,LeftOperand,controlled_vocabulary_membership_not_class_declaration
+product,rdfs:isDefinedBy,,annotation_or_structural_metadata
+product,rdfs:label,Product Context,annotation_or_structural_metadata
+product,skos:definition,Category of product or service setting a context for exercising the action of the Rule.,annotation_or_structural_metadata
+product,skos:note,Example: May only be used in the XYZ Magazine.,annotation_or_structural_metadata
+product,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+profile,rdf:type,rdf:Property,annotation_or_structural_metadata
+profile,rdf:type,skos:Concept,annotation_or_structural_metadata
+profile,rdfs:domain,Policy,candidate
+profile,rdfs:isDefinedBy,,annotation_or_structural_metadata
+profile,rdfs:label,Profile,annotation_or_structural_metadata
+profile,skos:definition,The identifier(s) of an ODRL Profile that the Policy conforms to.,annotation_or_structural_metadata
+profile,skos:note,The profile property is mandatory if the Policy is using an ODRL Profile.,annotation_or_structural_metadata
+prohibit,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+prohibit,rdf:type,skos:Concept,annotation_or_structural_metadata
+prohibit,rdf:type,ConflictTerm,controlled_vocabulary_membership_not_class_declaration
+prohibit,rdfs:isDefinedBy,,annotation_or_structural_metadata
+prohibit,rdfs:label,Prefer Prohibitions,annotation_or_structural_metadata
+prohibit,skos:definition,Prohibitions take preference over permissions.,annotation_or_structural_metadata
+prohibit,skos:note,Used to determine policy conflict outcomes.,annotation_or_structural_metadata
+prohibition,rdf:type,rdf:Property,annotation_or_structural_metadata
+prohibition,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+prohibition,rdf:type,skos:Concept,annotation_or_structural_metadata
+prohibition,rdfs:domain,Policy,candidate
+prohibition,rdfs:isDefinedBy,,annotation_or_structural_metadata
+prohibition,rdfs:label,Has Prohibition,annotation_or_structural_metadata
+prohibition,rdfs:range,Prohibition,candidate
+prohibition,skos:definition,Relates an individual Prohibition to a Policy.,annotation_or_structural_metadata
+proximity,rdf:type,rdf:Property,deprecated_term
+proximity,rdf:type,owl:DatatypeProperty,deprecated_term
+proximity,rdf:type,skos:Concept,deprecated_term
+proximity,rdfs:isDefinedBy,,deprecated_term
+proximity,rdfs:label,proximity,deprecated_term
+proximity,owl:deprecated,true,deprecated_term
+proximity,skos:definition,An value indicating the closeness or nearness.,deprecated_term
+proximity,skos:note,This original term and URI from the OMA specification should be used: http://www.openmobilealliance.com/oma-dd/proximity .,deprecated_term
+purpose,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+purpose,rdf:type,skos:Concept,annotation_or_structural_metadata
+purpose,rdf:type,LeftOperand,controlled_vocabulary_membership_not_class_declaration
+purpose,rdfs:isDefinedBy,,annotation_or_structural_metadata
+purpose,rdfs:label,Purpose,annotation_or_structural_metadata
+purpose,skos:definition,A defined purpose for exercising the action of the Rule.,annotation_or_structural_metadata
+purpose,skos:note,Example: Educational use.,annotation_or_structural_metadata
+purpose,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+read,rdf:type,skos:Concept,annotation_or_structural_metadata
+read,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+read,rdfs:isDefinedBy,,annotation_or_structural_metadata
+read,rdfs:label,Read,annotation_or_structural_metadata
+read,skos:definition,To obtain data from the Asset.,annotation_or_structural_metadata
+read,skos:note,"For example, the ability to read a record from a database (the Asset).",annotation_or_structural_metadata
+read,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+read,includedIn,use,candidate
+recipient,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+recipient,rdf:type,skos:Concept,annotation_or_structural_metadata
+recipient,rdf:type,LeftOperand,controlled_vocabulary_membership_not_class_declaration
+recipient,rdfs:isDefinedBy,,annotation_or_structural_metadata
+recipient,rdfs:label,Recipient,annotation_or_structural_metadata
+recipient,skos:definition,The party receiving the result/outcome of exercising the action of the Rule.,annotation_or_structural_metadata
+recipient,skos:note,The Right Operand must identify one or more specific Parties or category/ies of the Party.,annotation_or_structural_metadata
+recipient,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+refinement,rdf:type,rdf:Property,annotation_or_structural_metadata
+refinement,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+refinement,rdf:type,skos:Concept,annotation_or_structural_metadata
+refinement,rdfs:domain,"unionOf(Action, AssetCollection, PartyCollection)",candidate
+refinement,rdfs:isDefinedBy,,annotation_or_structural_metadata
+refinement,rdfs:label,Refinement,annotation_or_structural_metadata
+refinement,rdfs:range,"unionOf(Constraint, LogicalConstraint)",candidate
+refinement,skos:definition,"Constraint used to refine the semantics of an Action, or Party/Asset Collection",annotation_or_structural_metadata
+refinement,skos:note,Example: the Action print is only permitted on 50% of the asset.,annotation_or_structural_metadata
+relation,rdf:type,rdf:Property,annotation_or_structural_metadata
+relation,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+relation,rdf:type,skos:Concept,annotation_or_structural_metadata
+relation,rdfs:domain,"unionOf(Policy, Rule)",candidate
+relation,rdfs:isDefinedBy,,annotation_or_structural_metadata
+relation,rdfs:label,Relation,annotation_or_structural_metadata
+relation,rdfs:range,Asset,candidate
+relation,skos:definition,Relation is an abstract property which creates an explicit link between an Action and an Asset.,annotation_or_structural_metadata
+relation,skos:note,Sub-properties of relation are used to define the nature of that link.,annotation_or_structural_metadata
+relativePosition,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+relativePosition,rdf:type,skos:Concept,annotation_or_structural_metadata
+relativePosition,rdf:type,LeftOperand,controlled_vocabulary_membership_not_class_declaration
+relativePosition,rdfs:isDefinedBy,,annotation_or_structural_metadata
+relativePosition,rdfs:label,Relative Asset Position,annotation_or_structural_metadata
+relativePosition,skos:definition,A point in space or time defined with coordinates relative to full measures the positioning of the target Asset.,annotation_or_structural_metadata
+relativePosition,skos:note,Example: The upper left corner of a picture may be constrained to a specific position of the canvas rendering it.,annotation_or_structural_metadata
+relativePosition,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+relativeSize,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+relativeSize,rdf:type,skos:Concept,annotation_or_structural_metadata
+relativeSize,rdf:type,LeftOperand,controlled_vocabulary_membership_not_class_declaration
+relativeSize,rdfs:isDefinedBy,,annotation_or_structural_metadata
+relativeSize,rdfs:label,Relative Asset Size,annotation_or_structural_metadata
+relativeSize,skos:definition,Measure(s) of one or two axes for 2D-objects or measure(s) of one to tree axes for 3D-objects - expressed as percentages of full values - of the target Asset.,annotation_or_structural_metadata
+relativeSize,skos:note,Example: The image can be resized in width to a maximum of 200%. Note: See the Left Operand absoluteSize. ,annotation_or_structural_metadata
+relativeSize,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+relativeSpatialPosition,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+relativeSpatialPosition,rdf:type,skos:Concept,annotation_or_structural_metadata
+relativeSpatialPosition,rdf:type,LeftOperand,controlled_vocabulary_membership_not_class_declaration
+relativeSpatialPosition,rdfs:isDefinedBy,,annotation_or_structural_metadata
+relativeSpatialPosition,rdfs:label,Relative Spatial Asset Position,annotation_or_structural_metadata
+relativeSpatialPosition,skos:broader,relativePosition,annotation_or_structural_metadata
+relativeSpatialPosition,skos:definition,The relative spatial positions - expressed as percentages of full values - of four corners of a rectangle on a 2D-canvas or the eight corners of a cuboid in a 3D-space of the target Asset.,annotation_or_structural_metadata
+relativeSpatialPosition,skos:note,See also Absolute Spatial Asset Position.,annotation_or_structural_metadata
+relativeSpatialPosition,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+relativeTemporalPosition,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+relativeTemporalPosition,rdf:type,skos:Concept,annotation_or_structural_metadata
+relativeTemporalPosition,rdf:type,LeftOperand,controlled_vocabulary_membership_not_class_declaration
+relativeTemporalPosition,rdfs:isDefinedBy,,annotation_or_structural_metadata
+relativeTemporalPosition,rdfs:label,Relative Temporal Asset Position,annotation_or_structural_metadata
+relativeTemporalPosition,skos:broader,relativePosition,annotation_or_structural_metadata
+relativeTemporalPosition,skos:definition,A point in space or time defined with coordinates relative to full measures the positioning of the target Asset.,annotation_or_structural_metadata
+relativeTemporalPosition,skos:note,See also Absolute Temporal Asset Position. <br />Example: The MP3 music file must be positioned between the positions at 33% and 48% of the temporal length of a stream. ,annotation_or_structural_metadata
+relativeTemporalPosition,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+remedy,rdf:type,rdf:Property,annotation_or_structural_metadata
+remedy,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+remedy,rdf:type,skos:Concept,annotation_or_structural_metadata
+remedy,rdfs:domain,Prohibition,candidate
+remedy,rdfs:isDefinedBy,,annotation_or_structural_metadata
+remedy,rdfs:label,Remedy,annotation_or_structural_metadata
+remedy,rdfs:range,Duty,candidate
+remedy,rdfs:subPropertyOf,failure,property_taxonomy_not_pilot_target
+remedy,skos:definition,Relates an individual remedy Duty to a Prohibition.,annotation_or_structural_metadata
+remedy,skos:note,The remedy property expresses an agreed Duty that must be fulfilled in case that a Prohibition has been violated by being exercised.,annotation_or_structural_metadata
+reproduce,rdf:type,skos:Concept,annotation_or_structural_metadata
+reproduce,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+reproduce,rdfs:isDefinedBy,,annotation_or_structural_metadata
+reproduce,rdfs:label,Reproduce,annotation_or_structural_metadata
+reproduce,skos:definition,To make duplicate copies the Asset in any material form.,annotation_or_structural_metadata
+reproduce,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+reproduce,includedIn,use,candidate
+resolution,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+resolution,rdf:type,skos:Concept,annotation_or_structural_metadata
+resolution,rdf:type,LeftOperand,controlled_vocabulary_membership_not_class_declaration
+resolution,rdfs:isDefinedBy,,annotation_or_structural_metadata
+resolution,rdfs:label,Rendition Resolution,annotation_or_structural_metadata
+resolution,skos:definition,Resolution of the rendition of the target Asset.,annotation_or_structural_metadata
+resolution,skos:note,Example: the image may be printed at 1200dpi.,annotation_or_structural_metadata
+resolution,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+reviewPolicy,rdf:type,skos:Concept,annotation_or_structural_metadata
+reviewPolicy,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+reviewPolicy,rdfs:isDefinedBy,,annotation_or_structural_metadata
+reviewPolicy,rdfs:label,Review Policy,annotation_or_structural_metadata
+reviewPolicy,skos:definition,To review the Policy applicable to the Asset.,annotation_or_structural_metadata
+reviewPolicy,skos:note,Used when human intervention is required to review the Policy. May link to an Asset which represents the full Policy information.,annotation_or_structural_metadata
+reviewPolicy,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+reviewPolicy,includedIn,use,candidate
+rightOperand,rdf:type,rdf:Property,annotation_or_structural_metadata
+rightOperand,rdf:type,owl:DatatypeProperty,annotation_or_structural_metadata
+rightOperand,rdf:type,skos:Concept,annotation_or_structural_metadata
+rightOperand,rdfs:domain,Constraint,candidate
+rightOperand,rdfs:isDefinedBy,,annotation_or_structural_metadata
+rightOperand,rdfs:label,Has Right Operand,annotation_or_structural_metadata
+rightOperand,rdfs:range,"unionOf(RightOperand, rdfs:Literal, xsd:anyURI)",candidate
+rightOperand,skos:definition,The value of the right operand in a constraint expression.,annotation_or_structural_metadata
+rightOperand,skos:note,"When used with set-based operators, a list of values may be used.",annotation_or_structural_metadata
+rightOperandReference,rdf:type,rdf:Property,annotation_or_structural_metadata
+rightOperandReference,rdf:type,skos:Concept,annotation_or_structural_metadata
+rightOperandReference,rdfs:domain,Constraint,candidate
+rightOperandReference,rdfs:isDefinedBy,,annotation_or_structural_metadata
+rightOperandReference,rdfs:label,Has Right Operand Reference,annotation_or_structural_metadata
+rightOperandReference,skos:definition,A reference to a web resource providing the value for the right operand of a Constraint.,annotation_or_structural_metadata
+rightOperandReference,skos:note,"An IRI that MUST be dereferenced to obtain the actual right operand value. When used with set-based operators, a list of IRIs may be used",annotation_or_structural_metadata
+scope,rdf:type,rdf:Property,deprecated_term
+scope,rdf:type,owl:ObjectProperty,deprecated_term
+scope,rdf:type,skos:Concept,deprecated_term
+scope,rdfs:isDefinedBy,,deprecated_term
+scope,rdfs:label,Scope,deprecated_term
+scope,owl:deprecated,true,deprecated_term
+scope,skos:definition,The identifier of a scope that provides context to the extent of the entity.,deprecated_term
+scope,skos:note,Used to define scopes for Assets and Parties.,deprecated_term
+secondaryUse,rdf:type,skos:Concept,deprecated_term
+secondaryUse,rdf:type,Action,deprecated_term
+secondaryUse,rdfs:isDefinedBy,,deprecated_term
+secondaryUse,rdfs:label,Secondary Use,deprecated_term
+secondaryUse,owl:deprecated,true,deprecated_term
+secondaryUse,skos:definition,The act of using the asset for a purpose other than the purpose it was intended for.,deprecated_term
+sell,rdf:type,skos:Concept,annotation_or_structural_metadata
+sell,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+sell,rdfs:isDefinedBy,,annotation_or_structural_metadata
+sell,rdfs:label,Sell,annotation_or_structural_metadata
+sell,skos:definition,To transfer the ownership of the Asset to a third party with compensation and while deleting the original asset.,annotation_or_structural_metadata
+sell,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+sell,includedIn,transfer,candidate
+share,rdf:type,skos:Concept,deprecated_term
+share,rdf:type,Action,deprecated_term
+share,rdfs:isDefinedBy,,deprecated_term
+share,rdfs:label,Share,deprecated_term
+share,owl:deprecated,true,deprecated_term
+share,skos:definition,The act of the non-commercial reproduction and distribution of the asset to third-parties.,deprecated_term
+share,skos:exactMatch,http://creativecommons.org/ns#Sharing,deprecated_term
+shareAlike,rdf:type,skos:Concept,deprecated_term
+shareAlike,rdf:type,Action,deprecated_term
+shareAlike,rdfs:isDefinedBy,,deprecated_term
+shareAlike,rdfs:label,Share-alike,deprecated_term
+shareAlike,owl:deprecated,true,deprecated_term
+shareAlike,skos:definition,The act of distributing any derivative asset under the same terms as the original asset.,deprecated_term
+shareAlike,skos:exactMatch,http://creativecommons.org/ns#ShareAlike,deprecated_term
+source,rdf:type,rdf:Property,annotation_or_structural_metadata
+source,rdf:type,skos:Concept,annotation_or_structural_metadata
+source,rdfs:domain,"unionOf(AssetCollection, PartyCollection)",candidate
+source,rdfs:isDefinedBy,,annotation_or_structural_metadata
+source,rdfs:label,Source,annotation_or_structural_metadata
+source,skos:definition,Reference to a Asset/PartyCollection,annotation_or_structural_metadata
+source,skos:note,Used by AssetCollection and PartyCollection when constraints are applied.,annotation_or_structural_metadata
+spatial,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+spatial,rdf:type,skos:Concept,annotation_or_structural_metadata
+spatial,rdf:type,LeftOperand,controlled_vocabulary_membership_not_class_declaration
+spatial,rdfs:isDefinedBy,,annotation_or_structural_metadata
+spatial,rdfs:label,Geospatial Named Area,annotation_or_structural_metadata
+spatial,skos:definition,A named and identified geospatial area with defined borders which is used for exercising the action of the Rule. An IRI MUST be used to represent this value.,annotation_or_structural_metadata
+spatial,skos:note,A code value for the area and source of the code must be presented in the Right Operand. <br />Example: the [[iso3166]] Country Codes or the Getty Thesaurus of Geographic Names. ,annotation_or_structural_metadata
+spatial,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+spatialCoordinates,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+spatialCoordinates,rdf:type,skos:Concept,annotation_or_structural_metadata
+spatialCoordinates,rdf:type,LeftOperand,controlled_vocabulary_membership_not_class_declaration
+spatialCoordinates,rdfs:isDefinedBy,,annotation_or_structural_metadata
+spatialCoordinates,rdfs:label,Geospatial Coordinates,annotation_or_structural_metadata
+spatialCoordinates,skos:broader,spatial,annotation_or_structural_metadata
+spatialCoordinates,skos:definition,"A set of coordinates setting the borders of a geospatial area used for exercising the action of the Rule. The coordinates MUST include longitude and latitude, they MAY include altitude and the geodetic datum.",annotation_or_structural_metadata
+spatialCoordinates,skos:note,The default values are the altitude of earth's surface at this location and the WGS 84 datum.,annotation_or_structural_metadata
+spatialCoordinates,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+status,rdf:type,rdf:Property,annotation_or_structural_metadata
+status,rdf:type,skos:Concept,annotation_or_structural_metadata
+status,rdfs:domain,Constraint,candidate
+status,rdfs:isDefinedBy,,annotation_or_structural_metadata
+status,rdfs:label,Status,annotation_or_structural_metadata
+status,skos:definition,the value generated from the leftOperand action or a value related to the leftOperand set as the reference for the comparison.,annotation_or_structural_metadata
+stream,rdf:type,skos:Concept,annotation_or_structural_metadata
+stream,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+stream,rdfs:isDefinedBy,,annotation_or_structural_metadata
+stream,rdfs:label,Stream,annotation_or_structural_metadata
+stream,skos:definition,To deliver the Asset in real-time.,annotation_or_structural_metadata
+stream,skos:note,"The Asset maybe utilised in real-time as it is being delivered. If the action is to be performed to a wider audience than just the Assignees, then the Recipient constraint is recommended to be used.",annotation_or_structural_metadata
+stream,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+stream,includedIn,use,candidate
+support,rdf:type,owl:NamedIndividual,deprecated_term
+support,rdf:type,skos:Concept,deprecated_term
+support,rdf:type,UndefinedTerm,deprecated_term
+support,rdfs:isDefinedBy,,deprecated_term
+support,rdfs:label,Support Undefined Actions,deprecated_term
+support,owl:deprecated,true,deprecated_term
+support,skos:definition,The Action is to be supported as part of the policy – and the policy remains valid.,deprecated_term
+support,skos:note,Used to support actions not known to the policy system.,deprecated_term
+synchronize,rdf:type,skos:Concept,annotation_or_structural_metadata
+synchronize,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+synchronize,rdfs:isDefinedBy,,annotation_or_structural_metadata
+synchronize,rdfs:label,Synchronize,annotation_or_structural_metadata
+synchronize,skos:definition,To use the Asset in timed relations with media (audio/visual) elements of another Asset.,annotation_or_structural_metadata
+synchronize,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+synchronize,includedIn,use,candidate
+system,rdf:type,owl:NamedIndividual,deprecated_term
+system,rdf:type,skos:Concept,deprecated_term
+system,rdf:type,LeftOperand,deprecated_term
+system,rdfs:isDefinedBy,,deprecated_term
+system,rdfs:label,System,deprecated_term
+system,owl:deprecated,true,deprecated_term
+system,skos:definition,An identified computing system used for exercising the action of the Rule.,deprecated_term
+system,skos:exactMatch,systemDevice,deprecated_term
+system,skos:note,See System Device,deprecated_term
+systemDevice,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+systemDevice,rdf:type,skos:Concept,annotation_or_structural_metadata
+systemDevice,rdf:type,LeftOperand,controlled_vocabulary_membership_not_class_declaration
+systemDevice,rdfs:isDefinedBy,,annotation_or_structural_metadata
+systemDevice,rdfs:label,System Device,annotation_or_structural_metadata
+systemDevice,skos:definition,An identified computing system or computing device used for exercising the action of the Rule.,annotation_or_structural_metadata
+systemDevice,skos:exactMatch,device,deprecated_term
+systemDevice,skos:exactMatch,system,deprecated_term
+systemDevice,skos:note,Example: The system device can be identified by a unique code created from the used hardware.,annotation_or_structural_metadata
+systemDevice,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+target,rdf:type,rdf:Property,annotation_or_structural_metadata
+target,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+target,rdf:type,skos:Concept,annotation_or_structural_metadata
+target,rdfs:domain,"unionOf(Policy, Rule)",candidate
+target,rdfs:isDefinedBy,,annotation_or_structural_metadata
+target,rdfs:label,Target,annotation_or_structural_metadata
+target,rdfs:range,Asset,candidate
+target,rdfs:subPropertyOf,relation,property_taxonomy_not_pilot_target
+target,skos:definition,The target property indicates the Asset that is the primary subject to which the Rule action directly applies.,annotation_or_structural_metadata
+textToSpeech,rdf:type,skos:Concept,annotation_or_structural_metadata
+textToSpeech,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+textToSpeech,rdfs:isDefinedBy,,annotation_or_structural_metadata
+textToSpeech,rdfs:label,Text-to-speech,annotation_or_structural_metadata
+textToSpeech,skos:definition,To have a text Asset read out loud.,annotation_or_structural_metadata
+textToSpeech,skos:note,"If the action is to be performed to a wider audience than just the Assignees, then the recipient constraint is recommended to be used.",annotation_or_structural_metadata
+textToSpeech,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+textToSpeech,includedIn,use,candidate
+timeInterval,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+timeInterval,rdf:type,skos:Concept,annotation_or_structural_metadata
+timeInterval,rdf:type,LeftOperand,controlled_vocabulary_membership_not_class_declaration
+timeInterval,rdfs:isDefinedBy,,annotation_or_structural_metadata
+timeInterval,rdfs:label,Recurring Time Interval,annotation_or_structural_metadata
+timeInterval,skos:definition,A recurring period of time before the next execution of the action of the Rule. Right operand value MUST be an xsd:duration as defined by [[xmlschema11-2]].,annotation_or_structural_metadata
+timeInterval,skos:note,Only the eq operator SHOULD be used. <br />Example: <code>timeInterval eq P7D</code> indicates a recurring 7 day period.,annotation_or_structural_metadata
+timeInterval,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+timedCount,rdf:type,rdf:Property,deprecated_term
+timedCount,rdf:type,owl:DatatypeProperty,deprecated_term
+timedCount,rdf:type,skos:Concept,deprecated_term
+timedCount,rdfs:isDefinedBy,,deprecated_term
+timedCount,rdfs:label,Timed Count,deprecated_term
+timedCount,rdfs:range,rdfs:Literal,deprecated_term
+timedCount,owl:deprecated,true,deprecated_term
+timedCount,skos:definition,The number of seconds after which timed metering use of the asset begins.,deprecated_term
+timedCount,skos:note,This original term and URI from the OMA specification should be used: http://www.openmobilealliance.com/oma-dd/timed-count .,deprecated_term
+trackedParty,rdf:type,rdf:Property,annotation_or_structural_metadata
+trackedParty,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+trackedParty,rdf:type,skos:Concept,annotation_or_structural_metadata
+trackedParty,rdfs:isDefinedBy,,annotation_or_structural_metadata
+trackedParty,rdfs:label,Tracked Party,annotation_or_structural_metadata
+trackedParty,rdfs:subPropertyOf,function,property_taxonomy_not_pilot_target
+trackedParty,skos:definition,The Party whose usage is being tracked.,annotation_or_structural_metadata
+trackedParty,skos:note,May be specified as part of the acceptTracking action.,annotation_or_structural_metadata
+trackedParty,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+trackingParty,rdf:type,rdf:Property,annotation_or_structural_metadata
+trackingParty,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+trackingParty,rdf:type,skos:Concept,annotation_or_structural_metadata
+trackingParty,rdfs:isDefinedBy,,annotation_or_structural_metadata
+trackingParty,rdfs:label,Tracking Party,annotation_or_structural_metadata
+trackingParty,rdfs:subPropertyOf,function,property_taxonomy_not_pilot_target
+trackingParty,skos:definition,The Party who is tracking usage.,annotation_or_structural_metadata
+trackingParty,skos:note,May be specified as part of the acceptTracking action.,annotation_or_structural_metadata
+trackingParty,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+transfer,rdf:type,skos:Concept,annotation_or_structural_metadata
+transfer,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+transfer,rdfs:isDefinedBy,,annotation_or_structural_metadata
+transfer,rdfs:label,Transfer Ownership,annotation_or_structural_metadata
+transfer,skos:definition,To transfer the ownership of the Asset in perpetuity.,annotation_or_structural_metadata
+transform,rdf:type,skos:Concept,annotation_or_structural_metadata
+transform,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+transform,rdfs:isDefinedBy,,annotation_or_structural_metadata
+transform,rdfs:label,Transform,annotation_or_structural_metadata
+transform,skos:definition,To convert the Asset into a different format.,annotation_or_structural_metadata
+transform,skos:note,Typically used to convert the Asset into a different format for consumption on/transfer to a third party system.,annotation_or_structural_metadata
+transform,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+transform,includedIn,use,candidate
+translate,rdf:type,skos:Concept,annotation_or_structural_metadata
+translate,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+translate,rdfs:isDefinedBy,,annotation_or_structural_metadata
+translate,rdfs:label,Translate,annotation_or_structural_metadata
+translate,skos:definition,To translate the original natural language of an Asset into another natural language.,annotation_or_structural_metadata
+translate,skos:note,A new derivative Asset is created by that action.,annotation_or_structural_metadata
+translate,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+translate,includedIn,use,candidate
+uid,rdf:type,rdf:Property,annotation_or_structural_metadata
+uid,rdf:type,skos:Concept,annotation_or_structural_metadata
+uid,rdfs:domain,"unionOf(Asset, Constraint, LogicalConstraint, Party, Policy, Rule)",candidate
+uid,rdfs:isDefinedBy,,annotation_or_structural_metadata
+uid,rdfs:label,Unique Identifier,annotation_or_structural_metadata
+uid,skos:definition,An unambiguous identifier,annotation_or_structural_metadata
+uid,skos:note,"Used by the Policy, Rule, Asset, Party, Constraint, and Logical Constraint Classes.",annotation_or_structural_metadata
+undefined,rdf:type,rdf:Property,deprecated_term
+undefined,rdf:type,owl:ObjectProperty,deprecated_term
+undefined,rdf:type,skos:Concept,deprecated_term
+undefined,rdfs:isDefinedBy,,deprecated_term
+undefined,rdfs:label,Handle Undefined Term,deprecated_term
+undefined,rdfs:range,UndefinedTerm,deprecated_term
+undefined,owl:deprecated,true,deprecated_term
+undefined,skos:definition,Relates the strategy used for handling undefined actions to a Policy.,deprecated_term
+undefined,skos:note,"If no strategy is specified, the default is invalid.",deprecated_term
+uninstall,rdf:type,skos:Concept,annotation_or_structural_metadata
+uninstall,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+uninstall,rdfs:isDefinedBy,,annotation_or_structural_metadata
+uninstall,rdfs:label,Uninstall,annotation_or_structural_metadata
+uninstall,skos:definition,To unload and delete the computer program Asset from a storage device and disable its readiness for operation.,annotation_or_structural_metadata
+uninstall,skos:note,The Asset is no longer accessible to the assignees after it has been used.,annotation_or_structural_metadata
+uninstall,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+uninstall,includedIn,use,candidate
+unit,rdf:type,rdf:Property,annotation_or_structural_metadata
+unit,rdfs:domain,Constraint,candidate
+unit,rdfs:isDefinedBy,,annotation_or_structural_metadata
+unit,rdfs:label,Unit,annotation_or_structural_metadata
+unit,skos:definition,The unit of measurement of the value of the rightOperand or rightOperandReference of a Constraint.,annotation_or_structural_metadata
+unitOfCount,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+unitOfCount,rdf:type,skos:Concept,annotation_or_structural_metadata
+unitOfCount,rdf:type,LeftOperand,controlled_vocabulary_membership_not_class_declaration
+unitOfCount,rdfs:isDefinedBy,,annotation_or_structural_metadata
+unitOfCount,rdfs:label,Unit Of Count,annotation_or_structural_metadata
+unitOfCount,skos:definition,The unit of measure used for counting the executions of the action of the Rule.,annotation_or_structural_metadata
+unitOfCount,skos:note,Note: Typically used with Duties to indicate the unit entity to be counted of the Action. <br />Example: A duty to compensate and a unitOfCount constraint of 'perUser' would indicate that the compensation by multiplied by the 'number of users'.,annotation_or_structural_metadata
+unitOfCount,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+use,rdf:type,skos:Concept,annotation_or_structural_metadata
+use,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+use,rdfs:isDefinedBy,,annotation_or_structural_metadata
+use,rdfs:label,Use,annotation_or_structural_metadata
+use,skos:definition,To use the Asset,annotation_or_structural_metadata
+use,skos:note,Use is the most generic action for all non-third-party usage. More specific types of the use action can be expressed by more targetted actions.,annotation_or_structural_metadata
+version,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+version,rdf:type,skos:Concept,annotation_or_structural_metadata
+version,rdf:type,LeftOperand,controlled_vocabulary_membership_not_class_declaration
+version,rdfs:isDefinedBy,,annotation_or_structural_metadata
+version,rdfs:label,Version,annotation_or_structural_metadata
+version,skos:definition,The version of the target Asset.,annotation_or_structural_metadata
+version,skos:note,Example: Single Paperback or Multiple Issues or version 2.0 or higher.,annotation_or_structural_metadata
+version,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+virtualLocation,rdf:type,owl:NamedIndividual,annotation_or_structural_metadata
+virtualLocation,rdf:type,skos:Concept,annotation_or_structural_metadata
+virtualLocation,rdf:type,LeftOperand,controlled_vocabulary_membership_not_class_declaration
+virtualLocation,rdfs:isDefinedBy,,annotation_or_structural_metadata
+virtualLocation,rdfs:label,Virtual IT Communication Location,annotation_or_structural_metadata
+virtualLocation,skos:definition,An identified location of the IT communication space which is relevant for exercising the action of the Rule.,annotation_or_structural_metadata
+virtualLocation,skos:note,Example: an Internet domain or IP address range.,annotation_or_structural_metadata
+virtualLocation,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+watermark,rdf:type,skos:Concept,annotation_or_structural_metadata
+watermark,rdf:type,Action,controlled_vocabulary_membership_not_class_declaration
+watermark,rdfs:isDefinedBy,,annotation_or_structural_metadata
+watermark,rdfs:label,Watermark,annotation_or_structural_metadata
+watermark,skos:definition,To apply a watermark to the Asset.,annotation_or_structural_metadata
+watermark,skos:scopeNote,Non-Normative,annotation_or_structural_metadata
+watermark,includedIn,use,candidate
+write,rdf:type,skos:Concept,deprecated_term
+write,rdf:type,Action,deprecated_term
+write,rdfs:isDefinedBy,,deprecated_term
+write,rdfs:label,Write,deprecated_term
+write,owl:deprecated,true,deprecated_term
+write,skos:definition,The act of writing to the Asset.,deprecated_term
+write,skos:exactMatch,modify,deprecated_term
+writeTo,rdf:type,skos:Concept,deprecated_term
+writeTo,rdf:type,Action,deprecated_term
+writeTo,rdfs:isDefinedBy,,deprecated_term
+writeTo,rdfs:label,Write to,deprecated_term
+writeTo,owl:deprecated,true,deprecated_term
+writeTo,skos:definition,The act of adding data to the Asset.,deprecated_term
+writeTo,skos:exactMatch,modify,deprecated_term
+xone,rdf:type,rdf:Property,annotation_or_structural_metadata
+xone,rdf:type,owl:ObjectProperty,annotation_or_structural_metadata
+xone,rdf:type,skos:Concept,annotation_or_structural_metadata
+xone,rdfs:isDefinedBy,,annotation_or_structural_metadata
+xone,rdfs:label,Only One,annotation_or_structural_metadata
+xone,rdfs:subPropertyOf,operand,property_taxonomy_not_pilot_target
+xone,skos:definition,"The relation is satisfied when only one, and not more, of the Constaints is satisfied",annotation_or_structural_metadata
+xone,skos:note,"This property MUST only be used for Logical Constraints, and the list of operand values MUST be Constraint instances.",annotation_or_structural_metadata
